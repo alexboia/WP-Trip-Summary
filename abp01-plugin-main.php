@@ -11,7 +11,7 @@
  * Text Domain: abp01-trip-summary
  * Requires PHP: 8.3.0
  * Requires at least: 7.0.0
- * WPTS Version Name: Rubruquis
+ * WPTS Version Name: Ibn Battuta
  */
 
 /**
