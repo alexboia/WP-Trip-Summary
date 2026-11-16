@@ -174,6 +174,10 @@ class Abp01_PluginModules_FrontendViewerPluginModule extends Abp01_PluginModules
 	}
 
 	public function addViewerToContent(?string $postContent): string|array|null {
+		// The core wpautop filter is removed in favour of this hook (see _initViewerContentHooks()),
+		//	so it must be applied for all content, not only where the viewer is added
+		$postContent = wpautop($postContent ?? '');
+
 		$postId = $this->_getCurrentPostId();
 		if (empty($postId)) {
 			return $postContent;
@@ -185,7 +189,6 @@ class Abp01_PluginModules_FrontendViewerPluginModule extends Abp01_PluginModules
 		}
 
 		if ($this->_shouldAddViewer()) {
-			$postContent = wpautop($postContent);
 			$viewerData = $this->_getViewerData($postId);
 			$postContent = $this->_viewer->renderAndAttachToContent($viewerData, 
 				$postContent);
