@@ -1,0 +1,176 @@
+<div id="wpts-color-swatches-proposal">
+  <div class="viz-controls">
+    <label class="form-label" for="wpts-swatch-choice">Paletă
+      <select class="form-select" id="wpts-swatch-choice">
+        <option value="ocean-sky">Ocean &amp; sky · implicită</option>
+        <option value="desert">Desert</option>
+        <option value="forest">Forest</option>
+        <option value="high-plains" selected>High plains · prima fotografie</option>
+        <option value="carpathian-wonderland">Carpathian wonderland · a doua fotografie</option>
+        <option value="danubian">Danubian</option>
+        <option value="arctic">Arctic</option>
+      </select>
+    </label>
+  </div>
+  <div class="wpts-palette-strip" role="list" aria-label="Culorile paletei selectate">
+    <div role="listitem"><span class="wpts-color-mark" data-color="header"></span><span>Antet</span><code data-hex="header">#3F4930</code></div>
+    <div role="listitem"><span class="wpts-color-mark" data-color="accent"></span><span>Accent</span><code data-hex="accent">#477FA5</code></div>
+    <div role="listitem"><span class="wpts-color-mark" data-color="secondary"></span><span>Accent cald</span><code data-hex="secondary">#B18B4D</code></div>
+    <div role="listitem"><span class="wpts-color-mark" data-color="highlight"></span><span>Lumină</span><code data-hex="highlight">#D5C599</code></div>
+    <div role="listitem"><span class="wpts-color-mark" data-color="surface"></span><span>Suprafață</span><code data-hex="surface">#F7F5ED</code></div>
+  </div>
+  <div class="viz-dotted-background wpts-preview-stage">
+    <section class="wpts-swatch-viewer" aria-label="Propunere de culori pentru WP Trip Summary">
+      <header class="wpts-preview-header">
+        <span class="wpts-preview-eyebrow">WP TRIP SUMMARY</span>
+        <h2>Peste culmile înalte</h2>
+        <div class="wpts-preview-subtitle">Previzualizare de paletă · date demonstrative</div>
+        <span class="wpts-preview-badge">Drumeție</span>
+      </header>
+      <div class="wpts-preview-tabs" role="tablist" aria-label="Conținutul previzualizării">
+        <button class="cursor-interaction" type="button" role="tab" id="wpts-preview-details-tab" aria-selected="true" aria-controls="wpts-preview-details">Detalii traseu</button>
+        <button class="cursor-interaction" type="button" role="tab" id="wpts-preview-log-tab" aria-selected="false" aria-controls="wpts-preview-log">Jurnal de tură</button>
+      </div>
+      <div class="wpts-preview-content">
+        <section id="wpts-preview-details" role="tabpanel" aria-labelledby="wpts-preview-details-tab">
+          <div class="wpts-preview-stats">
+            <div class="wpts-preview-stat"><span class="wpts-preview-symbol" aria-hidden="true"><i data-lucide="route"></i></span><div><span class="wpts-preview-label">Distanță</span><strong>18,4 <small>km</small></strong></div></div>
+            <div class="wpts-preview-stat"><span class="wpts-preview-symbol wpts-preview-warm" aria-hidden="true"><i data-lucide="mountain"></i></span><div><span class="wpts-preview-label">Diferență de nivel</span><strong>860 <small>m</small></strong></div></div>
+            <div class="wpts-preview-stat"><span class="wpts-preview-symbol" aria-hidden="true"><i data-lucide="clock"></i></span><div><span class="wpts-preview-label">Durată</span><strong>6 <small>h</small> 10 <small>min</small></strong></div></div>
+            <div class="wpts-preview-stat"><span class="wpts-preview-symbol wpts-preview-warm" aria-hidden="true"><i data-lucide="flag"></i></span><div><span class="wpts-preview-label">Altitudine maximă</span><strong>2.195 <small>m</small></strong></div></div>
+          </div>
+          <div class="wpts-preview-note">Pajiști înalte și un fir de apă între culmi.</div>
+        </section>
+        <section id="wpts-preview-log" role="tabpanel" aria-labelledby="wpts-preview-log-tab" hidden>
+          <article class="wpts-preview-log-entry">
+            <div class="wpts-preview-log-heading"><strong>O zi pe culme</strong><span class="wpts-preview-label">12 iulie · exemplu</span></div>
+            <div class="wpts-preview-log-values"><span>18,4 km</span><span>6 h 10 min</span><span>+860 m</span></div>
+            <p>Lumină caldă, pajiști deschise și creste care se pierd în depărtare.</p>
+            <div class="wpts-preview-note">Pauză la izvor, înainte de ultima urcare.</div>
+          </article>
+        </section>
+      </div>
+      <footer class="wpts-preview-footer">WP Trip Summary <span data-palette-name>High plains</span></footer>
+    </section>
+  </div>
+  <div class="text-small" aria-live="polite" data-selection-note>High plains · prima fotografie</div>
+</div>
+<style>
+  #wpts-color-swatches-proposal { display: grid; gap: 16px; }
+  #wpts-color-swatches-proposal .wpts-palette-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(98px, 1fr)); gap: 12px; }
+  #wpts-color-swatches-proposal .wpts-palette-strip > div { display: grid; gap: 4px; }
+  #wpts-color-swatches-proposal .wpts-color-mark { display: block; height: 36px; }
+  #wpts-color-swatches-proposal [data-color="header"] { background: #3F4930; }
+  #wpts-color-swatches-proposal [data-color="accent"] { background: #477FA5; }
+  #wpts-color-swatches-proposal [data-color="secondary"] { background: #B18B4D; }
+  #wpts-color-swatches-proposal [data-color="highlight"] { background: #D5C599; }
+  #wpts-color-swatches-proposal [data-color="surface"] { background: #F7F5ED; }
+  #wpts-color-swatches-proposal .wpts-preview-stage { padding: 18px; }
+  #wpts-color-swatches-proposal .wpts-swatch-viewer {
+    --p-header: #3F4930; --p-header-end: #5F6842; --p-accent: #477FA5; --p-accent-ink: #285C80;
+    --p-secondary: #B18B4D; --p-secondary-ink: #705522; --p-highlight: #D5C599;
+    --p-surface: #F7F5ED; --p-surface2: #EFECDD; --p-ink: #30382B; --p-muted: #606A56; --p-border: #D5D7C6;
+    background: var(--p-surface); color: var(--p-ink); border: 1px solid var(--p-border); border-radius: 10px; overflow: hidden;
+    font: 14px/1.5 'IBM Plex Sans', system-ui, sans-serif; color-scheme: light;
+    box-shadow: 0 16px 32px -24px var(--p-header);
+  }
+  #wpts-color-swatches-proposal .wpts-swatch-viewer * { box-sizing: border-box; }
+  #wpts-color-swatches-proposal .wpts-preview-header { padding: 23px 24px; background: linear-gradient(120deg, var(--p-header), var(--p-header-end)); color: #FFFFFF; }
+  #wpts-color-swatches-proposal .wpts-preview-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 1.5px; }
+  #wpts-color-swatches-proposal .wpts-preview-header h2 { margin: 7px 0 4px; font: 500 25px/1.2 'Space Grotesk', system-ui, sans-serif; color: inherit; }
+  #wpts-color-swatches-proposal .wpts-preview-subtitle { font-size: 12px; }
+  #wpts-color-swatches-proposal .wpts-preview-badge { display: inline-block; margin-top: 14px; padding: 3px 10px; border-radius: 4px; color: var(--p-header); background: var(--p-highlight); font-size: 12px; font-weight: 500; }
+  #wpts-color-swatches-proposal .wpts-preview-tabs { display: flex; flex-wrap: wrap; border-bottom: 1px solid var(--p-border); background: var(--p-surface); }
+  #wpts-color-swatches-proposal .wpts-preview-tabs button { border: 0; border-bottom: 3px solid transparent; background: transparent; color: var(--p-muted); padding: 13px 18px 10px; font: 500 13px/1.4 'IBM Plex Sans', system-ui, sans-serif; min-height: 44px; }
+  #wpts-color-swatches-proposal .wpts-preview-tabs button[aria-selected="true"] { border-bottom-color: var(--p-header); color: var(--p-header); }
+  #wpts-color-swatches-proposal .wpts-preview-tabs button:hover { color: var(--p-header); background: var(--p-surface2); }
+  #wpts-color-swatches-proposal .wpts-preview-content { padding: 20px; min-height: 242px; }
+  #wpts-color-swatches-proposal .wpts-preview-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  #wpts-color-swatches-proposal .wpts-preview-stat { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--p-border); border-radius: 8px; background: var(--p-surface2); min-width: 0; }
+  #wpts-color-swatches-proposal .wpts-preview-symbol { display: grid; place-items: center; flex-shrink: 0; width: 32px; height: 36px; border-radius: 6px; background: color-mix(in srgb, var(--p-accent) 10%, var(--p-surface)); color: var(--p-accent-ink); }
+  #wpts-color-swatches-proposal .wpts-preview-warm { background: color-mix(in srgb, var(--p-secondary) 13%, var(--p-surface)); color: var(--p-secondary-ink); }
+  #wpts-color-swatches-proposal .wpts-preview-label { display: block; color: var(--p-muted); font-size: 12px; }
+  #wpts-color-swatches-proposal .wpts-preview-stat strong { display: block; color: var(--p-header); font: 500 22px/1.3 'IBM Plex Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+  #wpts-color-swatches-proposal .wpts-preview-stat small { font: 400 12px/1.3 system-ui, sans-serif; color: var(--p-muted); }
+  #wpts-color-swatches-proposal .wpts-preview-note { margin-top: 14px; padding: 12px 14px; border-left: 3px solid var(--p-accent); background: color-mix(in srgb, var(--p-accent) 10%, var(--p-surface)); color: var(--p-ink); border-radius: 0 6px 6px 0; }
+  #wpts-color-swatches-proposal .wpts-preview-log-entry { padding: 16px; background: var(--p-surface2); border: 1px solid var(--p-border); border-radius: 8px; }
+  #wpts-color-swatches-proposal .wpts-preview-log-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; }
+  #wpts-color-swatches-proposal .wpts-preview-log-heading strong { font-weight: 500; color: var(--p-header); }
+  #wpts-color-swatches-proposal .wpts-preview-log-values { display: flex; flex-wrap: wrap; gap: 14px; padding: 12px 0; font-weight: 500; color: var(--p-accent-ink); }
+  #wpts-color-swatches-proposal .wpts-preview-log-values span:nth-child(2) { color: var(--p-secondary-ink); }
+  #wpts-color-swatches-proposal .wpts-preview-log-entry p { margin: 0; }
+  #wpts-color-swatches-proposal .wpts-preview-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 12px 20px; border-top: 1px solid var(--p-border); color: var(--p-muted); font-size: 11px; }
+  @media (max-width: 480px) {
+    #wpts-color-swatches-proposal .wpts-preview-stage { padding: 8px; }
+    #wpts-color-swatches-proposal .wpts-preview-header { padding: 20px 16px; }
+    #wpts-color-swatches-proposal .wpts-preview-content { padding: 14px; }
+    #wpts-color-swatches-proposal .wpts-preview-stat { flex-direction: column; align-items: flex-start; gap: 8px; padding: 10px; }
+    #wpts-color-swatches-proposal .wpts-preview-stat strong { font-size: 18px; }
+    #wpts-color-swatches-proposal .wpts-preview-tabs button { padding-right: 14px; padding-left: 14px; }
+  }
+</style>
+<script>
+(() => {
+  const root = document.getElementById('wpts-color-swatches-proposal');
+  const palettes = [
+    {id:'ocean-sky',name:'Ocean & sky',header:'#0A3868',headerEnd:'#0D4A80',accent:'#1FA4B4',accentInk:'#1793A3',secondary:'#F29E1F',secondaryInk:'#C8801A',highlight:'#8CF5D9',surface:'#FFFFFF',surface2:'#FCFDFE',ink:'#12303F',muted:'#8493A0',border:'#E3EAEF'},
+    {id:'desert',name:'Desert',header:'#654633',headerEnd:'#855C40',accent:'#AD633B',accentInk:'#864624',secondary:'#C49A54',secondaryInk:'#785B2A',highlight:'#F2D99C',surface:'#FCF8F0',surface2:'#F4EDDF',ink:'#3D3028',muted:'#786858',border:'#E3D7C3'},
+    {id:'forest',name:'Forest',header:'#203F35',headerEnd:'#315C47',accent:'#4E7A5B',accentInk:'#315C3E',secondary:'#A28A48',secondaryInk:'#6E5B2B',highlight:'#CADDA5',surface:'#F7FAF5',surface2:'#EDF3E8',ink:'#263A2D',muted:'#5E6D5D',border:'#D5E0CE'},
+    {id:'high-plains',name:'High plains',header:'#3F4930',headerEnd:'#5F6842',accent:'#477FA5',accentInk:'#285C80',secondary:'#B18B4D',secondaryInk:'#705522',highlight:'#D5C599',surface:'#F7F5ED',surface2:'#EFECDD',ink:'#30382B',muted:'#606A56',border:'#D5D7C6'},
+    {id:'carpathian-wonderland',name:'Carpathian wonderland',header:'#302C36',headerEnd:'#504555',accent:'#8D8296',accentInk:'#5F506C',secondary:'#B97042',secondaryInk:'#854821',highlight:'#F2C38B',surface:'#FCF6EF',surface2:'#F5EBE0',ink:'#342D37',muted:'#726472',border:'#E0D5CC'},
+    {id:'danubian',name:'Danubian',header:'#234E57',headerEnd:'#326B70',accent:'#47868A',accentInk:'#2A6267',secondary:'#A99A5B',secondaryInk:'#70652F',highlight:'#D7DFAC',surface:'#F5F9F6',surface2:'#EAF1EB',ink:'#283E3D',muted:'#5B706B',border:'#D2E0DA'},
+    {id:'arctic',name:'Arctic',header:'#263D54',headerEnd:'#3B5C76',accent:'#6A9EB1',accentInk:'#396A7E',secondary:'#8694B0',secondaryInk:'#596783',highlight:'#C4E8EB',surface:'#F8FBFD',surface2:'#EEF4F8',ink:'#2A3C4C',muted:'#5E707E',border:'#D6E3EB'}
+  ];
+  const chooser = root.querySelector('#wpts-swatch-choice');
+  const viewer = root.querySelector('.wpts-swatch-viewer');
+  const tabs = Array.from(root.querySelectorAll('[role="tab"]'));
+  const state = { palette: 'high-plains', tab: 'details' };
+  const variables = {header:'header',headerEnd:'header-end',accent:'accent',accentInk:'accent-ink',secondary:'secondary',secondaryInk:'secondary-ink',highlight:'highlight',surface:'surface',surface2:'surface2',ink:'ink',muted:'muted',border:'border'};
+
+  function render() {
+    const palette = palettes.find(item => item.id === state.palette) || palettes[3];
+    state.palette = palette.id;
+    chooser.value = palette.id;
+    Object.entries(variables).forEach(([key, variable]) => viewer.style.setProperty('--p-' + variable, palette[key]));
+    root.querySelectorAll('[data-color]').forEach(mark => { mark.style.backgroundColor = palette[mark.dataset.color]; });
+    root.querySelectorAll('[data-hex]').forEach(label => { label.textContent = palette[label.dataset.hex]; });
+    root.querySelector('[data-palette-name]').textContent = palette.name;
+    const origin = palette.id === 'high-plains' ? ' · prima fotografie' : palette.id === 'carpathian-wonderland' ? ' · a doua fotografie' : '';
+    root.querySelector('[data-selection-note]').textContent = palette.name + origin + (palette.id === 'ocean-sky' ? ' · culori existente; unele texte secundare au contrast redus' : '');
+    tabs.forEach(tab => {
+      const selected = tab.id === 'wpts-preview-' + state.tab + '-tab';
+      tab.setAttribute('aria-selected', String(selected));
+      root.querySelector('#' + tab.getAttribute('aria-controls')).hidden = !selected;
+    });
+  }
+
+  function restore(saved) {
+    if (saved && saved.modelContent && palettes.some(p => p.id === saved.modelContent.palette)) state.palette = saved.modelContent.palette;
+    if (saved && saved.privateContent && ['details', 'log'].includes(saved.privateContent.tab)) state.tab = saved.privateContent.tab;
+    render();
+  }
+
+  function persist() {
+    if (window.openai && window.openai.setWidgetState) {
+      window.openai.setWidgetState({modelContent:{palette:state.palette},privateContent:{tab:state.tab}}).catch(() => {});
+    }
+  }
+
+  chooser.addEventListener('change', () => { state.palette = chooser.value; render(); persist(); });
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => { state.tab = index === 0 ? 'details' : 'log'; render(); persist(); });
+    tab.addEventListener('keydown', event => {
+      let next;
+      if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') next = tabs[(index + 1) % tabs.length];
+      if (event.key === 'Home') next = tabs[0];
+      if (event.key === 'End') next = tabs[tabs.length - 1];
+      if (next) { event.preventDefault(); next.focus(); next.click(); }
+    });
+  });
+  window.addEventListener('openai:set_globals', event => {
+    const saved = event.detail && event.detail.globals && event.detail.globals.widgetState;
+    if (saved) restore(saved);
+  });
+  restore(window.openai && window.openai.widgetState);
+})();
+</script>
