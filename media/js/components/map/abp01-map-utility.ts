@@ -28,29 +28,36 @@
  * OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
+/// <reference types="leaflet" />
+/// <reference path="abp01-map-utility.d.ts" />
+
 (function(L) {
-    "use strict";
+	"use strict";
 
-    L.DomUtil.createMapButton = function(spec) {
-        var container = L.DomUtil.create('div', 'leaflet-bar leaflet-control abp01-leaflet-icon-button-container');            
-        var buttonElement = L.DomUtil.create('a', 'abp01-leaflet-icon-button-link', container);
+	L.DomUtil.createMapButton = function(spec: WpTripSummaryMapButtonOptions): WpTripSummaryMapButtonResult {
+		const container = L.DomUtil.create('div', 
+			'leaflet-bar leaflet-control abp01-leaflet-icon-button-container');
 
-        L.DomEvent.on(buttonElement, 
-            'click', 
-            spec.handleButtonClicked, 
-            spec.eventContext);
+		const buttonElement = L.DomUtil.create('a', 
+			'abp01-leaflet-icon-button-link', 
+			container);
 
-        //add icon
-        L.DomUtil.create('span', 
-            'dashicons ' + spec.iconCssClass + ' ' + spec.additionalCssClass, 
-            buttonElement);
+		L.DomEvent.on(buttonElement, 
+			'click', 
+			spec.handleButtonClicked, 
+			spec.eventContext);
 
-        //store reference to element
-        buttonElement.href = 'javascript:void(0);';
+		//add icon
+		L.DomUtil.create('span', 
+			'dashicons ' + (spec.iconCssClass || "") + ' ' + (spec.additionalCssClass || ""), 
+			buttonElement);
 
-        return {
-            container: container,
-            buttonElement: buttonElement
-        };
-    }
+		//store reference to element
+		buttonElement.href = 'javascript:void(0);';
+
+		return {
+			container: container,
+			buttonElement: buttonElement
+		};
+	}
 })(window.abp01Leaflet);

@@ -428,6 +428,28 @@ button.abp01-tabs-scroll:disabled {
 	background-size: 40px 40px;
 }
 
+/* Map loading indicator, inserted in the map holder while the track loads */
+.abp01-map .abp01-map-progress {
+	position: absolute;
+	top: 24px;
+	left: 50%;
+	transform: translateX(-50%);
+	/* keeps the full bar width on narrow maps, where 50% of the holder is less than the bar */
+	width: max-content;
+	z-index: 1000;
+	line-height: 0;
+}
+
+/* Scoped through the map holder, so that theme content image rules do not apply */
+.abp01-map .abp01-map-progress img {
+	display: block;
+	max-width: none;
+	margin: 0;
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+}
+
 /* Animated route polyline (used on the placeholder SVG; a live map uses its
 	 own polyline styling — keep --wpts-navy / --wpts-teal for parity). */
 .wpts-route-casing { stroke: var(--wpts-teal); stroke-opacity: 0.25; stroke-width: 10; }

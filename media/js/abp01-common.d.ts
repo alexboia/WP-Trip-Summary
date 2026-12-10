@@ -1,5 +1,6 @@
 /// <reference types="jquery" />
 /// <reference types="toastr" />
+/// <reference types="leaflet" />
 
 export {
 	WpTripSummary,
@@ -90,6 +91,7 @@ declare global {
 		abp01LookupMgmtL10n: WpTripSummaryLookupManagementL10N;
 		abp01ListingAuditLogL10n: WpTripSummaryListingAuditLogL10N;
 		kite: WpTripSummaryKiteJS;
+		abp01Leaflet: typeof L;
 	}
 
 	interface JQueryStatic {

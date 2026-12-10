@@ -255,7 +255,7 @@ class Abp01_Includes {
 			)
 		), 
 		self::JS_LEAFLET_UTILITY => array(
-			'path' => 'media/js/abp01-map-utility.js',
+			'path' => 'media/js/components/map/abp01-map-utility.js',
 			'version' => ABP01_VERSION,
 			'is-leaflet-plugin' => true,
 			'needs-wrap' => false,
@@ -291,7 +291,7 @@ class Abp01_Includes {
 			)
 		), 
 		self::JS_LEAFLET_ICON_BUTTON => array(
-			'path' => 'media/js/abp01-icon-button.js',
+			'path' => 'media/js/components/map/abp01-icon-button.js',
 			'version' => ABP01_VERSION,
 			'is-leaflet-plugin' => true,
 			'needs-wrap' => false,

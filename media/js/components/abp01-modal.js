@@ -1,3 +1,4 @@
+"use strict";
 /**
  * Copyright (c) 2014-2026 Alexandru Boia and Contributors
  *
