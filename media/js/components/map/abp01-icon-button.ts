@@ -55,6 +55,7 @@
 	// The prototype supplies only overrides; 
 	// Leaflet adds inherited members and uses initialize 
 	// as the constructor.
+	// Also see: https://blog.master.dev/satisfies-in-typescript/
 	L.Control.IconButton = L.Control.extend({
 		_targetUrl: VOID_TARGET_URL,
 		_iconCssClass: VOID_ICON_CSS_CLASS,

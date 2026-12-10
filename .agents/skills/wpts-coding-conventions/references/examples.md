@@ -512,7 +512,7 @@ defined('ABP01_LOADED') or die;
 
 ## JavaScript and TypeScript
 
-The wrapper provides jQuery as `$`; functions and variables use camelCase and statements end with semicolons. `$me` denotes a jQuery collection. Shortened from [numeric stepper](../../../../media/js/abp01-numeric-stepper.js):
+The wrapper provides jQuery as `$`; functions and variables use camelCase and statements end with semicolons. `$me` denotes a jQuery collection. Shortened from [numeric stepper](../../../../media/js/components/abp01-numeric-stepper.ts):
 
 ```javascript
 (function($) {

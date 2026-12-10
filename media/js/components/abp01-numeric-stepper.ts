@@ -27,41 +27,50 @@
  * ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED 
  * OF THE POSSIBILITY OF SUCH DAMAGE.
  */
+/// <reference types="jquery" />
+/// <reference path="abp01-numeric-stepper.d.ts" />
 
 (function($) {
 	"use strict";
 
 	var ABP01_NUMERIC_STEPPER_MARKER = 'abp01-numeric-stepper';
 
-	$.fn.abp01NumericStepper = function(opts) {
-		var $me = this;
-		var $stepper = null;
-		var initialValue = null;
+	$.fn.abp01NumericStepper = function(spec?: WpTripSummaryNumericStepperOptions|null): WpTripSummaryNumericStepper {
+		var $me: JQuery = this;
+		var $stepper: JQuery = $();
+		var initialValue: number|null = null;
+		var destroyed = false;
+
+		// Repeated initialization must return the owner of the existing markup and listeners.
+		var existingStepper: WpTripSummaryNumericStepper|undefined = $me.data(ABP01_NUMERIC_STEPPER_MARKER);
+		if (existingStepper != null) {
+			return existingStepper;
+		}
 
 		//Init and normalize options
-		opts = $.extend({
+		var opts: Required<WpTripSummaryNumericStepperOptions> = $.extend({
 			minValue: 1,
 			maxValue: Number.MAX_VALUE,
 			increment: 1,
 			defaultValue: 1
-		}, opts);
+		}, spec);
 
 		opts.minValue = Math.max(0, opts.minValue);
 		opts.increment = Math.max(1, opts.increment);
 
-		function isInitialized() {
+		function isInitialized(): boolean {
 			return $me.hasClass(ABP01_NUMERIC_STEPPER_MARKER);
 		}
 
-		function setInitialized() {
+		function setInitialized(): void {
 			$me.addClass(ABP01_NUMERIC_STEPPER_MARKER);
 		}
 
-		function setDestroyed() {
+		function setDestroyed(): void {
 			$me.removeClass(ABP01_NUMERIC_STEPPER_MARKER);
 		}
 
-		function addMarkup() {
+		function addMarkup(): void {
 			$stepper = $([
 				'<div class="abp01-numeric-stepper-ctrl-group">',
 					'<div class="abp01-numeric-stepper-ctrl ctrl-up">',
@@ -74,48 +83,56 @@
 				'<div class="abp01-numeric-stepper-clear"></div>'
 			].join(''));
 
-			$stepper.insertAfter($me);
+			$stepper = $stepper.insertAfter($me);
 			initialValue = getCurrentValue(true);
 			if (isNaN(initialValue)) {
 				initialValue = null;
 			}
 		}
 
-		function getCurrentValue(raw) {
-			var cValue = parseInt($me.val());
-			if (!raw && (!cValue || isNaN(cValue))) {
+		function getCurrentValue(raw: boolean): number {
+			// Preserve parseInt's existing coercion and radix detection for input values.
+			var cValue = parseInt(String($me.val()));
+			var needsFallback = !raw && (!cValue || isNaN(cValue));
+			if (needsFallback) {
 				cValue = initialValue !== null && cValue !== 0
-					? initialValue 
+					? initialValue
 					: opts.minValue;
 			}
 			return cValue;
 		}
 
-		function trimValue(newValue) {
+		function trimValue(newValue: number): number {
 			newValue = Math.max(opts.minValue, newValue);
 			newValue = Math.min(opts.maxValue, newValue);
 			return newValue;
 		}
 
-		function adjustValue(amount, silent) {
+		function adjustValue(amount: number, silent: boolean): void {
 			var newValue = getCurrentValue(false);
-			
+
 			newValue = trimValue(newValue + amount);
 			$me.val(newValue);
-			
+
 			if (!silent) {
 				$me.trigger('change');
 			}
 		}
 
-		function normalizeValue(silent) {
+		function normalizeValue(silent: boolean): void {
 			$me.val(trimValue(getCurrentValue(false)));
 			if (!silent) {
 				$me.trigger('change');
 			}
 		}
 
-		function initListeners() {
+		function handleKeyUp($e: JQuery.KeyUpEvent): void {
+			normalizeValue(false);
+			$e.preventDefault();
+			$e.stopPropagation();
+		}
+
+		function initListeners(): void {
 			$stepper.on('click', '.ctrl-up', function($e) {
 				adjustValue(opts.increment, false);
 				$e.preventDefault();
@@ -128,26 +145,32 @@
 				$e.stopPropagation();
 			});
 
-			$me.on('keyup', function($e) {
-				normalizeValue(false);
-				$e.preventDefault();
-				$e.stopPropagation();
-			});
+			$me.on('keyup', handleKeyUp);
 		}
 
-		function destroyStepper() {
-			$markup.remove();
+		function destroyStepper(): void {
+			if (destroyed) {
+				return;
+			}
+
+			// Remove only this control's input handler; keep listeners registered by its consumers.
+			$me.off('keyup', handleKeyUp);
+			$stepper.remove();
+			$me.removeData(ABP01_NUMERIC_STEPPER_MARKER);
 			setDestroyed();
+			destroyed = true;
 		}
 
 		if (!isInitialized()) {
 			addMarkup();
 			initListeners();
 			setInitialized();
-		}       
+		}
 
-		return {
+		var stepper: WpTripSummaryNumericStepper = {
 			destroy: destroyStepper
 		};
+		$me.data(ABP01_NUMERIC_STEPPER_MARKER, stepper);
+		return stepper;
 	};
 })(jQuery);
