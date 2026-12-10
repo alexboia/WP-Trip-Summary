@@ -73,7 +73,8 @@ class UpdateTo033InstallerStepTests extends WP_UnitTestCase {
 		foreach ($before['lookupLang'] as $row) {
 			$this->assertContains($row, $after['lookupLang']);
 		}
-		$this->assertCount(81, $after['lookupLang']);
+		// 27 default items, each translated into ro_RO, fr_FR, de_DE and pl_PL
+		$this->assertCount(108, $after['lookupLang']);
 	}
 
 	public function test_upgrade_doesNotTranslateCustomCategoryWithSameLabel(): void {

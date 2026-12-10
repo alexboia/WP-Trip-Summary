@@ -1,0 +1,1962 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Trip Summary 0.3.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-trip-summary\n"
+"POT-Creation-Date: 2026-12-10 12:03+0000\n"
+"PO-Revision-Date: 2026-12-10 12:03+0000\n"
+"Last-Translator: \n"
+"Language-Team: Polish, https://translate.wordpress.org/projects/wp-plugins/wp-trip-summary/\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#. Plugin Name of the plugin
+#: abp01-plugin-main.php
+msgid "WP Trip Summary"
+msgstr "WP Trip Summary"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#. Plugin URI of the plugin
+#: abp01-plugin-main.php
+msgid "https://wp-trip-summary.org"
+msgstr "https://wp-trip-summary.org"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#. Description of the plugin
+#: abp01-plugin-main.php
+msgid "Aids a travel blogger to add structured information about his tours (biking, hiking, train travels etc.)"
+msgstr "Pomaga blogerom podróżniczym dodawać uporządkowane informacje o ich wycieczkach (rowerowych, pieszych, kolejowych itp.)"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#. Author of the plugin
+#: abp01-plugin-main.php
+msgid "Alexandru Boia"
+msgstr "Alexandru Boia"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#. Author URI of the plugin
+#: abp01-plugin-main.php
+msgid "https://alexboia.net"
+msgstr "https://alexboia.net"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: abp01-plugin-functions.php:544
+msgid "Bike type"
+msgstr "Typ roweru"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: abp01-plugin-functions.php:546
+#: views/wpts-frontend.php:145
+#: views/wpts-frontend.php:153
+msgid "Difficulty level"
+msgstr "Poziom trudności"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: abp01-plugin-functions.php:548
+#: views/wpts-frontend.php:148
+#: views/wpts-frontend.php:156
+msgid "Path surface type"
+msgstr "Rodzaj nawierzchni"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: abp01-plugin-functions.php:550
+msgid "Railroad electrification status"
+msgstr "Stan elektryfikacji linii kolejowej"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: abp01-plugin-functions.php:552
+msgid "Railroad line status"
+msgstr "Stan linii kolejowej"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: abp01-plugin-functions.php:554
+msgid "Railroad line type"
+msgstr "Rodzaj linii kolejowej"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: abp01-plugin-functions.php:556
+#: views/wpts-frontend.php:162
+msgid "Railroad operators"
+msgstr "Przewoźnicy kolejowi"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: abp01-plugin-functions.php:558
+msgid "Recommended seasons"
+msgstr "Zalecane pory roku"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: abp01-plugin-functions.php:711
+msgid "hour"
+msgid_plural "hours"
+msgstr[0] "godzina"
+msgstr[1] "godziny"
+msgstr[2] "godzin"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:66
+msgid "Overview"
+msgstr "Przegląd"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:68
+msgid "A day in the mountains"
+msgstr "Dzień w górach"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:69
+msgid "This sample trip follows a quiet valley before climbing to an open ridge. Leave time for a picnic and a few stops to enjoy the scenery."
+msgstr "Ta przykładowa wycieczka prowadzi spokojną doliną, a potem wspina się na otwarty grzbiet. Zostaw sobie czas na piknik i kilka postojów, żeby nacieszyć się widokami."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:71
+msgid "Illustration of mountain peaks under a sunny sky."
+msgstr "Ilustracja szczytów górskich pod słonecznym niebem."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:74
+msgid "Getting there"
+msgstr "Dojazd"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:76
+msgid "Start at the trailhead"
+msgstr "Start na początku szlaku"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:77
+msgid "The example route begins at the edge of the village. Follow the winding path towards the hills and use the signpost as a meeting point."
+msgstr "Przykładowa trasa zaczyna się na skraju wsi. Idź krętą ścieżką w stronę wzgórz, a drogowskaz potraktuj jako miejsce spotkania."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:79
+msgid "Illustration of a signpost beside a winding trail."
+msgstr "Ilustracja drogowskazu przy krętym szlaku."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:82
+msgid "Highlights"
+msgstr "Najciekawsze miejsca"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:84
+msgid "Pause by the lake"
+msgstr "Postój nad jeziorem"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:85
+msgid "A small lake makes a pleasant halfway stop on this imaginary itinerary. Look for the reflection of the surrounding peaks and take a photograph before continuing."
+msgstr "Małe jezioro to przyjemny postój w połowie tej wymyślonej trasy. Zwróć uwagę na odbicie okolicznych szczytów i zrób zdjęcie, zanim ruszysz dalej."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:87
+msgid "Illustration of a blue lake surrounded by mountains."
+msgstr "Ilustracja niebieskiego jeziora otoczonego górami."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:90
+msgid "Equipment"
+msgstr "Sprzęt"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:92
+msgid "Pack for the day"
+msgstr "Co spakować na dzień"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:93
+msgid "Use this tab for a short packing list: a water bottle, a snack, a waterproof layer and a map. Replace this sample text with equipment notes for your own trip."
+msgstr "Użyj tej karty do krótkiej listy rzeczy do spakowania: butelka wody, przekąska, kurtka przeciwdeszczowa i mapa. Zastąp ten przykładowy tekst uwagami o sprzęcie z własnej wycieczki."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:95
+msgid "Illustration of a hiking backpack and a water bottle."
+msgstr "Ilustracja plecaka turystycznego i butelki wody."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:98
+msgid "Field notes"
+msgstr "Notatki z drogi"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:100
+msgid "Remember the little things"
+msgstr "Zapamiętaj drobiazgi"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:101
+msgid "Finish the example with a few personal impressions: the quiet forest, the view from the ridge and a favourite rest stop. This final tab also helps exercise a crowded viewer navigation bar."
+msgstr "Zakończ przykład kilkoma osobistymi wrażeniami: cichy las, widok z grzbietu i ulubione miejsce odpoczynku. Ta ostatnia karta pomaga też sprawdzić zatłoczony pasek nawigacji przeglądarki wycieczki."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: examples/e03-custom-frontend-viewer-tabs/plugin.php:103
+msgid "Illustration of a tent in a clearing beneath the evening sky."
+msgstr "Ilustracja namiotu na polanie pod wieczornym niebem."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#. translators: %s: The title of the post displayed by the trip viewer.
+#: examples/e04-overriding-viewer-subtitle/plugin.php:70
+#, php-format
+msgid "Exploring: %s"
+msgstr "W drodze: %s"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/display/postListing/RouteTypeFilterDataSource.php:39
+msgid "All route types"
+msgstr "Wszystkie rodzaje tras"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/display/postListing/RouteTypeFilterDecorator.php:49
+msgid "Filter by route type"
+msgstr "Filtruj według rodzaju trasy"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/display/postListing/TripSummaryRouteTypeColumnsDecorator.php:49
+msgid "Route type"
+msgstr "Rodzaj trasy"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/display/postListing/TripSummaryStatusColumn.php:47
+#: lib/pluginModules/RouteLogPluginModule.php:576
+#: lib/TranslatedScriptMessages.php:41
+#: views/wpts-log-editor.php:98
+#: views/wpts-log-editor.php:219
+msgid "Yes"
+msgstr "Tak"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/display/postListing/TripSummaryStatusColumn.php:48
+#: lib/pluginModules/RouteLogPluginModule.php:577
+#: lib/TranslatedScriptMessages.php:42
+#: views/wpts-log-editor.php:99
+#: views/wpts-log-editor.php:221
+msgid "No"
+msgstr "Nie"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/display/postListing/TripSummaryStatusColumn.php:50
+msgid "Not available"
+msgstr "Niedostępne"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/display/postListing/TripSummaryStatusColumnsDecorator.php:46
+#: views/wpts-audit-log.php:62
+#: views/wpts-editor-launcher-metabox.php:61
+msgid "Trip summary info"
+msgstr "Informacje o wycieczce"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/display/postListing/TripSummaryStatusColumnsDecorator.php:55
+#: views/wpts-audit-log.php:108
+#: views/wpts-editor-launcher-metabox.php:73
+msgid "Trip summary track"
+msgstr "Ślad wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Lookup.php:267
+msgid "Default"
+msgstr "Domyślny"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/maintenanceTool/ClearAllData.php:66
+msgid "Clear all trip summary related data (cannot be undone)"
+msgstr "Usuń wszystkie dane związane z podsumowaniami wycieczek (nie można cofnąć)"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/maintenanceTool/ClearCache.php:55
+msgid "Clear track data cache"
+msgstr "Wyczyść pamięć podręczną danych śladów"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/maintenanceTool/DetectMissingTracks.php:108
+msgid "Detect missing track files"
+msgstr "Wykryj brakujące pliki śladów"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/maintenanceTool/NginxAccessDirectivesHelper.php:72
+msgid "Nginx Access Directives Helper"
+msgstr "Asystent reguł dostępu Nginx"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Plugin.php:148
+msgid "Could not activate plug-in: activation failure."
+msgstr "Nie udało się włączyć wtyczki: błąd aktywacji."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Plugin.php:171
+msgid "Could not activate plug-in: requirements not met."
+msgstr "Nie udało się włączyć wtyczki: wymagania nie są spełnione."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Plugin.php:178
+#, php-format
+msgid "Minimum required PHP version is %s"
+msgstr "Minimalna wymagana wersja PHP to %s"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Plugin.php:180
+#, php-format
+msgid "Minimum required WP version is %s"
+msgstr "Minimalna wymagana wersja WP to %s"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Plugin.php:182
+msgid "LIBXML support was not found on your system"
+msgstr "W systemie nie znaleziono obsługi LIBXML"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Plugin.php:184
+msgid "Mysqli extension was not found on your system or is not fully compatible"
+msgstr "W systemie nie znaleziono rozszerzenia Mysqli lub nie jest ono w pełni zgodne"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Plugin.php:186
+msgid "MySQL spatial support was not found on your system"
+msgstr "W systemie nie znaleziono obsługi danych przestrzennych MySQL"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Plugin.php:188
+msgid "We could not check whether your system fully supports this plug-in."
+msgstr "Nie udało się sprawdzić, czy system w pełni obsługuje tę wtyczkę."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Plugin.php:197
+msgid "Activation error"
+msgstr "Błąd aktywacji"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/AboutPagePluginModule.php:74
+#: views/wpts-admin-about.php:39
+msgid "About WP Trip Summary"
+msgstr "O WP Trip Summary"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/AboutPagePluginModule.php:75
+msgid "About"
+msgstr "O wtyczce"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/AdminTripSummaryAuditLogPluginModule.php:150
+#: lib/pluginModules/AdminTripSummaryAuditLogPluginModule.php:235
+msgid "Trip summary audit log"
+msgstr "Dziennik zmian podsumowania wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/AdminTripSummaryEditorPluginModule.php:261
+#: views/wpts-frontend.php:84
+msgid "Trip summary"
+msgstr "Podsumowanie wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/AdminTripSummaryEditorPluginModule.php:406
+#: lib/pluginModules/AdminTripSummaryEditorPluginModule.php:434
+msgid "The data could not be saved due to a possible database error"
+msgstr "Nie udało się zapisać danych z powodu możliwego błędu bazy danych"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/AdminTripSummaryEditorPluginModule.php:565
+msgid "The data could not be updated due to a possible database error"
+msgstr "Nie udało się zaktualizować danych z powodu możliwego błędu bazy danych"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/GetTrackDataPluginModule.php:102
+msgid "Track file not found or is not readable"
+msgstr "Nie znaleziono pliku śladu lub nie można go odczytać"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/LookupDataManagementPluginModule.php:174
+#: lib/pluginModules/LookupDataManagementPluginModule.php:175
+#: views/wpts-admin-lookup-data-management.php:54
+msgid "Lookup data management"
+msgstr "Zarządzanie wartościami słownikowymi"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/LookupDataManagementPluginModule.php:320
+msgid "The lookup item could not be created"
+msgstr "Nie udało się utworzyć wartości słownikowej"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/LookupDataManagementPluginModule.php:332
+msgid "The lookup item has been created, but the translation could not be saved"
+msgstr "Wartość słownikowa została utworzona, ale nie udało się zapisać tłumaczenia"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/LookupDataManagementPluginModule.php:363
+msgid "The default label is mandatory"
+msgstr "Etykieta domyślna jest wymagana"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/LookupDataManagementPluginModule.php:408
+msgid "The lookup item could not be modified"
+msgstr "Nie udało się zmienić wartości słownikowej"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/LookupDataManagementPluginModule.php:449
+msgid "The item translation could not be deleted."
+msgstr "Nie udało się usunąć tłumaczenia elementu."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/LookupDataManagementPluginModule.php:481
+#: lib/pluginModules/LookupDataManagementPluginModule.php:491
+msgid "The item could not be deleted"
+msgstr "Nie udało się usunąć elementu"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/LookupDataManagementPluginModule.php:487
+#, php-format
+msgid "The item is still associated with %d post(s). Do you wish to proceed?"
+msgstr "Element jest nadal powiązany z %d wpisem(-ami). Czy chcesz kontynuować?"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/MaintenancePluginModule.php:114
+#: lib/pluginModules/MaintenancePluginModule.php:115
+#: lib/pluginModules/PluginListingPageCustomizationPluginModule.php:61
+#: views/wpts-admin-maintenance.php:46
+msgid "Maintenance"
+msgstr "Konserwacja"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/PluginListingPageCustomizationPluginModule.php:57
+#: lib/pluginModules/SettingsPluginModule.php:100
+msgid "Settings"
+msgstr "Ustawienia"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/RestApiEnhancementsPluginModule.php:89
+msgid "WP Trip Summary Info"
+msgstr "Informacje o WP Trip Summary"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/RouteLogPluginModule.php:207
+msgid "Log"
+msgstr "Dziennik"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/RouteLogPluginModule.php:254
+#: views/wpts-log-editor-launcher-status-item.php:47
+msgid "Trip summary log"
+msgstr "Dziennik wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/RouteLogPluginModule.php:473
+msgid "The log entry could not be saved."
+msgstr "Nie udało się zapisać wpisu w dzienniku."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/RouteLogPluginModule.php:584
+msgid "The log entry rider is mandatory"
+msgstr "Uczestnik wpisu w dzienniku jest wymagany"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/RouteLogPluginModule.php:591
+msgid "A valid log entry date is mandatory"
+msgstr "Poprawna data wpisu w dzienniku jest wymagana"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/RouteLogPluginModule.php:598
+msgid "The log entry vehicle is mandatory"
+msgstr "Pojazd we wpisie w dzienniku jest wymagany"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/RouteLogPluginModule.php:617
+msgid "The log entry could not be deleted."
+msgstr "Nie udało się usunąć wpisu z dziennika."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/RouteLogPluginModule.php:633
+msgid "The log entries could not be deleted."
+msgstr "Nie udało się usunąć wpisów z dziennika."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SettingsPluginModule.php:94
+#: views/wpts-admin-settings.php:48
+msgid "Trip Summary Settings"
+msgstr "Ustawienia Trip Summary"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SettingsPluginModule.php:95
+msgid "Trip Summary"
+msgstr "Trip Summary"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SettingsPluginModule.php:216
+msgid "The settings could not be saved. Please try again."
+msgstr "Nie udało się zapisać ustawień. Spróbuj ponownie."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SettingsPluginModule.php:234
+msgid "Unsupported unit system"
+msgstr "Nieobsługiwany system jednostek"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SettingsPluginModule.php:241
+msgid "Unsupported viewer tab"
+msgstr "Nieobsługiwana karta przeglądarki wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SettingsPluginModule.php:248
+msgid "Unsupported viewer item layout"
+msgstr "Nieobsługiwany układ elementów przeglądarki wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SettingsPluginModule.php:255
+msgid "The track line colour is not a valid HEX colour code"
+msgstr "Kolor linii śladu nie jest poprawnym kodem koloru HEX"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SettingsPluginModule.php:264
+msgid "Tile layer URL is required"
+msgstr "Adres URL warstwy kafelków jest wymagany"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SettingsPluginModule.php:268
+msgid "Tile layer URL does not have a valid format"
+msgstr "Adres URL warstwy kafelków ma niepoprawny format"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SettingsPluginModule.php:275
+msgid "Tile layer attribution URL does not have a valid format"
+msgstr "Adres URL źródła danych warstwy kafelków ma niepoprawny format"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SettingsPluginModule.php:283
+msgid "Tile layer API key is required"
+msgstr "Klucz API warstwy kafelków jest wymagany"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SystemLogsManagementPluginModule.php:140
+#: lib/pluginModules/SystemLogsManagementPluginModule.php:141
+#: views/wpts-admin-system-logs.php:49
+msgid "System logs"
+msgstr "Dzienniki systemowe"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/pluginModules/SystemLogsManagementPluginModule.php:323
+msgid "The requested log file could not be deleted."
+msgstr "Nie udało się usunąć wskazanego pliku dziennika."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/route/Type.php:45
+#: lib/TranslatedScriptMessages.php:91
+#: lib/viewer/dataSource/Default.php:109
+#: views/wpts-editor.php:120
+msgid "Biking"
+msgstr "Rower"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/route/Type.php:46
+#: lib/TranslatedScriptMessages.php:92
+#: lib/viewer/dataSource/Default.php:111
+#: views/wpts-editor.php:126
+msgid "Hiking"
+msgstr "Wędrówka"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/route/Type.php:47
+#: lib/viewer/dataSource/Default.php:113
+#: views/wpts-editor.php:132
+msgid "Train Ride"
+msgstr "Podróż koleją"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Settings.php:277
+msgid "For the pragmatic sort, there is also a trip summary at the bottom of this page. Click here to consult it"
+msgstr "Dla praktycznych: na dole tej strony jest też podsumowanie wycieczki. Kliknij tutaj, aby je zobaczyć"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Settings.php:281
+msgid "It looks like you skipped the story. You should check it out. Click here to go back to beginning"
+msgstr "Wygląda na to, że pominięto opowieść. Warto ją przeczytać. Kliknij tutaj, aby wrócić na początek"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/settings/PredefinedTileLayer.php:141
+msgid "Basic Open Street Map Style"
+msgstr "Podstawowy styl OpenStreetMap"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/settings/PredefinedTileLayer.php:150
+msgid "Thunderforest Atlas Map"
+msgstr "Mapa Thunderforest Atlas"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/settings/PredefinedTileLayer.php:156
+msgid "Thunderforest Landscape Map"
+msgstr "Mapa Thunderforest Landscape"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/settings/PredefinedTileLayer.php:162
+msgid "Thunderforest Mobile Atlas Map"
+msgstr "Mapa Thunderforest Mobile Atlas"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/settings/PredefinedTileLayer.php:168
+msgid "Thunderforest Neighbourhood Map"
+msgstr "Mapa Thunderforest Neighbourhood"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/settings/PredefinedTileLayer.php:174
+msgid "Thunderforest Open Cycle Map"
+msgstr "Mapa Thunderforest OpenCycleMap"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/settings/PredefinedTileLayer.php:180
+msgid "Thunderforest Outdoors Map"
+msgstr "Mapa Thunderforest Outdoors"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/settings/PredefinedTileLayer.php:186
+msgid "Thunderforest Pioneer Map"
+msgstr "Mapa Thunderforest Pioneer"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/settings/PredefinedTileLayer.php:192
+msgid "Thunderforest Spinal Map"
+msgstr "Mapa Thunderforest Spinal"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/settings/PredefinedTileLayer.php:198
+msgid "Thunderforest Transport Map"
+msgstr "Mapa Thunderforest Transport"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/settings/PredefinedTileLayer.php:204
+msgid "Thunderforest Transport Dark Map"
+msgstr "Mapa Thunderforest Transport Dark"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:39
+msgid "Confirm"
+msgstr "Potwierdź"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:40
+msgid "Are you sure you want to proceed?"
+msgstr "Czy na pewno chcesz kontynuować?"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:48
+#: lib/TranslatedScriptMessages.php:146
+#: lib/TranslatedScriptMessages.php:164
+msgid "Working. Please wait..."
+msgstr "Trwa przetwarzanie. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:49
+msgid "Are you sure you want to remove this log file?"
+msgstr "Czy na pewno chcesz usunąć ten plik dziennika?"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:50
+msgid "The log file has been successfully deleted."
+msgstr "Plik dziennika został usunięty."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:51
+msgid "The log file could not be deleted"
+msgstr "Nie udało się usunąć pliku dziennika"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:52
+msgid "The log file could not be loaded"
+msgstr "Nie udało się wczytać pliku dziennika"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:53
+msgid "The log file could not be found"
+msgstr "Nie znaleziono pliku dziennika"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:59
+msgid "Saving trip summary log entry. Please wait..."
+msgstr "Zapisywanie wpisu w dzienniku wycieczki. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:60
+msgid "Deleting trip summary log entry. Please wait..."
+msgstr "Usuwanie wpisu z dziennika wycieczki. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:61
+msgid "Deleting all trip summary log entries for this post. Please wait..."
+msgstr "Usuwanie wszystkich wpisów z dziennika wycieczki dla tego wpisu. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:62
+msgid "Loading log entry. Please wait..."
+msgstr "Wczytywanie wpisu z dziennika. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:64
+msgid "Remove selected log entry? This action cannot be undone!"
+msgstr "Usunąć wybrany wpis z dziennika? Tej operacji nie można cofnąć!"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:65
+msgid "Remove all log entries for this post? This action cannot be undone!"
+msgstr "Usunąć wszystkie wpisy z dziennika dla tego wpisu? Tej operacji nie można cofnąć!"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:67
+msgid "The trip summary log entry has been successfully deleted"
+msgstr "Wpis z dziennika wycieczki został usunięty"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:68
+msgid "All the trip summary log entries for this post have been successfully deleted"
+msgstr "Wszystkie wpisy z dziennika wycieczki dla tego wpisu zostały usunięte"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:70
+msgid "The trip summary log entry could not be saved"
+msgstr "Nie udało się zapisać wpisu w dzienniku wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:71
+msgid "The trip summary log entry could not be deleted"
+msgstr "Nie udało się usunąć wpisu z dziennika wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:72
+msgid "The trip summary log entries for this post could not be deleted"
+msgstr "Nie udało się usunąć wpisów z dziennika wycieczki dla tego wpisu"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:73
+msgid "The log entry could not be loaded."
+msgstr "Nie udało się wczytać wpisu z dziennika."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:75
+#: views/wpts-log-editor.php:135
+msgid "Add trip summary log entry"
+msgstr "Dodaj wpis do dziennika wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:76
+msgid "Edit trip summary log entry"
+msgstr "Edytuj wpis w dzienniku wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:78
+#: views/wpts-log-editor-launcher-status-item.php:43
+msgid "Trip summary log is present for this post"
+msgstr "Ten wpis ma dziennik wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:79
+#: views/wpts-log-editor-launcher-status-item.php:44
+msgid "Trip summary log is not present for this post"
+msgstr "Ten wpis nie ma dziennika wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:85
+#: views/wpts-editor-quick-actions-tooltip.php:36
+#: views/wpts-editor-quick-actions.php:49
+msgid "Clear info"
+msgstr "Wyczyść informacje"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:86
+#: views/wpts-editor-quick-actions-tooltip.php:43
+#: views/wpts-editor-quick-actions.php:55
+msgid "Clear track"
+msgstr "Usuń ślad"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:87
+msgid "GPX files"
+msgstr "Pliki GPX"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:88
+msgid "Generating preview. Please wait..."
+msgstr "Generowanie podglądu. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:89
+msgid "Uploading track"
+msgstr "Przesyłanie śladu"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:90
+msgid "The track has been uploaded and saved successfully"
+msgstr "Ślad został przesłany i zapisany"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:93
+msgid "Train ride"
+msgstr "Podróż koleją"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:94
+msgid "Clearing track. Please wait..."
+msgstr "Usuwanie śladu. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:95
+msgid "The track has been successfully cleared"
+msgstr "Ślad został usunięty"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:96
+msgid "The data could not be updated"
+msgstr "Nie udało się zaktualizować danych"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:97
+msgid "The data could not be updated due to a possible network error or an internal server issue"
+msgstr "Nie udało się zaktualizować danych z powodu możliwego błędu sieci lub wewnętrznego problemu serwera"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:98
+msgid "Saving data. Please wait..."
+msgstr "Zapisywanie danych. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:99
+msgid "The data has been saved"
+msgstr "Dane zostały zapisane"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:100
+msgid "The data could not be saved"
+msgstr "Nie udało się zapisać danych"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:101
+msgid "The data could not be saved due to a possible network error or an internal server issue"
+msgstr "Nie udało się zapisać danych z powodu możliwego błędu sieci lub wewnętrznego problemu serwera"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:102
+msgid "Clearing trip info. Please wait..."
+msgstr "Czyszczenie informacji o wycieczce. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:103
+msgid "The trip info has been cleared"
+msgstr "Informacje o wycieczce zostały wyczyszczone"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:104
+msgid "The trip info could not be cleared"
+msgstr "Nie udało się wyczyścić informacji o wycieczce"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:105
+msgid "The trip info could not be cleared due to a possible network error or an internal server issue"
+msgstr "Nie udało się wyczyścić informacji o wycieczce z powodu możliwego błędu sieci lub wewnętrznego problemu serwera"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:106
+#: lib/TranslatedScriptMessages.php:113
+msgid "The selected file is too large. Maximum allowed size is 10MB"
+msgstr "Wybrany plik jest za duży. Maksymalny dozwolony rozmiar to 10 MB"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:107
+#: lib/TranslatedScriptMessages.php:112
+msgid "The selected file type is not valid. Only GPX, GeoJSON and KML files are allowed"
+msgstr "Wybrany typ pliku jest niepoprawny. Dozwolone są tylko pliki GPX, GeoJSON i KML"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:108
+#: lib/TranslatedScriptMessages.php:109
+msgid "The file could not be read"
+msgstr "Nie udało się odczytać pliku"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:110
+msgid "The uploader could not be initialized"
+msgstr "Nie udało się uruchomić mechanizmu przesyłania"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:111
+#: lib/TranslatedScriptMessages.php:121
+msgid "The file could not be uploaded"
+msgstr "Nie udało się przesłać pliku"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:114
+msgid "No file was uploaded"
+msgstr "Nie przesłano żadnego pliku"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:115
+msgid "The file could not be uploaded due to a possible internal server issue"
+msgstr "Nie udało się przesłać pliku z powodu możliwego wewnętrznego problemu serwera"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:116
+msgid "The file could not be stored on the server (#2). This usually indicates an internal server issue."
+msgstr "Nie udało się zapisać pliku na serwerze (#2). Zwykle oznacza to wewnętrzny problem serwera."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:117
+msgid "The file could not be stored on the server (#1). This usually indicates an internal server issue."
+msgstr "Nie udało się zapisać pliku na serwerze (#1). Zwykle oznacza to wewnętrzny problem serwera."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:118
+msgid "The upload request contains some invalid parameters. This might indicate an error within the plug-in itself or an attempt to forge the request."
+msgstr "Żądanie przesłania zawiera niepoprawne parametry. Może to oznaczać błąd we wtyczce lub próbę sfałszowania żądania."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:119
+msgid "The destination were the track file was uploaded cannot be found. This usually indicates an internal server issue."
+msgstr "Nie można znaleźć miejsca, do którego przesłano plik śladu. Zwykle oznacza to wewnętrzny problem serwera."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:120
+msgid "The destination were the track file was uploaded has been found, but is corrupt. This usually indicates a problem with the file itself or, less likely, an internal server issue."
+msgstr "Miejsce, do którego przesłano plik śladu, zostało znalezione, ale jest uszkodzone. Zwykle oznacza to problem z samym plikiem lub, rzadziej, wewnętrzny problem serwera."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:122
+msgid "The uploaded file was not a valid GPX / GeoJSON / KML file"
+msgstr "Przesłany plik nie jest poprawnym plikiem GPX / GeoJSON / KML"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:123
+msgid "Choose options"
+msgstr "Wybierz opcje"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:124
+msgid "{0} selected"
+msgstr "Wybrano: {0}"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:125
+msgid "Select all"
+msgstr "Zaznacz wszystko"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:126
+#: views/wpts-editor-launcher-metabox.php:56
+msgid "Trip summary information is present for this post"
+msgstr "Ten wpis ma informacje o wycieczce"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:127
+#: views/wpts-editor-launcher-metabox.php:57
+msgid "Trip summary information is not present for this post"
+msgstr "Ten wpis nie ma informacji o wycieczce"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:128
+#: views/wpts-editor-launcher-metabox.php:68
+msgid "Trip summary track is present for this post"
+msgstr "Ten wpis ma ślad wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:129
+#: views/wpts-editor-launcher-metabox.php:69
+msgid "Trip summary track is not present for this post"
+msgstr "Ten wpis nie ma śladu wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:130
+msgid "Are you sure you want to remove the trip summary information? This action cannot be undone!"
+msgstr "Czy na pewno chcesz usunąć informacje o wycieczce? Tej operacji nie można cofnąć!"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:131
+msgid "Are you sure you want to remove the trip summary track? This action cannot be undone!"
+msgstr "Czy na pewno chcesz usunąć ślad wycieczki? Tej operacji nie można cofnąć!"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:137
+msgid "The settings could not be saved due to a possible network error or an internal server issue"
+msgstr "Nie udało się zapisać ustawień z powodu możliwego błędu sieci lub wewnętrznego problemu serwera"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:138
+msgid "The settings could not be saved due to a possible internal server issue"
+msgstr "Nie udało się zapisać ustawień z powodu możliwego wewnętrznego problemu serwera"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:139
+msgid "Settings successfully saved"
+msgstr "Ustawienia zostały zapisane"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:140
+msgid "Saving settings. Please wait..."
+msgstr "Zapisywanie ustawień. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:147
+msgid "Item successfully saved"
+msgstr "Element został zapisany"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:148
+#: views/wpts-admin-lookup-data-management.php:120
+msgid "Add new item"
+msgstr "Dodaj nowy element"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:149
+msgid "Modify item"
+msgstr "Zmień element"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:150
+msgid "The item could not be saved due to a possible network error or an internal server issue"
+msgstr "Nie udało się zapisać elementu z powodu możliwego błędu sieci lub wewnętrznego problemu serwera"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:151
+msgid "The item could not be saved due to a possible internal server issue"
+msgstr "Nie udało się zapisać elementu z powodu możliwego wewnętrznego problemu serwera"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:152
+msgid "Please fill in all required fields."
+msgstr "Wypełnij wszystkie wymagane pola."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:153
+msgid "Confirm item removal"
+msgstr "Potwierdź usunięcie elementu"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:154
+msgid "The item could not be deleted due to a possible network error or an internal server issue"
+msgstr "Nie udało się usunąć elementu z powodu możliwego błędu sieci lub wewnętrznego problemu serwera"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:155
+msgid "The item could not be deleted due to a possible internal server issue"
+msgstr "Nie udało się usunąć elementu z powodu możliwego wewnętrznego problemu serwera"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:156
+msgid "The item has been successfully deleted"
+msgstr "Element został usunięty"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:157
+msgid "The lookup items could not be loaded due to a possible network error or an internal server issue"
+msgstr "Nie udało się wczytać wartości słownikowych z powodu możliwego błędu sieci lub wewnętrznego problemu serwera"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:158
+msgid "The lookup items could not be loaded"
+msgstr "Nie udało się wczytać wartości słownikowych"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:165
+msgid "Are you sure you want to execute the selected tool?"
+msgstr "Czy na pewno chcesz uruchomić wybrane narzędzie?"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:166
+msgid "The selected maintenance tool successfully executed."
+msgstr "Wybrane narzędzie konserwacji zostało uruchomione."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:167
+msgid "The selected maintenance tool could not be executed."
+msgstr "Nie udało się uruchomić wybranego narzędzia konserwacji."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:168
+msgid "The selected maintenance tool could not be executed due to a possible network issue. Please check your internet connection and try again."
+msgstr "Nie udało się uruchomić wybranego narzędzia konserwacji z powodu możliwego problemu z siecią. Sprawdź połączenie z internetem i spróbuj ponownie."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:174
+msgid "Minimum altitude:"
+msgstr "Wysokość minimalna:"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:175
+msgid "Maximum altitude:"
+msgstr "Wysokość maksymalna:"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:176
+msgid "Altitude:"
+msgstr "Wysokość:"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:177
+msgid "Distance:"
+msgstr "Odległość:"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:178
+#: views/helpers/controls.frontend.php:92
+msgid "(show)"
+msgstr "(pokaż)"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:179
+msgid "(hide)"
+msgstr "(ukryj)"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:185
+msgid "Loading help contents. Please wait..."
+msgstr "Wczytywanie pomocy. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:186
+msgid "The help contents could not be loaded due to a possible network error or an internal server issue."
+msgstr "Nie udało się wczytać pomocy z powodu możliwego błędu sieci lub wewnętrznego problemu serwera."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:187
+msgid "The help contents could not be loaded."
+msgstr "Nie udało się wczytać pomocy."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:193
+msgid "Loading audit log. Please wait..."
+msgstr "Wczytywanie dziennika zmian. Proszę czekać..."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/TranslatedScriptMessages.php:194
+msgid "The audit log could not be loaded!"
+msgstr "Nie udało się wczytać dziennika zmian!"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Viewer.php:119
+#: views/wpts-frontend.php:108
+msgid "Prosaic details"
+msgstr "Szczegóły praktyczne"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Viewer.php:120
+#: views/wpts-editor.php:86
+#: views/wpts-frontend.php:118
+msgid "Map"
+msgstr "Mapa"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Viewer.php:133
+msgid "Horizontally"
+msgstr "Poziomo"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: lib/Viewer.php:134
+msgid "Vertically"
+msgstr "Pionowo"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/helpers/controls.frontend.php:91
+#, php-format
+msgid "and %d more"
+msgstr "i %d więcej"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-detect-missing-track-files-result.php:38
+msgid "ID"
+msgstr "ID"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-detect-missing-track-files-result.php:39
+msgid "Title"
+msgstr "Tytuł"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-detect-missing-track-files-result.php:40
+#: views/wpts-admin-lookup-data-management.php:131
+msgid "Actions"
+msgstr "Działania"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-detect-missing-track-files-result.php:49
+msgid "View"
+msgstr "Zobacz"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-detect-missing-track-files-result.php:50
+#: views/wpts-admin-lookup-data-management.php:155
+#: views/wpts-editor-launcher-metabox.php:101
+#: views/wpts-log-editor.php:101
+#: views/wpts-log-editor.php:225
+msgid "Edit"
+msgstr "Edytuj"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-detect-missing-track-files-result.php:58
+msgid "No posts with missing track files found!"
+msgstr "Nie znaleziono wpisów z brakującymi plikami śladów!"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:35
+msgid "These rules are intended to block direct web access to the plugin storage directory and its contents. Generating or copying them does not change your server configuration."
+msgstr "Te reguły mają blokować bezpośredni dostęp przez internet do katalogu danych wtyczki i jego zawartości. Wygenerowanie ani skopiowanie ich nie zmienia konfiguracji serwera."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:41
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:42
+msgid "Copy code to clipboard"
+msgstr "Skopiuj kod do schowka"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:43
+msgid "Copied to clipboard."
+msgstr "Skopiowano do schowka."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:44
+msgid "Could not copy. Select the code and copy it manually."
+msgstr "Nie udało się skopiować. Zaznacz kod i skopiuj go ręcznie."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:48
+msgid "Nginx access rules"
+msgstr "Reguły dostępu Nginx"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:51
+msgid "How to apply these rules"
+msgstr "Jak zastosować te reguły"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:53
+msgid "Back up your Nginx configuration before editing it. If you cannot manage it yourself, send these rules to your hosting provider or server administrator."
+msgstr "Przed edycją zrób kopię zapasową konfiguracji Nginx. Jeśli nie zarządzasz nią sam, wyślij te reguły do dostawcy hostingu lub administratora serwera."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#. translators: 1: Nginx server block, 2: Nginx location block, 3: Apache configuration filename.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:57
+#, php-format
+msgid "Add both rules directly inside each %1$s block that serves the storage URL, including HTTP and HTTPS where applicable. Do not put them inside another %2$s block or in a %3$s file."
+msgstr "Dodaj obie reguły bezpośrednio w każdym bloku %1$s, który obsługuje adres URL katalogu danych, w razie potrzeby zarówno dla HTTP, jak i HTTPS. Nie umieszczaj ich w innym bloku %2$s ani w pliku %3$s."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:63
+msgid "Confirm that the paths match the public storage URL. Have your administrator check existing rules for conflicts, including duplicate or more specific locations."
+msgstr "Sprawdź, czy ścieżki odpowiadają publicznemu adresowi URL katalogu danych. Poproś administratora o sprawdzenie istniejących reguł pod kątem konfliktów, w tym zduplikowanych lub bardziej szczegółowych bloków location."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#. translators: 1: Nginx configuration test command, 2: Nginx configuration reload command.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:67
+#, php-format
+msgid "Test the configuration with %1$s. Only if the test succeeds, apply it with %2$s or the equivalent hosting control panel action. Use the commands and permissions required by your host."
+msgstr "Przetestuj konfigurację poleceniem %1$s. Tylko jeśli test się powiedzie, zastosuj ją poleceniem %2$s lub odpowiednią akcją w panelu hostingu. Używaj poleceń i uprawnień wymaganych przez dostawcę hostingu."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:72
+msgid "After reloading, request the direct URL of a known existing file in the storage directory without signing in and confirm an HTTP 403 response. Also check that your website and normal plugin features still work. A successful configuration test alone does not confirm access protection."
+msgstr "Po przeładowaniu otwórz bez logowania bezpośredni adres URL istniejącego pliku w katalogu danych i sprawdź, czy serwer zwraca odpowiedź HTTP 403. Sprawdź też, czy strona i zwykłe funkcje wtyczki nadal działają. Sam udany test konfiguracji nie potwierdza ochrony dostępu."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:75
+msgid "Nginx configuration documentation (opens in a new tab)"
+msgstr "Dokumentacja konfiguracji Nginx (otwiera się w nowej karcie)"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:79
+msgid "Disclaimer"
+msgstr "Zastrzeżenie"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:80
+msgid "These rules are provided as-is and require review for your server setup. The plugin neither applies them nor verifies that access is blocked. Incorrect configuration may expose files or disrupt your website."
+msgstr "Te reguły są udostępniane w obecnej postaci i wymagają sprawdzenia dla konfiguracji twojego serwera. Wtyczka ani ich nie stosuje, ani nie sprawdza, czy dostęp jest zablokowany. Błędna konfiguracja może ujawnić pliki lub zakłócić działanie strony."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/maintenance/wpts-nginx-access-directives-helper-result.php:81
+msgid "Protection is limited to the URL paths covered by the rules on the servers where they are applied. Custom log directories, alternate URLs, aliases and CDN copies may require separate protection. These rules do not replace access checks in the plugin."
+msgstr "Ochrona obejmuje tylko ścieżki URL objęte regułami na serwerach, na których je zastosowano. Własne katalogi dzienników, alternatywne adresy URL, aliasy i kopie w sieciach CDN mogą wymagać osobnej ochrony. Te reguły nie zastępują kontroli dostępu we wtyczce."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:43
+#: views/wpts-editor.php:81
+msgid "Info"
+msgstr "Informacje"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:56
+msgid "Current Version"
+msgstr "Aktualna wersja"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:60
+msgid "License"
+msgstr "Licencja"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:64
+msgid "Author"
+msgstr "Autor"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:70
+msgid "Minimum WordPress Version"
+msgstr "Minimalna wersja WordPressa"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:74
+msgid "Your WordPress Version"
+msgstr "Twoja wersja WordPressa"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:78
+msgid "Minimum PHP Version"
+msgstr "Minimalna wersja PHP"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:82
+msgid "Your PHP Version"
+msgstr "Twoja wersja PHP"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:86
+msgid "Project source"
+msgstr "Kod źródłowy projektu"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:87
+msgid "Github"
+msgstr "GitHub"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:94
+msgid "Buy me a coffee :)"
+msgstr "Postaw mi kawę :)"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:98
+msgid "Get Support"
+msgstr "Uzyskaj pomoc"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-about.php:105
+msgid "Changelog"
+msgstr "Lista zmian"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:61
+msgid "Edit Lookup Data Item"
+msgstr "Edytuj wartość słownikową"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:62
+#: views/wpts-listing-inline-scripts.php:50
+#: views/wpts-listing-inline-scripts.php:58
+msgid "Close"
+msgstr "Zamknij"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:69
+#: views/wpts-admin-lookup-data-management.php:129
+msgid "Default label"
+msgstr "Etykieta domyślna"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:73
+msgid "Translated label"
+msgstr "Etykieta przetłumaczona"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:79
+msgid "Save item"
+msgstr "Zapisz element"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:80
+#: views/wpts-log-editor.php:176
+msgid "Cancel"
+msgstr "Anuluj"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:89
+msgid "Manage for"
+msgstr "Zarządzaj dla"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:93
+msgid "Lookup type:"
+msgstr "Typ wartości słownikowej:"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:101
+msgid "and"
+msgstr "i"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:104
+msgid "Language:"
+msgstr "Język:"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:116
+msgid "Lookup data items"
+msgstr "Wartości słownikowe"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:121
+msgid "Reload list"
+msgstr "Odśwież listę"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:130
+msgid "Label"
+msgstr "Etykieta"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-lookup-data-management.php:156
+#: views/wpts-admin-system-logs.php:112
+#: views/wpts-log-editor.php:102
+#: views/wpts-log-editor.php:226
+msgid "Delete"
+msgstr "Usuń"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-maintenance.php:51
+msgid "Available tools"
+msgstr "Dostępne narzędzia"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-maintenance.php:56
+msgid "Select one"
+msgstr "Wybierz"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-maintenance.php:68
+msgid "Execute"
+msgstr "Uruchom"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-maintenance.php:76
+msgid "Execution result"
+msgstr "Wynik działania"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:54
+msgid "Chose a pre-defined tile layer service"
+msgstr "Wybierz predefiniowaną usługę warstwy kafelków"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:69
+#: views/wpts-admin-settings.php:324
+msgid "This tile layer requires an API key from the service provider"
+msgstr "Ta warstwa kafelków wymaga klucza API od dostawcy usługi"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:78
+msgid "View details"
+msgstr "Zobacz szczegóły"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:84
+msgid "Use this tile layer"
+msgstr "Użyj tej warstwy kafelków"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:97
+msgid "Menu"
+msgstr "Menu"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:107
+msgid "General Settings"
+msgstr "Ustawienia ogólne"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:116
+msgid "Viewer settings"
+msgstr "Ustawienia przeglądarki wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:125
+msgid "Map Settings"
+msgstr "Ustawienia mapy"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:132
+msgid "Options"
+msgstr "Opcje"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:143
+msgid "These settings control various aspects that do not belong to any one topic"
+msgstr "Te ustawienia dotyczą różnych opcji, które nie pasują do żadnego innego tematu"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:147
+msgid "Unit system"
+msgstr "System jednostek"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:168
+msgid "These settings configure the trip summary viewer"
+msgstr "Te ustawienia konfigurują przeglądarkę podsumowania wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:172
+msgid "Show teaser?"
+msgstr "Pokazywać zapowiedź?"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:184
+msgid "Top teaser text"
+msgstr "Tekst zapowiedzi na górze"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:193
+msgid "Bottom teaser text"
+msgstr "Tekst zapowiedzi na dole"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:202
+msgid "Initial viewer tab"
+msgstr "Karta otwierana na początku"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:217
+msgid "Chose how multi-value items are laid out"
+msgstr "Wybierz, jak układane są elementy z wieloma wartościami"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:232
+msgid "Chose how many values of a multi-valued item are displayed"
+msgstr "Wybierz, ile wartości elementu wielowartościowego jest wyświetlanych"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:245
+msgid "Enable JSON-LD frontend data"
+msgstr "Włącz dane JSON-LD na stronie"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:263
+msgid "These settings configure the map component"
+msgstr "Te ustawienia konfigurują mapę"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:267
+msgid "Tile layer URL template"
+msgstr "Szablon adresu URL warstwy kafelków"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:280
+msgid "... or chose pre-defined"
+msgstr "... lub wybierz predefiniowaną"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:287
+msgid "Tile layer attribution URL"
+msgstr "Adres URL źródła danych warstwy kafelków"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:299
+msgid "Tile layer attribution text"
+msgstr "Tekst źródła danych warstwy kafelków"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:311
+msgid "Tile layer API key"
+msgstr "Klucz API warstwy kafelków"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:330
+msgid "Enable map fullscreen mode?"
+msgstr "Włączyć tryb pełnoekranowy mapy?"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:342
+msgid "Show magnifying glass?"
+msgstr "Pokazywać lupę?"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:354
+msgid "Show map scale?"
+msgstr "Pokazywać skalę mapy?"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:366
+msgid "Show minimum & maximum altitude?"
+msgstr "Pokazywać wysokość minimalną i maksymalną?"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:378
+msgid "Show altitude profile?"
+msgstr "Pokazywać profil wysokości?"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:390
+msgid "Allow track download?"
+msgstr "Zezwolić na pobieranie śladu?"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:402
+msgid "Track line colour"
+msgstr "Kolor linii śladu"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:414
+msgid "Track line weight"
+msgstr "Grubość linii śladu"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:427
+msgid "Map height"
+msgstr "Wysokość mapy"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-settings.php:446
+msgid "Save settings"
+msgstr "Zapisz ustawienia"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-system-logs.php:53
+msgid "System log files"
+msgstr "Pliki dzienników systemowych"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-system-logs.php:55
+msgid "Debug logs"
+msgstr "Dzienniki debugowania"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-system-logs.php:59
+msgid "Debug logging is currently disabled. Only showing existing debug log files."
+msgstr "Dziennik debugowania jest obecnie wyłączony. Wyświetlane są tylko istniejące pliki dziennika debugowania."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-system-logs.php:64
+msgid "There are no debug log files available"
+msgstr "Brak plików dziennika debugowania"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-system-logs.php:79
+msgid "Error logs"
+msgstr "Dzienniki błędów"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-system-logs.php:83
+msgid "Error logging is currently disabled. Only showing existing error log files."
+msgstr "Dziennik błędów jest obecnie wyłączony. Wyświetlane są tylko istniejące pliki dziennika błędów."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-system-logs.php:88
+msgid "There are no error log files available"
+msgstr "Brak plików dziennika błędów"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-system-logs.php:106
+msgid "Log file contents"
+msgstr "Zawartość pliku dziennika"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-system-logs.php:110
+msgid "Download"
+msgstr "Pobierz"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-system-logs.php:111
+msgid "Reload"
+msgstr "Odśwież"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-admin-system-logs.php:119
+msgid "The log file is too large. Only displaying the last 200 lines."
+msgstr "Plik dziennika jest za duży. Wyświetlanych jest tylko ostatnich 200 wierszy."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-audit-log.php:65
+#: views/wpts-audit-log.php:111
+msgid "Date created"
+msgstr "Data utworzenia"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-audit-log.php:73
+#: views/wpts-audit-log.php:119
+msgid "Date last updated"
+msgstr "Data ostatniej aktualizacji"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-audit-log.php:81
+#: views/wpts-audit-log.php:127
+msgid "Last updated by"
+msgstr "Ostatnio zaktualizowane przez"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-button.php:35
+#: views/wpts-editor.php:61
+#: views/wpts-editor.php:68
+msgid "Edit trip summary"
+msgstr "Edytuj podsumowanie wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor-launcher-metabox.php:94
+#: views/wpts-editor.php:102
+msgid "Quick actions"
+msgstr "Szybkie działania"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor-launcher-metabox.php:98
+msgid "Click here to edit trip summary information and/or track"
+msgstr "Kliknij tutaj, aby edytować informacje o wycieczce i/lub ślad"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor-quick-actions-tooltip.php:41
+#: views/wpts-editor-quick-actions.php:53
+msgid "Download track"
+msgstr "Pobierz ślad"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:103
+msgid "Save"
+msgstr "Zapisz"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:114
+msgid "Chose the type of your tour"
+msgstr "Wybierz rodzaj wycieczki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:141
+#: views/wpts-editor.php:207
+#: views/wpts-editor.php:265
+#: views/wpts-frontend.php:143
+#: views/wpts-frontend.php:151
+#: views/wpts-frontend.php:159
+msgid "Total distance"
+msgstr "Całkowita odległość"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:145
+#: views/wpts-editor.php:211
+#: views/wpts-frontend.php:144
+#: views/wpts-frontend.php:152
+msgid "Total climb"
+msgstr "Całkowite przewyższenie"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:152
+#: views/wpts-editor.php:218
+msgid "-- Choose an option --"
+msgstr "-- Wybierz opcję --"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:157
+#: views/wpts-editor.php:173
+#: views/wpts-editor.php:185
+#: views/wpts-editor.php:197
+#: views/wpts-editor.php:223
+#: views/wpts-editor.php:239
+#: views/wpts-editor.php:251
+#: views/wpts-editor.php:284
+#: views/wpts-editor.php:296
+#: views/wpts-editor.php:308
+#: views/wpts-editor.php:320
+msgid "No items to select from. Visit the lookup data management page to add some."
+msgstr "Brak elementów do wyboru. Dodaj je na stronie zarządzania wartościami słownikowymi."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:162
+#: views/wpts-editor.php:228
+#: views/wpts-frontend.php:146
+#: views/wpts-frontend.php:154
+msgid "Access information"
+msgstr "Informacje o dojeździe"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:256
+msgid "Route markers"
+msgstr "Oznakowanie trasy"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:269
+#: views/wpts-frontend.php:160
+msgid "Exchanged trains"
+msgstr "Przesiadki"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:273
+#: views/wpts-frontend.php:161
+msgid "Line gauge"
+msgstr "Rozstaw szyn"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:330
+msgid "Upload a GPX or GeoJSON or KML track file"
+msgstr "Prześlij plik śladu GPX, GeoJSON lub KML"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:336
+msgid "Chose file"
+msgstr "Wybierz plik"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:353
+#: views/wpts-frontend.php:175
+msgid "The map could not be loaded due to either a network error or a possible server issue."
+msgstr "Nie udało się wczytać mapy z powodu błędu sieci lub możliwego problemu serwera."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-editor.php:354
+#: views/wpts-frontend.php:176
+msgid "Retry"
+msgstr "Spróbuj ponownie"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend-route-log.php:65
+msgid "There are no log entries yet"
+msgstr "Nie ma jeszcze wpisów w dzienniku"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:97
+msgid "Scroll tabs left"
+msgstr "Przewiń karty w lewo"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:131
+msgid "Scroll tabs right"
+msgstr "Przewiń karty w prawo"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:147
+#: views/wpts-frontend.php:155
+msgid "Open during seasons"
+msgstr "Dostępne w porach roku"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:149
+msgid "Recommended bike type"
+msgstr "Zalecany typ roweru"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:157
+msgid "Path markers"
+msgstr "Oznakowanie szlaku"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:163
+msgid "Line status"
+msgstr "Stan linii"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:164
+msgid "Electrification status"
+msgstr "Stan elektryfikacji"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:165
+msgid "Line type"
+msgstr "Rodzaj linii"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:214
+msgid "Trip data by WP-Trip-Summary"
+msgstr "Dane wycieczki: WP-Trip-Summary"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:214
+msgid ", made with ❤️ in Bucharest."
+msgstr ", stworzone z ❤️ w Bukareszcie."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-help.php:40
+msgid "WP Trip Summary Help"
+msgstr "Pomoc WP Trip Summary"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-help.php:45
+msgid "Use the selector below to change the language for displaying the help contents:"
+msgstr "Wybierz poniżej język, w którym ma być wyświetlana pomoc:"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-help.php:61
+msgid "No help contents has been found. This usually indicates some problems with the help content files that have been distributed with the plug-in. Please check your website file structure."
+msgstr "Nie znaleziono treści pomocy. Zwykle oznacza to problem z plikami pomocy dostarczonymi z wtyczką. Sprawdź strukturę plików strony."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-listing-inline-scripts.php:49
+msgid "Audit log"
+msgstr "Dziennik zmian"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:71
+msgid "Who"
+msgstr "Kto"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:72
+msgid "When"
+msgstr "Kiedy"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:73
+msgid "Time"
+msgstr "Czas"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:74
+msgid "Vehicle"
+msgstr "Pojazd"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:75
+msgid "Gear"
+msgstr "Sprzęt"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:76
+msgid "Is public"
+msgstr "Publiczny"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:118
+msgid "No log entries"
+msgstr "Brak wpisów w dzienniku"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:124
+msgid "Add log entry"
+msgstr "Dodaj wpis do dziennika"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:129
+msgid "Clear all log entries"
+msgstr "Usuń wszystkie wpisy z dziennika"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:145
+msgid "Who (rider)"
+msgstr "Kto (uczestnik)"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:149
+msgid "When (date - yyyy-mm-dd)"
+msgstr "Kiedy (data - rrrr-mm-dd)"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:153
+msgid "Time (how many hours spent)"
+msgstr "Czas (ile godzin)"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:157
+msgid "Vehicle used (e.g. bike make and model)"
+msgstr "Użyty pojazd (np. marka i model roweru)"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:161
+msgid "Gear (notes about what equipment was used)"
+msgstr "Sprzęt (uwagi o użytym wyposażeniu)"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:165
+msgid "Other notes"
+msgstr "Inne uwagi"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:169
+msgid "Display publicly"
+msgstr "Pokaż publicznie"
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-log-editor.php:175
+msgid "Save entry"
+msgstr "Zapisz wpis"

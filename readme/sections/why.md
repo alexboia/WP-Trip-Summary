@@ -8,4 +8,4 @@ Readers of a travel post want answers before they read the story: how long is th
 - ⛰️ **Interactive maps with elevation profiles.** Visitors can pan, zoom, go full screen, magnify parts of the route, see its highest and lowest points and explore the altitude profile.
 - 📓 **Rider's log.** Keep a record of everyone who rode or walked the route, including dates, time spent, gear and notes. You choose which entries are public.
 - 🔎 **Search-engine friendly.** Optionally add schema.org `Place` structured data (JSON-LD) to posts that have a track.
-- 🌍 **Ready for your audience.** The plugin is available in English, French, German and Romanian, and it supports metric and imperial units.
+- 🌍 **Ready for your audience.** The plugin is available in English, French, German, Polish and Romanian, and it supports metric and imperial units.

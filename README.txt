@@ -4,7 +4,7 @@ Donate link: https://ko-fi.com/alexandruboia
 Tags: trip, summary, map, gpx, travel
 Requires at least: 7.0.0
 Tested up to: 7.1.4
-Stable tag: 0.3.3
+Stable tag: 0.3.4
 Requires PHP: 8.3.0
 License: Modified BSD License
 License URI: https://opensource.org/licenses/BSD-3-Clause
@@ -22,7 +22,7 @@ Readers of a travel post want answers before they read the story: how long is th
 - ⛰️ **Interactive maps with elevation profiles.** Visitors can pan, zoom, go full screen, magnify parts of the route, see its highest and lowest points and explore the altitude profile.
 - 📓 **Rider's log.** Keep a record of everyone who rode or walked the route, including dates, time spent, gear and notes. You choose which entries are public.
 - 🔎 **Search-engine friendly.** Optionally add schema.org `Place` structured data (JSON-LD) to posts that have a track.
-- 🌍 **Ready for your audience.** The plugin is available in English, French, German and Romanian, and it supports metric and imperial units.
+- 🌍 **Ready for your audience.** The plugin is available in English, French, German, Polish and Romanian, and it supports metric and imperial units.
 
 = Watch WP Trip Summary in action =
 
@@ -116,9 +116,14 @@ The box is described by its south-west and north-east corners: `Lat1 Lng1 Lat2 L
 - English (default): `en_US`
 - French: `fr_FR`
 - German: `de_DE`
+- Polish (machine translation): `pl_PL`
 - Romanian: `ro_RO`
 
-The German translation was partly contributed by [Nico](https://wordpress.org/support/users/nida78/).
+The German translation was partly contributed by [Nico](https://wordpress.org/support/users/nida78/) and is based on the community translation from [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/wp-trip-summary/). The strings the community had not yet translated were completed with machine translation.
+
+The Polish translation is entirely machine-made and has not yet been reviewed by a native speaker.
+
+Machine-translated strings are marked as such in the translation files. If you speak German or Polish, you can help by correcting them on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/wp-trip-summary/).
 
 Would you like WP Trip Summary in your language? [Open an issue](https://github.com/alexboia/WP-Trip-Summary/issues/new/choose) and help translate it.
 

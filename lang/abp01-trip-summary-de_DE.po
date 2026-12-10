@@ -1,219 +1,220 @@
-# Translation of Plugins - WP Trip Summary - Development (trunk) in German
-# This file is distributed under the same license as the Plugins - WP Trip Summary - Development (trunk) package.
 msgid ""
 msgstr ""
-"Project-Id-Version: WP Trip Summary 0.3.3\n"
+"Project-Id-Version: WP Trip Summary 0.3.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-trip-summary\n"
-"POT-Creation-Date: 2026-11-05T16:59:24+00:00\n"
-"PO-Revision-Date: 2026-11-05 19:03+0200\n"
+"POT-Creation-Date: 2026-12-10 12:02+0000\n"
+"PO-Revision-Date: 2026-12-10 12:02+0000\n"
 "Last-Translator: \n"
-"Language-Team: \n"
-"Language: de\n"
+"Language-Team: German, https://translate.wordpress.org/projects/wp-plugins/wp-trip-summary/\n"
+"Language: de_DE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: GNU gettext-tools 0.26\n"
 
 #. Plugin Name of the plugin
 #: abp01-plugin-main.php
 msgid "WP Trip Summary"
 msgstr "WP Trip Summary"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #. Plugin URI of the plugin
 #: abp01-plugin-main.php
-msgid "https://github.com/alexboia/WP-Trip-Summary"
-msgstr "https://github.com/alexboia/WP-Trip-Summary"
+msgid "https://wp-trip-summary.org"
+msgstr "https://wp-trip-summary.org"
 
 #. Description of the plugin
 #: abp01-plugin-main.php
-msgid ""
-"Aids a travel blogger to add structured information about his tours (biking, "
-"hiking, train travels etc.)"
-msgstr ""
-"Unterstützt einen Reiseblogger dabei, strukturierte Informationen über seine "
-"Touren (Radfahren, Wandern, Bahnreisen usw.) hinzuzufügen."
+msgid "Aids a travel blogger to add structured information about his tours (biking, hiking, train travels etc.)"
+msgstr "Unterstützt einen Reiseblogger dabei, strukturierte Informationen zu seinen Touren (Radfahren, Wandern, Zugreisen usw.) hinzuzufügen."
 
 #. Author of the plugin
 #: abp01-plugin-main.php
 msgid "Alexandru Boia"
 msgstr "Alexandru Boia"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #. Author URI of the plugin
 #: abp01-plugin-main.php
-msgid "http://alexboia.net"
-msgstr "http://alexboia.net"
+msgid "https://alexboia.net"
+msgstr "https://alexboia.net"
 
-#: abp01-plugin-functions.php:542
+#: abp01-plugin-functions.php:544
 msgid "Bike type"
 msgstr "Fahrradtyp"
 
-#: abp01-plugin-functions.php:544 views/wpts-frontend.php:125
-#: views/wpts-frontend.php:133
+#: abp01-plugin-functions.php:546
+#: views/wpts-frontend.php:145
+#: views/wpts-frontend.php:153
 msgid "Difficulty level"
 msgstr "Schwierigkeitsgrad"
 
-#: abp01-plugin-functions.php:546 views/wpts-frontend.php:128
-#: views/wpts-frontend.php:136
-msgid "Path surface type"
-msgstr "Oberflächentyp des Weges"
-
 #: abp01-plugin-functions.php:548
-msgid "Railroad electrification status"
-msgstr "Elektrifizierungsstatus der Bahn"
+#: views/wpts-frontend.php:148
+#: views/wpts-frontend.php:156
+msgid "Path surface type"
+msgstr "Oberfläche des Weges"
 
 #: abp01-plugin-functions.php:550
-msgid "Railroad line status"
-msgstr "Status der Bahnlinie"
+msgid "Railroad electrification status"
+msgstr "Elektrifizierungstatus der Eisenbahnstrecke"
 
 #: abp01-plugin-functions.php:552
-msgid "Railroad line type"
-msgstr "Typ der Bahnlinie"
+msgid "Railroad line status"
+msgstr "Status der Eisenbahnstrecke"
 
-#: abp01-plugin-functions.php:554 views/wpts-frontend.php:142
+#: abp01-plugin-functions.php:554
+msgid "Railroad line type"
+msgstr "Typ der Eisenbahnstrecke"
+
+#: abp01-plugin-functions.php:556
+#: views/wpts-frontend.php:162
 msgid "Railroad operators"
 msgstr "Eisenbahnbetreiber"
 
-#: abp01-plugin-functions.php:556
+#: abp01-plugin-functions.php:558
 msgid "Recommended seasons"
 msgstr "Empfohlene Jahreszeiten"
 
-#: abp01-plugin-functions.php:708
+#: abp01-plugin-functions.php:711
 msgid "hour"
 msgid_plural "hours"
-msgstr[0] "stunde"
-msgstr[1] "stunden"
+msgstr[0] "Stunde"
+msgstr[1] "Stunden"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:66
 msgid "Overview"
 msgstr "Überblick"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:68
 msgid "A day in the mountains"
 msgstr "Ein Tag in den Bergen"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:69
-msgid ""
-"This sample trip follows a quiet valley before climbing to an open ridge. "
-"Leave time for a picnic and a few stops to enjoy the scenery."
-msgstr ""
-"Diese Beispieltour führt durch ein ruhiges Tal und steigt dann zu einem "
-"offenen Bergrücken auf. Planen Sie Zeit für ein Picknick und einige Pausen "
-"ein, um die Landschaft zu genießen."
+msgid "This sample trip follows a quiet valley before climbing to an open ridge. Leave time for a picnic and a few stops to enjoy the scenery."
+msgstr "Diese Beispieltour führt durch ein ruhiges Tal und steigt dann zu einem offenen Bergrücken auf. Plane Zeit für ein Picknick und einige Pausen ein, um die Landschaft zu genießen."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:71
 msgid "Illustration of mountain peaks under a sunny sky."
 msgstr "Illustration von Berggipfeln unter einem sonnigen Himmel."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:74
 msgid "Getting there"
 msgstr "Anreise"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:76
 msgid "Start at the trailhead"
-msgstr "Start am Beginn des Wanderwegs"
+msgstr "Start am Ausgangspunkt"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:77
-msgid ""
-"The example route begins at the edge of the village. Follow the winding path "
-"towards the hills and use the signpost as a meeting point."
-msgstr ""
-"Die Beispielroute beginnt am Dorfrand. Folgen Sie dem gewundenen Weg in "
-"Richtung der Hügel und nutzen Sie den Wegweiser als Treffpunkt."
+msgid "The example route begins at the edge of the village. Follow the winding path towards the hills and use the signpost as a meeting point."
+msgstr "Die Beispielroute beginnt am Dorfrand. Folge dem gewundenen Weg in Richtung der Hügel und nutze den Wegweiser als Treffpunkt."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:79
 msgid "Illustration of a signpost beside a winding trail."
 msgstr "Illustration eines Wegweisers neben einem gewundenen Wanderweg."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:82
 msgid "Highlights"
 msgstr "Höhepunkte"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:84
 msgid "Pause by the lake"
 msgstr "Pause am See"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:85
-msgid ""
-"A small lake makes a pleasant halfway stop on this imaginary itinerary. Look "
-"for the reflection of the surrounding peaks and take a photograph before "
-"continuing."
-msgstr ""
-"Ein kleiner See bietet auf halber Strecke dieser imaginären Route einen "
-"angenehmen Rastplatz. Achten Sie auf die Spiegelung der umliegenden Gipfel "
-"und machen Sie ein Foto, bevor Sie weitergehen."
+msgid "A small lake makes a pleasant halfway stop on this imaginary itinerary. Look for the reflection of the surrounding peaks and take a photograph before continuing."
+msgstr "Ein kleiner See ist auf halber Strecke dieser erfundenen Route ein angenehmer Rastplatz. Achte auf die Spiegelung der umliegenden Gipfel und mach ein Foto, bevor du weitergehst."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:87
 msgid "Illustration of a blue lake surrounded by mountains."
 msgstr "Illustration eines blauen Sees, umgeben von Bergen."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:90
 msgid "Equipment"
 msgstr "Ausrüstung"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:92
 msgid "Pack for the day"
 msgstr "Für den Tag packen"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:93
-msgid ""
-"Use this tab for a short packing list: a water bottle, a snack, a waterproof "
-"layer and a map. Replace this sample text with equipment notes for your own "
-"trip."
-msgstr ""
-"Nutzen Sie diese Registerkarte für eine kurze Packliste: eine Wasserflasche, "
-"einen Snack, eine wasserdichte Jacke und eine Karte. Ersetzen Sie diesen "
-"Beispieltext durch Ausrüstungshinweise für Ihre eigene Tour."
+msgid "Use this tab for a short packing list: a water bottle, a snack, a waterproof layer and a map. Replace this sample text with equipment notes for your own trip."
+msgstr "Nutze diesen Tab für eine kurze Packliste: eine Wasserflasche, einen Snack, eine wasserdichte Jacke und eine Karte. Ersetze diesen Beispieltext durch Hinweise zur Ausrüstung für deine eigene Tour."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:95
 msgid "Illustration of a hiking backpack and a water bottle."
 msgstr "Illustration eines Wanderrucksacks und einer Wasserflasche."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:98
 msgid "Field notes"
 msgstr "Unterwegs notiert"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:100
 msgid "Remember the little things"
-msgstr "Die kleinen Dinge in Erinnerung behalten"
+msgstr "Die kleinen Dinge nicht vergessen"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:101
-msgid ""
-"Finish the example with a few personal impressions: the quiet forest, the "
-"view from the ridge and a favourite rest stop. This final tab also helps "
-"exercise a crowded viewer navigation bar."
-msgstr ""
-"Schließen Sie das Beispiel mit einigen persönlichen Eindrücken ab: der "
-"ruhige Wald, die Aussicht vom Bergrücken und ein Lieblingsrastplatz. Diese "
-"letzte Registerkarte hilft auch dabei, eine volle Navigationsleiste des "
-"Viewers zu testen."
+msgid "Finish the example with a few personal impressions: the quiet forest, the view from the ridge and a favourite rest stop. This final tab also helps exercise a crowded viewer navigation bar."
+msgstr "Schließe das Beispiel mit ein paar persönlichen Eindrücken ab: der ruhige Wald, die Aussicht vom Bergrücken und ein Lieblingsrastplatz. Dieser letzte Tab hilft auch dabei, eine volle Navigationsleiste des Viewers zu testen."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:103
 msgid "Illustration of a tent in a clearing beneath the evening sky."
 msgstr "Illustration eines Zeltes auf einer Lichtung unter dem Abendhimmel."
+
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#. translators: %s: The title of the post displayed by the trip viewer.
+#: examples/e04-overriding-viewer-subtitle/plugin.php:70
+#, php-format
+msgid "Exploring: %s"
+msgstr "Unterwegs: %s"
 
 #: lib/display/postListing/RouteTypeFilterDataSource.php:39
 msgid "All route types"
 msgstr "Alle Routentypen"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: lib/display/postListing/RouteTypeFilterDecorator.php:49
 msgid "Filter by route type"
-msgstr "Filtern Sie nach Routentyp"
+msgstr "Nach Routentyp filtern"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: lib/display/postListing/TripSummaryRouteTypeColumnsDecorator.php:49
 msgid "Route type"
 msgstr "Routentyp"
 
 #: lib/display/postListing/TripSummaryStatusColumn.php:47
 #: lib/pluginModules/RouteLogPluginModule.php:576
-#: lib/TranslatedScriptMessages.php:41 views/wpts-log-editor.php:98
+#: lib/TranslatedScriptMessages.php:41
+#: views/wpts-log-editor.php:98
 #: views/wpts-log-editor.php:219
 msgid "Yes"
 msgstr "Ja"
 
 #: lib/display/postListing/TripSummaryStatusColumn.php:48
 #: lib/pluginModules/RouteLogPluginModule.php:577
-#: lib/TranslatedScriptMessages.php:42 views/wpts-log-editor.php:99
+#: lib/TranslatedScriptMessages.php:42
+#: views/wpts-log-editor.php:99
 #: views/wpts-log-editor.php:221
 msgid "No"
 msgstr "Nein"
@@ -223,12 +224,14 @@ msgid "Not available"
 msgstr "Nicht verfügbar"
 
 #: lib/display/postListing/TripSummaryStatusColumnsDecorator.php:46
-#: views/wpts-audit-log.php:62 views/wpts-editor-launcher-metabox.php:61
+#: views/wpts-audit-log.php:62
+#: views/wpts-editor-launcher-metabox.php:61
 msgid "Trip summary info"
 msgstr "Trip Summary Info"
 
 #: lib/display/postListing/TripSummaryStatusColumnsDecorator.php:55
-#: views/wpts-audit-log.php:108 views/wpts-editor-launcher-metabox.php:73
+#: views/wpts-audit-log.php:108
+#: views/wpts-editor-launcher-metabox.php:73
 msgid "Trip summary track"
 msgstr "Trip Summary Route"
 
@@ -236,23 +239,24 @@ msgstr "Trip Summary Route"
 msgid "Default"
 msgstr "Standard"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: lib/maintenanceTool/ClearAllData.php:66
 msgid "Clear all trip summary related data (cannot be undone)"
-msgstr ""
-"Lösche alle Daten, die mit Plugin zusammenhängen (kann nicht rückgängig "
-"gemacht werden)"
+msgstr "Alle Daten, die mit dem Plugin zusammenhängen, werden gelöscht (kann nicht rückgängig gemacht werden)"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: lib/maintenanceTool/ClearCache.php:55
 msgid "Clear track data cache"
-msgstr "Leere Cache der Routendaten"
+msgstr "Cache der Routendaten wird geleert"
 
 #: lib/maintenanceTool/DetectMissingTracks.php:108
 msgid "Detect missing track files"
-msgstr "Finde fehlende Routen-Dateien"
+msgstr "Fehlende Routen-Dateien werden gesucht"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: lib/maintenanceTool/NginxAccessDirectivesHelper.php:72
 msgid "Nginx Access Directives Helper"
-msgstr "Assistent für Nginx-Zugriffsdirektiven"
+msgstr "Assistent für Nginx-Zugriffsregeln"
 
 #: lib/Plugin.php:148
 msgid "Could not activate plug-in: activation failure."
@@ -265,44 +269,41 @@ msgstr "Kann das Plugin nicht aktivieren: Anforderungen sind nicht erfüllt."
 #: lib/Plugin.php:178
 #, php-format
 msgid "Minimum required PHP version is %s"
-msgstr "Die erforderliche Mindestversion von PHP ist %s"
+msgstr "Die kleinste erforderliche PHP Version ist %s"
 
 #: lib/Plugin.php:180
 #, php-format
 msgid "Minimum required WP version is %s"
-msgstr "Die erforderliche Mindestversion von WP ist %s"
+msgstr "Die kleinste erforderliche WP Version ist %s"
 
 #: lib/Plugin.php:182
 msgid "LIBXML support was not found on your system"
-msgstr "LIBXML-Unterstützung wurde auf Ihrem System nicht gefunden"
+msgstr "LIBXML Support wurde in deinem System nicht gefunden"
 
 #: lib/Plugin.php:184
-msgid ""
-"Mysqli extension was not found on your system or is not fully compatible"
-msgstr ""
-"Die Mysqli-Erweiterung wurde auf Ihrem System nicht gefunden oder ist nicht "
-"vollständig kompatibel"
+msgid "Mysqli extension was not found on your system or is not fully compatible"
+msgstr "Mysqli Extension wurde in deinem System nicht gefunden oder ist nicht vollständig kompatibel"
 
 #: lib/Plugin.php:186
 msgid "MySQL spatial support was not found on your system"
-msgstr "Auf Ihrem System wurde keine MySQL-Spatial-Unterstützung gefunden"
+msgstr "MySQL Spatial Support wurde in deinem System nicht gefunden"
 
 #: lib/Plugin.php:188
 msgid "We could not check whether your system fully supports this plug-in."
-msgstr ""
-"We konnten nicht prüfen, ob dein System das Plugin vollständig unterstützt."
+msgstr "Wir konnten nicht prüfen, ob dein System das Plugin vollständig unterstützt."
 
 #: lib/Plugin.php:197
 msgid "Activation error"
 msgstr "Aktivierungsfehler"
 
-#: lib/pluginModules/AboutPagePluginModule.php:74 views/wpts-admin-about.php:39
+#: lib/pluginModules/AboutPagePluginModule.php:74
+#: views/wpts-admin-about.php:39
 msgid "About WP Trip Summary"
 msgstr "Über WP Trip Summary"
 
 #: lib/pluginModules/AboutPagePluginModule.php:75
 msgid "About"
-msgstr "Über Trip Summary"
+msgstr "Über"
 
 #: lib/pluginModules/AdminTripSummaryAuditLogPluginModule.php:150
 #: lib/pluginModules/AdminTripSummaryAuditLogPluginModule.php:235
@@ -310,55 +311,48 @@ msgid "Trip summary audit log"
 msgstr "Trip Summary Audit-Log"
 
 #: lib/pluginModules/AdminTripSummaryEditorPluginModule.php:261
-#: views/wpts-frontend.php:66
+#: views/wpts-frontend.php:84
 msgid "Trip summary"
 msgstr "Trip Summary"
 
 #: lib/pluginModules/AdminTripSummaryEditorPluginModule.php:406
 #: lib/pluginModules/AdminTripSummaryEditorPluginModule.php:434
 msgid "The data could not be saved due to a possible database error"
-msgstr ""
-"Die Daten konnten aufgrund eines möglichen Datenbankfehlers nicht "
-"gespeichert werden"
+msgstr "Die Daten konnten aufgrund eines Fehlers der Datenbank nicht gespeichert werden."
 
 #: lib/pluginModules/AdminTripSummaryEditorPluginModule.php:565
 msgid "The data could not be updated due to a possible database error"
-msgstr ""
-"Die Daten konnten aufgrund eines möglichen Datenbankfehlers nicht "
-"aktualisiert werden"
+msgstr "Die Daten konnten aufgrund eines Fehlers der Datenbank nicht aktualisiert werden."
 
 #: lib/pluginModules/GetTrackDataPluginModule.php:102
 msgid "Track file not found or is not readable"
-msgstr "Die GPS-Trackdatei wurde nicht gefunden oder ist nicht lesbar"
+msgstr "Die Routendatei wurde nicht gefunden oder konnte nicht gelesen werden"
 
 #: lib/pluginModules/LookupDataManagementPluginModule.php:174
 #: lib/pluginModules/LookupDataManagementPluginModule.php:175
 #: views/wpts-admin-lookup-data-management.php:54
 msgid "Lookup data management"
-msgstr "Datenverwaltung nachschlagen"
+msgstr "Verwaltung der Suchbegriffe"
 
 #: lib/pluginModules/LookupDataManagementPluginModule.php:320
 msgid "The lookup item could not be created"
 msgstr "Der Suchbegriff konnte nicht erstellt werden"
 
 #: lib/pluginModules/LookupDataManagementPluginModule.php:332
-msgid ""
-"The lookup item has been created, but the translation could not be saved"
-msgstr ""
-"Der Suchbegriff wurde erstellt, aber die Übersetzung konnte nicht "
-"gespeichert werden"
+msgid "The lookup item has been created, but the translation could not be saved"
+msgstr "Der Suchbegriff wurde erstellt, aber die Übersetzung konnte nicht gespeichert werden"
 
 #: lib/pluginModules/LookupDataManagementPluginModule.php:363
 msgid "The default label is mandatory"
-msgstr "Die Standardbezeichnung ist obligatorisch"
+msgstr "Das Standardlabel ist erforderlich"
 
 #: lib/pluginModules/LookupDataManagementPluginModule.php:408
 msgid "The lookup item could not be modified"
-msgstr "Das Suchelement konnte nicht geändert werden"
+msgstr "Der Suchbegriff konnte nicht geändert werden"
 
 #: lib/pluginModules/LookupDataManagementPluginModule.php:449
 msgid "The item translation could not be deleted."
-msgstr "Die Artikelübersetzung konnte nicht gelöscht werden."
+msgstr "Die Übersetzung des Elements konnte nicht gelöscht werden."
 
 #: lib/pluginModules/LookupDataManagementPluginModule.php:481
 #: lib/pluginModules/LookupDataManagementPluginModule.php:491
@@ -368,9 +362,7 @@ msgstr "Das Element konnte nicht gelöscht werden"
 #: lib/pluginModules/LookupDataManagementPluginModule.php:487
 #, php-format
 msgid "The item is still associated with %d post(s). Do you wish to proceed?"
-msgstr ""
-"Das Element ist immer noch mit %d Beiträgen verbunden. Möchtest du "
-"fortfahren?"
+msgstr "Das Element ist immer noch mit %d Beiträgen verbunden. Möchtest du fortfahren?"
 
 #: lib/pluginModules/MaintenancePluginModule.php:114
 #: lib/pluginModules/MaintenancePluginModule.php:115
@@ -384,57 +376,55 @@ msgstr "Wartung"
 msgid "Settings"
 msgstr "Einstellungen"
 
-#: lib/pluginModules/RestApiEnhancementsPluginModule.php:88
+#: lib/pluginModules/RestApiEnhancementsPluginModule.php:89
 msgid "WP Trip Summary Info"
 msgstr "WP Trip Summary Info"
 
 #: lib/pluginModules/RouteLogPluginModule.php:207
 msgid "Log"
-msgstr "Protokoll"
+msgstr "Log"
 
-#: lib/pluginModules/RouteLogPluginModule.php:255
+#: lib/pluginModules/RouteLogPluginModule.php:254
 #: views/wpts-log-editor-launcher-status-item.php:47
 msgid "Trip summary log"
-msgstr "Protokoll der Reisezusammenfassung"
+msgstr "Trip Summary Log"
 
-#: lib/pluginModules/RouteLogPluginModule.php:474
+#: lib/pluginModules/RouteLogPluginModule.php:473
 msgid "The log entry could not be saved."
-msgstr "Der Protokolleintrag konnte nicht gespeichert werden."
+msgstr "Der Log-Eintrag konnte nicht gespeichert werden."
 
 #: lib/pluginModules/RouteLogPluginModule.php:584
 msgid "The log entry rider is mandatory"
-msgstr "Das Protokollfeld Fahrerf ist obligatorisch"
+msgstr "Der Fahrer ist für einen Log-Eintrag erforderlich"
 
 #: lib/pluginModules/RouteLogPluginModule.php:591
 msgid "A valid log entry date is mandatory"
-msgstr "Ein gültiges Protokolleintragsdatum ist obligatorisch"
+msgstr "Ein gültiges Datum ist für einen Log-Eintrag erforderlich"
 
 #: lib/pluginModules/RouteLogPluginModule.php:598
 msgid "The log entry vehicle is mandatory"
-msgstr "Der Protokolleintrag Fahrzeug ist obligatorisch"
+msgstr "Das Fahrzeug ist für einen Log-Eintrag erforderlich."
 
 #: lib/pluginModules/RouteLogPluginModule.php:617
 msgid "The log entry could not be deleted."
-msgstr "Der Protokolleintrag konnte nicht gelöscht werden."
+msgstr "Der Log-Eintrag konnte nicht gelöscht werden."
 
 #: lib/pluginModules/RouteLogPluginModule.php:633
 msgid "The log entries could not be deleted."
-msgstr "Die Protokolleinträge konnten nicht gelöscht werden."
+msgstr "Die Log-Einträge konnten nicht gelöscht werden."
 
 #: lib/pluginModules/SettingsPluginModule.php:94
 #: views/wpts-admin-settings.php:48
 msgid "Trip Summary Settings"
-msgstr "Einstellungen der Reisezusammenfassung"
+msgstr "Trip Summary Einstellungen"
 
 #: lib/pluginModules/SettingsPluginModule.php:95
 msgid "Trip Summary"
-msgstr "Reisezusammenfassung"
+msgstr "Trip Summary"
 
 #: lib/pluginModules/SettingsPluginModule.php:216
 msgid "The settings could not be saved. Please try again."
-msgstr ""
-"Die Einstellungen konnten nicht gespeichert werden. Bitte versuchen Sie es "
-"erneut."
+msgstr "Die Einstellungen konnten nicht gespeichert werden. Bitte versuche es noch einmal."
 
 #: lib/pluginModules/SettingsPluginModule.php:234
 msgid "Unsupported unit system"
@@ -442,30 +432,27 @@ msgstr "Nicht unterstütztes Einheitensystem"
 
 #: lib/pluginModules/SettingsPluginModule.php:241
 msgid "Unsupported viewer tab"
-msgstr "Nicht unterstützte Viewer-Registerkarte"
+msgstr "Nicht unterstützter Viewer Tab"
 
 #: lib/pluginModules/SettingsPluginModule.php:248
 msgid "Unsupported viewer item layout"
-msgstr "Nicht unterstütztes Layout des Betrachterelements"
+msgstr "Nicht unterstütztes Viewer-Element-Layout"
 
 #: lib/pluginModules/SettingsPluginModule.php:255
 msgid "The track line colour is not a valid HEX colour code"
-msgstr ""
-"Die Farbe der Routenlinie ist nicht in einem gültigen HEX-Farbcode angegeben."
+msgstr "Die Farbe der Routenlinie ist nicht in einem gültigen HEX-Farbcode angegeben."
 
 #: lib/pluginModules/SettingsPluginModule.php:264
 msgid "Tile layer URL is required"
-msgstr "Die URL der Kachel-Ebene ist erforderlich"
+msgstr "Die Kartendaten-URL ist erforderlich"
 
 #: lib/pluginModules/SettingsPluginModule.php:268
 msgid "Tile layer URL does not have a valid format"
-msgstr "Die URL des Kachel-Layers hat kein gültiges format"
+msgstr "Die Kartendaten-URL hat ein ungültiges Format"
 
 #: lib/pluginModules/SettingsPluginModule.php:275
 msgid "Tile layer attribution URL does not have a valid format"
-msgstr ""
-"Die URL für die Attributionsangabe des Kachel-Layers hat kein gültiges "
-"format."
+msgstr "Die URL zur Herkunft der Kartendaten hat ein ungültiges Format"
 
 #: lib/pluginModules/SettingsPluginModule.php:283
 msgid "Tile layer API key is required"
@@ -475,82 +462,79 @@ msgstr "Kachelschicht-API-Schlüssel ist erforderlich"
 #: lib/pluginModules/SystemLogsManagementPluginModule.php:141
 #: views/wpts-admin-system-logs.php:49
 msgid "System logs"
-msgstr "Systemprotokolle"
+msgstr "System-Logs"
 
 #: lib/pluginModules/SystemLogsManagementPluginModule.php:323
 msgid "The requested log file could not be deleted."
-msgstr "Die angeforderte Protokolldatei konnte nicht gelöscht werden."
+msgstr "Die angeforderte Log-Datei konnte nicht gelöscht werden."
 
-#: lib/route/Type.php:45 lib/TranslatedScriptMessages.php:91
-#: lib/viewer/dataSource/Default.php:109 views/wpts-editor.php:120
+#: lib/route/Type.php:45
+#: lib/TranslatedScriptMessages.php:91
+#: lib/viewer/dataSource/Default.php:109
+#: views/wpts-editor.php:120
 msgid "Biking"
 msgstr "Radfahren"
 
-#: lib/route/Type.php:46 lib/TranslatedScriptMessages.php:92
-#: lib/viewer/dataSource/Default.php:111 views/wpts-editor.php:126
+#: lib/route/Type.php:46
+#: lib/TranslatedScriptMessages.php:92
+#: lib/viewer/dataSource/Default.php:111
+#: views/wpts-editor.php:126
 msgid "Hiking"
 msgstr "Wandern"
 
-#: lib/route/Type.php:47 lib/viewer/dataSource/Default.php:113
+#: lib/route/Type.php:47
+#: lib/viewer/dataSource/Default.php:113
 #: views/wpts-editor.php:132
 msgid "Train Ride"
 msgstr "Zugfahrt"
 
 #: lib/Settings.php:277
-msgid ""
-"For the pragmatic sort, there is also a trip summary at the bottom of this "
-"page. Click here to consult it"
-msgstr ""
-"Für die pragmatische Sorte gibt es auch eine Reisezusammenfassung am Ende "
-"dieser Seite. Klicken Sie hier, um diese zu konsultieren."
+msgid "For the pragmatic sort, there is also a trip summary at the bottom of this page. Click here to consult it"
+msgstr "Für die Pragmatiker findet sich auch ein Trip Summary am Ende dieser Seite. Klicke hier, um es anzuschauen."
 
 #: lib/Settings.php:281
-msgid ""
-"It looks like you skipped the story. You should check it out. Click here to "
-"go back to beginning"
-msgstr ""
-"Es sieht so aus, als hätten Sie die Geschichte übersprungen. Sie sollten sie "
-"sich ansehen. Klicken Sie hier, um zum Anfang zurückzukehren."
+msgid "It looks like you skipped the story. You should check it out. Click here to go back to beginning"
+msgstr "Es scheint, als hättest du den Inhalt übersprungen. Du solltest ihn dir anschauen. Klicke hier, um zum Anfang zurück zu gehen."
 
 #: lib/settings/PredefinedTileLayer.php:141
 msgid "Basic Open Street Map Style"
-msgstr "Basic Open Street Map Style"
+msgstr "Basic Open Street Karten Stil"
 
 #: lib/settings/PredefinedTileLayer.php:150
 msgid "Thunderforest Atlas Map"
-msgstr "Thunderforest Atlas Map"
+msgstr "Thunderforest Atlas Karte"
 
 #: lib/settings/PredefinedTileLayer.php:156
 msgid "Thunderforest Landscape Map"
-msgstr "Thunderforest Landscape Map"
+msgstr "Thunderforest Landscape Karte"
 
 #: lib/settings/PredefinedTileLayer.php:162
 msgid "Thunderforest Mobile Atlas Map"
-msgstr "Thunderforest Mobile Atlas Map"
+msgstr "Thunderforest Mobile Atlas Karte"
 
 #: lib/settings/PredefinedTileLayer.php:168
 msgid "Thunderforest Neighbourhood Map"
-msgstr "Thunderforest Neighbourhood Map"
+msgstr "Thunderforest Neighbourhood Karte"
 
 #: lib/settings/PredefinedTileLayer.php:174
 msgid "Thunderforest Open Cycle Map"
-msgstr "Thunderforest Open Cycle Map"
+msgstr "Thunderforest Open Cycle Karte"
 
 #: lib/settings/PredefinedTileLayer.php:180
 msgid "Thunderforest Outdoors Map"
-msgstr "Thunderforest Outdoors Map"
+msgstr "Thunderforest Outdoors Karte"
 
 #: lib/settings/PredefinedTileLayer.php:186
 msgid "Thunderforest Pioneer Map"
-msgstr "Thunderforest Pioneer Map"
+msgstr "Thunderforest Pioneer Karte"
 
 #: lib/settings/PredefinedTileLayer.php:192
 msgid "Thunderforest Spinal Map"
-msgstr "Thunderforest Spinal Map"
+msgstr "Thunderforest Spinal Karte"
 
 #: lib/settings/PredefinedTileLayer.php:198
 msgid "Thunderforest Transport Map"
-msgstr "Thunderforest Transport Map"
+msgstr "Thunderforest Transport Karte"
 
 #: lib/settings/PredefinedTileLayer.php:204
 msgid "Thunderforest Transport Dark Map"
@@ -558,127 +542,117 @@ msgstr "Thunderforest Transport Dark Map"
 
 #: lib/TranslatedScriptMessages.php:39
 msgid "Confirm"
-msgstr "Bestätigen Sie die Aktion."
+msgstr "Bestätigen"
 
 #: lib/TranslatedScriptMessages.php:40
 msgid "Are you sure you want to proceed?"
-msgstr "Sind Sie sicher, dass Sie fortfahren möchten?"
+msgstr "Bist du sicher, dass du fortfahren möchtest?"
 
-#: lib/TranslatedScriptMessages.php:48 lib/TranslatedScriptMessages.php:146
+#: lib/TranslatedScriptMessages.php:48
+#: lib/TranslatedScriptMessages.php:146
 #: lib/TranslatedScriptMessages.php:164
 msgid "Working. Please wait..."
-msgstr "Arbeiten. Bitte warten..."
+msgstr "Am Arbeiten. Bitte warte &hellip;"
 
 #: lib/TranslatedScriptMessages.php:49
 msgid "Are you sure you want to remove this log file?"
-msgstr "Sind Sie sicher, dass Sie diese Protokolldatei entfernen möchten?"
+msgstr "Bist du sicher, dass du diese Log-Datei entfernen möchtest?"
 
 #: lib/TranslatedScriptMessages.php:50
 msgid "The log file has been successfully deleted."
-msgstr "Die Protokolldatei wurde erfolgreich gelöscht."
+msgstr "Die Log-Datei wurde erfolgreich gelöscht."
 
 #: lib/TranslatedScriptMessages.php:51
 msgid "The log file could not be deleted"
-msgstr "Die Protokolldatei konnte nicht gelöscht werden"
+msgstr "Die Log-Datei konnte nicht gelöscht werden"
 
 #: lib/TranslatedScriptMessages.php:52
 msgid "The log file could not be loaded"
-msgstr "Die Protokolldatei konnte nicht geladen werden"
+msgstr "Die Log-Datei konnte nicht geladen werden"
 
 #: lib/TranslatedScriptMessages.php:53
 msgid "The log file could not be found"
-msgstr "Die Protokolldatei konnte nicht gefunden werden"
+msgstr "Die Log-Datei konnte nicht gefunden werden"
 
 #: lib/TranslatedScriptMessages.php:59
 msgid "Saving trip summary log entry. Please wait..."
-msgstr "Speichern des Reisezusammenfassungsprotokolleintrags. Bitte warten..."
+msgstr "Der Trip Summary Log-Eintrag wird gespeichert. Bitte warte &hellip;"
 
 #: lib/TranslatedScriptMessages.php:60
 msgid "Deleting trip summary log entry. Please wait..."
-msgstr ""
-"Eintrag im Reisezusammenfassungsprotokoll wird gelöscht. Bitte warten..."
+msgstr "Der Trip Summary Log-Eintrag wird gelöscht. Bitte warte &hellip;"
 
 #: lib/TranslatedScriptMessages.php:61
 msgid "Deleting all trip summary log entries for this post. Please wait..."
-msgstr ""
-"Alle Einträge im Reisezusammenfassungsprotokoll für diesen Beitrag werden "
-"gelöscht. Bitte warten..."
+msgstr "Es werden alle Trip Summary Log-Einträge für diesen Beitrag gelöscht. Bitte warte &hellip;"
 
 #: lib/TranslatedScriptMessages.php:62
 msgid "Loading log entry. Please wait..."
-msgstr "Protokolleintrag wird geladen. Bitte warten..."
+msgstr "Der Log-Eintrag wird geladen. Bitte warten &hellip;"
 
 #: lib/TranslatedScriptMessages.php:64
 msgid "Remove selected log entry? This action cannot be undone!"
-msgstr ""
-"Ausgewählten Protokolleintrag entfernen? Diese Aktion kann nicht rückgängig "
-"gemacht werden!"
+msgstr "Willst du den ausgewählten Log-Eintrag entfernen? Diese Aktion kann nicht rückgängig gemacht werden!"
 
 #: lib/TranslatedScriptMessages.php:65
 msgid "Remove all log entries for this post? This action cannot be undone!"
-msgstr ""
-"Alle Protokolleinträge für diesen Beitrag entfernen? Diese Aktion kann nicht "
-"rückgängig gemacht werden!"
+msgstr "Willst du alle Log-Einträge von diesem Beitrag löschen? Diese Aktion kann nicht rückgängig gemacht werden!"
 
 #: lib/TranslatedScriptMessages.php:67
 msgid "The trip summary log entry has been successfully deleted"
-msgstr "Der Reisezusammenfassungsprotokolleintrag wurde erfolgreich gelöscht"
+msgstr "Der Trip Summary Log-Eintrag wurde erfolgreich gelöscht"
 
 #: lib/TranslatedScriptMessages.php:68
-msgid ""
-"All the trip summary log entries for this post have been successfully deleted"
-msgstr ""
-"Alle Einträge im Reisezusammenfassungsprotokoll für diesen Beitrag wurden "
-"erfolgreich gelöscht"
+msgid "All the trip summary log entries for this post have been successfully deleted"
+msgstr "Alle Trip Summary Log-Einträge wurden für diesen Beitrag erfolgreich gelöscht"
 
 #: lib/TranslatedScriptMessages.php:70
 msgid "The trip summary log entry could not be saved"
-msgstr ""
-"Der Reisezusammenfassungsprotokolleintrag konnte nicht gespeichert werden"
+msgstr "Der Trip Summary Log-Eintrag kann nicht gespeichert werden"
 
 #: lib/TranslatedScriptMessages.php:71
 msgid "The trip summary log entry could not be deleted"
-msgstr "Der Reisezusammenfassungsprotokolleintrag konnte nicht gelöscht werden"
+msgstr "Der Trip Summary Log-Eintrag kann nicht gelöscht werden"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: lib/TranslatedScriptMessages.php:72
 msgid "The trip summary log entries for this post could not be deleted"
-msgstr ""
-"Die Reisezusammenfassungsprotokolleinträge für diesen Beitrag konnten nicht "
-"gelöscht werden"
+msgstr "Die Trip Summary Log-Einträge für diesen Beitrag konnten nicht gelöscht werden"
 
 #: lib/TranslatedScriptMessages.php:73
 msgid "The log entry could not be loaded."
-msgstr "Der Protokolleintrag konnte nicht geladen werden."
+msgstr "Der Log-Eintrag konnte nicht geladen werden."
 
-#: lib/TranslatedScriptMessages.php:75 views/wpts-log-editor.php:135
+#: lib/TranslatedScriptMessages.php:75
+#: views/wpts-log-editor.php:135
 msgid "Add trip summary log entry"
-msgstr "Fügen Sie einen Reisezusammenfassungsprotokolleintrag hinzu"
+msgstr "Füge einen Trip Summary Log-Eintrag hinzu"
 
 #: lib/TranslatedScriptMessages.php:76
 msgid "Edit trip summary log entry"
-msgstr "Bearbeiten Sie den Eintrag im Reisezusammenfassungsprotokoll"
+msgstr "Bearbeite den Trip Summary Log-Eintrag"
 
 #: lib/TranslatedScriptMessages.php:78
 #: views/wpts-log-editor-launcher-status-item.php:43
 msgid "Trip summary log is present for this post"
-msgstr "Für diesen Beitrag ist ein Reisezusammenfassungsprotokoll vorhanden"
+msgstr "Es gibt einen Trip Summary Log für diesen Beitrag"
 
 #: lib/TranslatedScriptMessages.php:79
 #: views/wpts-log-editor-launcher-status-item.php:44
 msgid "Trip summary log is not present for this post"
-msgstr "Für diesen Beitrag ist kein Reisezusammenfassungsprotokoll vorhanden"
+msgstr "Es gibt keinen Trip Summary Log für diesen Beitrag"
 
 #: lib/TranslatedScriptMessages.php:85
 #: views/wpts-editor-quick-actions-tooltip.php:36
 #: views/wpts-editor-quick-actions.php:49
 msgid "Clear info"
-msgstr "Klare Infos"
+msgstr "Informationen leeren"
 
 #: lib/TranslatedScriptMessages.php:86
 #: views/wpts-editor-quick-actions-tooltip.php:43
 #: views/wpts-editor-quick-actions.php:55
 msgid "Clear track"
-msgstr "GPS-Track löschen"
+msgstr "Route leeren"
 
 #: lib/TranslatedScriptMessages.php:87
 msgid "GPX files"
@@ -686,15 +660,15 @@ msgstr "GPX-Dateien"
 
 #: lib/TranslatedScriptMessages.php:88
 msgid "Generating preview. Please wait..."
-msgstr "Vorschau wird erstellt. Bitte warten..."
+msgstr "Vorschau wird generiert. Bitte warte &hellip;"
 
 #: lib/TranslatedScriptMessages.php:89
 msgid "Uploading track"
-msgstr "Titel wird hochgeladen"
+msgstr "Die Route wird hochgeladen"
 
 #: lib/TranslatedScriptMessages.php:90
 msgid "The track has been uploaded and saved successfully"
-msgstr "Der Track wurde erfolgreich hochgeladen und gespeichert"
+msgstr "Die Route wurde erfolgreich hochgeladen und gespeichert"
 
 #: lib/TranslatedScriptMessages.php:93
 msgid "Train ride"
@@ -702,27 +676,23 @@ msgstr "Zugfahrt"
 
 #: lib/TranslatedScriptMessages.php:94
 msgid "Clearing track. Please wait..."
-msgstr "GPS-Track löschen. Bitte warten..."
+msgstr "Die Route wird geleert. Bitte warte &hellip;"
 
 #: lib/TranslatedScriptMessages.php:95
 msgid "The track has been successfully cleared"
-msgstr "Der GPS-Track wurde erfolgreich gelöscht"
+msgstr "Die Route wurde erfolgreich geleert"
 
 #: lib/TranslatedScriptMessages.php:96
 msgid "The data could not be updated"
 msgstr "Die Daten konnten nicht aktualisiert werden"
 
 #: lib/TranslatedScriptMessages.php:97
-msgid ""
-"The data could not be updated due to a possible network error or an internal "
-"server issue"
-msgstr ""
-"Die Daten konnten aufgrund eines möglichen Netzwerkfehlers oder eines "
-"internen Serverproblems nicht aktualisiert werden"
+msgid "The data could not be updated due to a possible network error or an internal server issue"
+msgstr "Die Daten konnten aufgrund eines möglichen Netzwerkfehlers oder eines internen Serverproblems nicht aktualisiert werden"
 
 #: lib/TranslatedScriptMessages.php:98
 msgid "Saving data. Please wait..."
-msgstr "Daten speichern. Bitte warten..."
+msgstr "Die Daten werden gespeichert. Bitte warte &hellip;"
 
 #: lib/TranslatedScriptMessages.php:99
 msgid "The data has been saved"
@@ -733,47 +703,37 @@ msgid "The data could not be saved"
 msgstr "Die Daten konnten nicht gespeichert werden"
 
 #: lib/TranslatedScriptMessages.php:101
-msgid ""
-"The data could not be saved due to a possible network error or an internal "
-"server issue"
-msgstr ""
-"Die Daten konnten aufgrund eines möglichen Netzwerkfehlers oder eines "
-"internen Serverproblems nicht gespeichert werden"
+msgid "The data could not be saved due to a possible network error or an internal server issue"
+msgstr "Die Daten konnten aufgrund eines möglichen Netzwerkfehlers oder eines internen Serverproblems nicht gespeichert werden"
 
 #: lib/TranslatedScriptMessages.php:102
 msgid "Clearing trip info. Please wait..."
-msgstr "Reiseinformationen löschen. Bitte warten..."
+msgstr "Die Reiseinformationen werden geleert. Bitte warte &hellip;"
 
 #: lib/TranslatedScriptMessages.php:103
 msgid "The trip info has been cleared"
-msgstr "Die Reiseinformationen wurden gelöscht"
+msgstr "Die Reiseinformationen wurden geleert"
 
 #: lib/TranslatedScriptMessages.php:104
 msgid "The trip info could not be cleared"
-msgstr "Die Reiseinformationen konnten nicht gelöscht werden"
+msgstr "Die Reiseinformationen konnten nicht geleert werden"
 
 #: lib/TranslatedScriptMessages.php:105
-msgid ""
-"The trip info could not be cleared due to a possible network error or an "
-"internal server issue"
-msgstr ""
-"Die Reiseinformationen konnten aufgrund eines möglichen Netzwerkfehlers oder "
-"eines internen Serverproblems nicht gelöscht werden"
+msgid "The trip info could not be cleared due to a possible network error or an internal server issue"
+msgstr "Die Reiseinformationen konnten aufgrund eines möglichen Netzwerkfehlers oder eines internen Serverproblems nicht geleert werden"
 
-#: lib/TranslatedScriptMessages.php:106 lib/TranslatedScriptMessages.php:113
+#: lib/TranslatedScriptMessages.php:106
+#: lib/TranslatedScriptMessages.php:113
 msgid "The selected file is too large. Maximum allowed size is 10MB"
-msgstr ""
-"Die ausgewählte Datei ist zu groß. Die maximal zulässige Größe beträgt 10 MB"
+msgstr "Die ausgewählte Datei ist zu groß. Die maximale erlaubte Größe ist 10MB"
 
-#: lib/TranslatedScriptMessages.php:107 lib/TranslatedScriptMessages.php:112
-msgid ""
-"The selected file type is not valid. Only GPX, GeoJSON and KML files are "
-"allowed"
-msgstr ""
-"Der ausgewählte Dateityp ist ungültig. Es sind nur GPX-, GeoJSON- und KML-"
-"Dateien zulässig"
+#: lib/TranslatedScriptMessages.php:107
+#: lib/TranslatedScriptMessages.php:112
+msgid "The selected file type is not valid. Only GPX, GeoJSON and KML files are allowed"
+msgstr "Der ausgewählte Dateityp ist nicht gültig. Nur GPX-, GeoJSON- und KML-Daten sind erlaubt"
 
-#: lib/TranslatedScriptMessages.php:108 lib/TranslatedScriptMessages.php:109
+#: lib/TranslatedScriptMessages.php:108
+#: lib/TranslatedScriptMessages.php:109
 msgid "The file could not be read"
 msgstr "Die Datei konnte nicht gelesen werden"
 
@@ -781,9 +741,11 @@ msgstr "Die Datei konnte nicht gelesen werden"
 msgid "The uploader could not be initialized"
 msgstr "Der Uploader konnte nicht initialisiert werden"
 
-#: lib/TranslatedScriptMessages.php:111 lib/TranslatedScriptMessages.php:121
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
+#: lib/TranslatedScriptMessages.php:111
+#: lib/TranslatedScriptMessages.php:121
 msgid "The file could not be uploaded"
-msgstr "Die Datei konnte nicht hochgeladen werden"
+msgstr "Die Datei konnte nicht hochgeladen werden."
 
 #: lib/TranslatedScriptMessages.php:114
 msgid "No file was uploaded"
@@ -791,68 +753,44 @@ msgstr "Es wurde keine Datei hochgeladen"
 
 #: lib/TranslatedScriptMessages.php:115
 msgid "The file could not be uploaded due to a possible internal server issue"
-msgstr ""
-"Die Datei konnte aufgrund eines möglichen internen Serverproblems nicht "
-"hochgeladen werden"
+msgstr "Die Datei konnte aufgrund eines möglichen internen Serverproblems nicht hochgeladen werden"
 
 #: lib/TranslatedScriptMessages.php:116
-msgid ""
-"The file could not be stored on the server (#2). This usually indicates an "
-"internal server issue."
-msgstr ""
-"Die Datei konnte nicht auf dem Server gespeichert werden (#2). Dies weist "
-"normalerweise auf ein internes Serverproblem hin."
+msgid "The file could not be stored on the server (#2). This usually indicates an internal server issue."
+msgstr "Die Datei konnte nicht auf dem Server gespeichert werden (#2). Dies weist normalerweise auf ein internes Serverproblem hin."
 
 #: lib/TranslatedScriptMessages.php:117
-msgid ""
-"The file could not be stored on the server (#1). This usually indicates an "
-"internal server issue."
-msgstr ""
-"Die Datei konnte nicht auf dem Server gespeichert werden (#1). Dies weist "
-"normalerweise auf ein internes Serverproblem hin."
+msgid "The file could not be stored on the server (#1). This usually indicates an internal server issue."
+msgstr "Die Datei konnte nicht auf dem Server gespeichert werden (#1). Dies weist normalerweise auf ein internes Serverproblem hin."
 
 #: lib/TranslatedScriptMessages.php:118
-msgid ""
-"The upload request contains some invalid parameters. This might indicate an "
-"error within the plug-in itself or an attempt to forge the request."
-msgstr ""
-"Die Serveranfrage für den Upload enthält einige ungültige Parameter. Das "
-"könnte auf einen Fehler des Plugins selbst hinweisen oder ein Versuch, die "
-"Anfrage zu fälschen."
+msgid "The upload request contains some invalid parameters. This might indicate an error within the plug-in itself or an attempt to forge the request."
+msgstr "Die Serveranfrage für den Upload enthält einige ungültige Parameter. Das könnte auf einen Fehler des Plugins selbst hinweisen oder ein Versuch, die Anfrage zu fälschen."
 
 #: lib/TranslatedScriptMessages.php:119
-msgid ""
-"The destination were the track file was uploaded cannot be found. This "
-"usually indicates an internal server issue."
-msgstr ""
-"Das Ziel, an das die Routendatei hochgeladen wurde, wurde nicht gefunden. "
-"Dies weißt normalerweise auf ein internes Serverproblem hin."
+msgid "The destination were the track file was uploaded cannot be found. This usually indicates an internal server issue."
+msgstr "Das Ziel, an das die Routendatei hochgeladen wurde, wurde nicht gefunden. Dies weißt normalerweise auf ein internes Serverproblem hin."
 
 #: lib/TranslatedScriptMessages.php:120
-msgid ""
-"The destination were the track file was uploaded has been found, but is "
-"corrupt. This usually indicates a problem with the file itself or, less "
-"likely, an internal server issue."
-msgstr ""
-"Das Ziel, an das die Routendatei hochgeladen wurde, wurde gefunden, ist aber "
-"beschädigt. Dies weist normalerweise auf ein Problem mit der Datei selbst "
-"oder - weniger wahrscheinlich - auf ein internes Serverproblem hin."
+msgid "The destination were the track file was uploaded has been found, but is corrupt. This usually indicates a problem with the file itself or, less likely, an internal server issue."
+msgstr "Das Ziel, an das die Routendatei hochgeladen wurde, wurde gefunden, ist aber beschädigt. Dies weist normalerweise auf ein Problem mit der Datei selbst oder - weniger wahrscheinlich - auf ein internes Serverproblem hin."
 
 #: lib/TranslatedScriptMessages.php:122
 msgid "The uploaded file was not a valid GPX / GeoJSON / KML file"
-msgstr "Die hochgeladene Datei war keine gültige GPX-/GeoJSON-/KML-Datei"
+msgstr "Die hochgeladene Datei ist keine gültige GPX / GeoJSON / KML Datei"
 
 #: lib/TranslatedScriptMessages.php:123
 msgid "Choose options"
-msgstr "Wählen Sie Optionen"
+msgstr "Optionen auswählen"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: lib/TranslatedScriptMessages.php:124
 msgid "{0} selected"
 msgstr "{0} ausgewählt"
 
 #: lib/TranslatedScriptMessages.php:125
 msgid "Select all"
-msgstr "Wählen Sie Alle"
+msgstr "Alle auswählen"
 
 #: lib/TranslatedScriptMessages.php:126
 #: views/wpts-editor-launcher-metabox.php:56
@@ -875,107 +813,81 @@ msgid "Trip summary track is not present for this post"
 msgstr "Trip Summary Route ist für diesen Beitrag nicht verfügbar"
 
 #: lib/TranslatedScriptMessages.php:130
-msgid ""
-"Are you sure you want to remove the trip summary information? This action "
-"cannot be undone!"
-msgstr ""
-"Bist du sicher, dass du die Trip Summary Informationen entfernen möchtest? "
-"Diese Aktion kann nicht rückgängig gemacht werden!"
+msgid "Are you sure you want to remove the trip summary information? This action cannot be undone!"
+msgstr "Bist du sicher, dass du die Trip Summary Informationen entfernen möchtest? Diese Aktion kann nicht rückgängig gemacht werden!"
 
 #: lib/TranslatedScriptMessages.php:131
-msgid ""
-"Are you sure you want to remove the trip summary track? This action cannot "
-"be undone!"
-msgstr ""
-"Bist du sicher, dass du die Trip Summary Route entfernen möchtest? Diese "
-"Aktion kann nicht rückgängig gemacht werden!"
+msgid "Are you sure you want to remove the trip summary track? This action cannot be undone!"
+msgstr "Bist du sicher, dass du die Trip Summary Route entfernen möchtest? Diese Aktion kann nicht rückgängig gemacht werden!"
 
 #: lib/TranslatedScriptMessages.php:137
-msgid ""
-"The settings could not be saved due to a possible network error or an "
-"internal server issue"
-msgstr ""
-"Die Einstellungen konnten aufgrund eines möglichen Netzwerkfehlers oder "
-"eines internen Serverproblems nicht gespeichert werden"
+msgid "The settings could not be saved due to a possible network error or an internal server issue"
+msgstr "Die Einstellungen konnten aufgrund von möglichen Netzwerkfehlern oder internen Serverproblemen nicht gespeichert werden"
 
 #: lib/TranslatedScriptMessages.php:138
 msgid "The settings could not be saved due to a possible internal server issue"
-msgstr ""
-"Die Einstellungen konnten aufgrund eines möglichen internen Serverproblems "
-"nicht gespeichert werden"
+msgstr "Die Einstellungen konnten aufgrund eines möglichen internen Serverproblems nicht gespeichert werden"
 
 #: lib/TranslatedScriptMessages.php:139
 msgid "Settings successfully saved"
-msgstr "Einstellungen erfolgreich gespeichert"
+msgstr "Die Einstellungen wurden erfolgreich gespeichert"
 
 #: lib/TranslatedScriptMessages.php:140
 msgid "Saving settings. Please wait..."
-msgstr "Einstellungen speichern. Bitte warten..."
+msgstr "Die Einstellungen werden gespeichert. Bitte warte &hellip;"
 
 #: lib/TranslatedScriptMessages.php:147
 msgid "Item successfully saved"
-msgstr "Artikel erfolgreich gespeichert"
+msgstr "Das Element wurde erfolgreich gespeichert"
 
 #: lib/TranslatedScriptMessages.php:148
 #: views/wpts-admin-lookup-data-management.php:120
 msgid "Add new item"
-msgstr "Füge neuen Gegenstand hinzu"
+msgstr "Neues Element hinzufügen"
 
 #: lib/TranslatedScriptMessages.php:149
 msgid "Modify item"
-msgstr "Element bearbeiten"
+msgstr "Das Element ändern"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: lib/TranslatedScriptMessages.php:150
-msgid ""
-"The item could not be saved due to a possible network error or an internal "
-"server issue"
-msgstr ""
-"Das Element konnte aufgrund eines möglichen Netzwerkfehlers oder eines "
-"internen Serverproblems nicht gespeichert werden."
+msgid "The item could not be saved due to a possible network error or an internal server issue"
+msgstr "Das Element konnte aufgrund von möglichen Netzwerkfehlern oder internen Serverproblemen nicht gespeichert werden"
 
 #: lib/TranslatedScriptMessages.php:151
 msgid "The item could not be saved due to a possible internal server issue"
-msgstr ""
-"Das Element konnte aufgrund eines möglichen internen Serverproblems nicht "
-"gespeichert werden."
+msgstr "Das Element konnte aufgrund von möglichen internen Serverproblemen nicht gespeichert werden"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: lib/TranslatedScriptMessages.php:152
 msgid "Please fill in all required fields."
-msgstr "Bitte füllen Sie alle Pflichtfelder aus."
+msgstr "Bitte fülle alle Pflichtfelder aus."
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: lib/TranslatedScriptMessages.php:153
 msgid "Confirm item removal"
-msgstr "Entfernen des Elements bestätigen"
+msgstr "Bestätige das Entfernen des Elements"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: lib/TranslatedScriptMessages.php:154
-msgid ""
-"The item could not be deleted due to a possible network error or an internal "
-"server issue"
-msgstr ""
-"Das Element konnte aufgrund eines möglichen Netzwerkfehlers oder eines "
-"internen Serverproblems nicht gelöscht werden."
+msgid "The item could not be deleted due to a possible network error or an internal server issue"
+msgstr "Das Element konnte aufgrund von möglichen Netzwerkfehlern oder internen Serverproblemen nicht gelöscht werden"
 
 #: lib/TranslatedScriptMessages.php:155
 msgid "The item could not be deleted due to a possible internal server issue"
-msgstr ""
-"Das Element konnte aufgrund eines möglichen internen Serverproblems nicht "
-"gelöscht werden."
+msgstr "Das Element konnte aufgrund von möglichen internen Serverproblemen nicht gelöscht werden"
 
 #: lib/TranslatedScriptMessages.php:156
 msgid "The item has been successfully deleted"
 msgstr "Das Element wurde erfolgreich gelöscht"
 
 #: lib/TranslatedScriptMessages.php:157
-msgid ""
-"The lookup items could not be loaded due to a possible network error or an "
-"internal server issue"
-msgstr ""
-"Die Suchelemente konnten aufgrund eines möglichen Netzwerkfehlers oder eines "
-"internen Serverproblems nicht geladen werden"
+msgid "The lookup items could not be loaded due to a possible network error or an internal server issue"
+msgstr "Die Suchbegriffe konnten aufgrund von möglichen Netzwerkfehlern oder internen Serverproblemen nicht geladen werden"
 
 #: lib/TranslatedScriptMessages.php:158
 msgid "The lookup items could not be loaded"
-msgstr "Die Suchelemente konnten nicht geladen werden"
+msgstr "Die Suchbegriffe konnten nicht geladen werden"
 
 #: lib/TranslatedScriptMessages.php:165
 msgid "Are you sure you want to execute the selected tool?"
@@ -990,13 +902,8 @@ msgid "The selected maintenance tool could not be executed."
 msgstr "Das ausgewählte Wartungswerkzeug konnte nicht ausgeführt werden."
 
 #: lib/TranslatedScriptMessages.php:168
-msgid ""
-"The selected maintenance tool could not be executed due to a possible "
-"network issue. Please check your internet connection and try again."
-msgstr ""
-"Das ausgewählte Wartungswerkzeug konnte aufgrund von möglichen "
-"Netzwerkproblemen nicht ausgeführt werden. Bitte prüfe deine "
-"Internetverbindung und versuche es erneut."
+msgid "The selected maintenance tool could not be executed due to a possible network issue. Please check your internet connection and try again."
+msgstr "Das ausgewählte Wartungswerkzeug konnte aufgrund von möglichen Netzwerkproblemen nicht ausgeführt werden. Bitte überprüfe deine Internetverbindung und versuche es erneut."
 
 #: lib/TranslatedScriptMessages.php:174
 msgid "Minimum altitude:"
@@ -1014,7 +921,8 @@ msgstr "Höhe:"
 msgid "Distance:"
 msgstr "Entfernung:"
 
-#: lib/TranslatedScriptMessages.php:178 views/helpers/controls.frontend.php:92
+#: lib/TranslatedScriptMessages.php:178
+#: views/helpers/controls.frontend.php:92
 msgid "(show)"
 msgstr "(anzeigen)"
 
@@ -1024,15 +932,11 @@ msgstr "(ausblenden)"
 
 #: lib/TranslatedScriptMessages.php:185
 msgid "Loading help contents. Please wait..."
-msgstr "Inhalt der Hilfe wird geladen. Bitte warte &hellip;"
+msgstr "Der Inhalt der Hilfe wird geladen. Bitte warte &hellip;"
 
 #: lib/TranslatedScriptMessages.php:186
-msgid ""
-"The help contents could not be loaded due to a possible network error or an "
-"internal server issue."
-msgstr ""
-"Die Inhalte der Hilfe konnten nicht geladen werden aufgrund von möglichen "
-"Netzwerkfehlern oder einem internen Serverproblem."
+msgid "The help contents could not be loaded due to a possible network error or an internal server issue."
+msgstr "Die Inhalte der Hilfe konnten aufgrund von möglichen Netzwerkfehlern oder einem internen Serverproblem nicht geladen werden."
 
 #: lib/TranslatedScriptMessages.php:187
 msgid "The help contents could not be loaded."
@@ -1040,25 +944,28 @@ msgstr "Die Inhalte der Hilfe konnten nicht geladen werden."
 
 #: lib/TranslatedScriptMessages.php:193
 msgid "Loading audit log. Please wait..."
-msgstr "Lade den Audit-Log. Bitte warte &hellip;"
+msgstr "Der Audit-Log wird geladen. Bitte warte &hellip;"
 
 #: lib/TranslatedScriptMessages.php:194
 msgid "The audit log could not be loaded!"
 msgstr "Der Audit-Log konnte nicht geladen werden!"
 
-#: lib/Viewer.php:118 views/wpts-frontend.php:88
+#: lib/Viewer.php:119
+#: views/wpts-frontend.php:108
 msgid "Prosaic details"
 msgstr "Übersicht"
 
-#: lib/Viewer.php:119 views/wpts-editor.php:86 views/wpts-frontend.php:98
+#: lib/Viewer.php:120
+#: views/wpts-editor.php:86
+#: views/wpts-frontend.php:118
 msgid "Map"
 msgstr "Karte"
 
-#: lib/Viewer.php:132
+#: lib/Viewer.php:133
 msgid "Horizontally"
 msgstr "Horizontal"
 
-#: lib/Viewer.php:133
+#: lib/Viewer.php:134
 msgid "Vertically"
 msgstr "Vertikal"
 
@@ -1080,13 +987,15 @@ msgstr "Titel"
 msgid "Actions"
 msgstr "Aktionen"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-detect-missing-track-files-result.php:49
 msgid "View"
 msgstr "Anzeigen"
 
 #: views/maintenance/wpts-detect-missing-track-files-result.php:50
 #: views/wpts-admin-lookup-data-management.php:155
-#: views/wpts-editor-launcher-metabox.php:101 views/wpts-log-editor.php:101
+#: views/wpts-editor-launcher-metabox.php:101
+#: views/wpts-log-editor.php:101
 #: views/wpts-log-editor.php:225
 msgid "Edit"
 msgstr "Bearbeiten"
@@ -1095,132 +1004,90 @@ msgstr "Bearbeiten"
 msgid "No posts with missing track files found!"
 msgstr "Keine Beiträge mit fehlenden Routendateien gefunden!"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:35
-msgid ""
-"These rules are intended to block direct web access to the plugin storage "
-"directory and its contents. Generating or copying them does not change your "
-"server configuration."
-msgstr ""
-"Diese Regeln sollen den direkten Webzugriff auf das Speicherverzeichnis des "
-"Plugins und dessen Inhalt blockieren. Das Erzeugen oder Kopieren der Regeln "
-"ändert Ihre Serverkonfiguration nicht."
+msgid "These rules are intended to block direct web access to the plugin storage directory and its contents. Generating or copying them does not change your server configuration."
+msgstr "Diese Regeln sollen den direkten Webzugriff auf das Speicherverzeichnis des Plugins und dessen Inhalt blockieren. Das Erzeugen oder Kopieren der Regeln ändert deine Serverkonfiguration nicht."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:41
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:42
 msgid "Copy code to clipboard"
 msgstr "Code in die Zwischenablage kopieren"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:43
 msgid "Copied to clipboard."
 msgstr "In die Zwischenablage kopiert."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:44
 msgid "Could not copy. Select the code and copy it manually."
-msgstr ""
-"Kopieren fehlgeschlagen. Markieren Sie den Code und kopieren Sie ihn manuell."
+msgstr "Kopieren fehlgeschlagen. Markiere den Code und kopiere ihn manuell."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:48
 msgid "Nginx access rules"
 msgstr "Nginx-Zugriffsregeln"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:51
 msgid "How to apply these rules"
-msgstr "So wenden Sie diese Regeln an"
+msgstr "So wendest du diese Regeln an"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:53
-msgid ""
-"Back up your Nginx configuration before editing it. If you cannot manage it "
-"yourself, send these rules to your hosting provider or server administrator."
-msgstr ""
-"Sichern Sie Ihre Nginx-Konfiguration, bevor Sie sie bearbeiten. Wenn Sie sie "
-"nicht selbst verwalten können, senden Sie diese Regeln an Ihren Hosting-"
-"Anbieter oder Serveradministrator."
+msgid "Back up your Nginx configuration before editing it. If you cannot manage it yourself, send these rules to your hosting provider or server administrator."
+msgstr "Sichere deine Nginx-Konfiguration, bevor du sie bearbeitest. Wenn du sie nicht selbst verwalten kannst, schicke diese Regeln an deinen Hosting-Anbieter oder Serveradministrator."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #. translators: 1: Nginx server block, 2: Nginx location block, 3: Apache configuration filename.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:57
 #, php-format
-msgid ""
-"Add both rules directly inside each %1$s block that serves the storage URL, "
-"including HTTP and HTTPS where applicable. Do not put them inside another "
-"%2$s block or in a %3$s file."
-msgstr ""
-"Fügen Sie beide Regeln direkt in jeden %1$s-Block ein, der die Speicher-URL "
-"bedient, gegebenenfalls sowohl für HTTP als auch für HTTPS. Fügen Sie sie "
-"nicht in einen anderen %2$s-Block oder in eine %3$s-Datei ein."
+msgid "Add both rules directly inside each %1$s block that serves the storage URL, including HTTP and HTTPS where applicable. Do not put them inside another %2$s block or in a %3$s file."
+msgstr "Füge beide Regeln direkt in jeden %1$s-Block ein, der die Speicher-URL ausliefert, gegebenenfalls für HTTP und HTTPS. Füge sie nicht in einen anderen %2$s-Block oder in eine %3$s-Datei ein."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:63
-msgid ""
-"Confirm that the paths match the public storage URL. Have your administrator "
-"check existing rules for conflicts, including duplicate or more specific "
-"locations."
-msgstr ""
-"Prüfen Sie, ob die Pfade mit der öffentlichen Speicher-URL übereinstimmen. "
-"Lassen Sie Ihren Administrator die bestehenden Regeln auf Konflikte prüfen, "
-"einschließlich doppelter oder spezifischerer Location-Blöcke."
+msgid "Confirm that the paths match the public storage URL. Have your administrator check existing rules for conflicts, including duplicate or more specific locations."
+msgstr "Prüfe, ob die Pfade mit der öffentlichen Speicher-URL übereinstimmen. Lass deinen Administrator die bestehenden Regeln auf Konflikte prüfen, auch auf doppelte oder spezifischere Location-Blöcke."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #. translators: 1: Nginx configuration test command, 2: Nginx configuration reload command.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:67
 #, php-format
-msgid ""
-"Test the configuration with %1$s. Only if the test succeeds, apply it with "
-"%2$s or the equivalent hosting control panel action. Use the commands and "
-"permissions required by your host."
-msgstr ""
-"Testen Sie die Konfiguration mit %1$s. Wenden Sie sie nur bei erfolgreichem "
-"Test mit %2$s oder der entsprechenden Aktion im Hosting-Kontrollpanel an. "
-"Verwenden Sie die von Ihrem Hosting-Anbieter benötigten Befehle und "
-"Berechtigungen."
+msgid "Test the configuration with %1$s. Only if the test succeeds, apply it with %2$s or the equivalent hosting control panel action. Use the commands and permissions required by your host."
+msgstr "Teste die Konfiguration mit %1$s. Nur wenn der Test erfolgreich ist, wende sie mit %2$s oder der entsprechenden Aktion im Hosting-Kontrollpanel an. Verwende die Befehle und Berechtigungen, die dein Hosting-Anbieter verlangt."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:72
-msgid ""
-"After reloading, request the direct URL of a known existing file in the "
-"storage directory without signing in and confirm an HTTP 403 response. Also "
-"check that your website and normal plugin features still work. A successful "
-"configuration test alone does not confirm access protection."
-msgstr ""
-"Rufen Sie nach dem Neuladen ohne Anmeldung die direkte URL einer "
-"nachweislich vorhandenen Datei im Speicherverzeichnis auf und prüfen Sie, ob "
-"Sie eine HTTP-403-Antwort erhalten. Prüfen Sie außerdem, ob Ihre Website und "
-"die üblichen Plugin-Funktionen weiterhin funktionieren. Ein erfolgreicher "
-"Konfigurationstest allein bestätigt den Zugriffsschutz nicht."
+msgid "After reloading, request the direct URL of a known existing file in the storage directory without signing in and confirm an HTTP 403 response. Also check that your website and normal plugin features still work. A successful configuration test alone does not confirm access protection."
+msgstr "Rufe nach dem Neuladen ohne Anmeldung die direkte URL einer vorhandenen Datei im Speicherverzeichnis auf und prüfe, ob du eine HTTP-403-Antwort erhältst. Prüfe außerdem, ob deine Website und die üblichen Plugin-Funktionen weiterhin funktionieren. Ein erfolgreicher Konfigurationstest allein bestätigt den Zugriffsschutz nicht."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:75
 msgid "Nginx configuration documentation (opens in a new tab)"
-msgstr ""
-"Dokumentation zur Nginx-Konfiguration (öffnet sich in einer neuen "
-"Registerkarte)"
+msgstr "Dokumentation zur Nginx-Konfiguration (öffnet sich in einem neuen Tab)"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:79
 msgid "Disclaimer"
 msgstr "Haftungsausschluss"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:80
-msgid ""
-"These rules are provided as-is and require review for your server setup. The "
-"plugin neither applies them nor verifies that access is blocked. Incorrect "
-"configuration may expose files or disrupt your website."
-msgstr ""
-"Diese Regeln werden ohne Gewähr bereitgestellt und müssen für Ihre "
-"Serverumgebung geprüft werden. Das Plugin wendet sie weder an noch prüft es, "
-"ob der Zugriff blockiert ist. Eine fehlerhafte Konfiguration kann Dateien "
-"zugänglich machen oder Ihre Website beeinträchtigen."
+msgid "These rules are provided as-is and require review for your server setup. The plugin neither applies them nor verifies that access is blocked. Incorrect configuration may expose files or disrupt your website."
+msgstr "Diese Regeln werden ohne Gewähr bereitgestellt und müssen für deine Serverumgebung geprüft werden. Das Plugin wendet sie weder an noch prüft es, ob der Zugriff blockiert ist. Eine fehlerhafte Konfiguration kann Dateien zugänglich machen oder deine Website beeinträchtigen."
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/maintenance/wpts-nginx-access-directives-helper-result.php:81
-msgid ""
-"Protection is limited to the URL paths covered by the rules on the servers "
-"where they are applied. Custom log directories, alternate URLs, aliases and "
-"CDN copies may require separate protection. These rules do not replace "
-"access checks in the plugin."
-msgstr ""
-"Der Schutz beschränkt sich auf die von den Regeln erfassten URL-Pfade auf "
-"den Servern, auf denen sie angewendet werden. Benutzerdefinierte "
-"Protokollverzeichnisse, alternative URLs, Aliase und CDN-Kopien können einen "
-"gesonderten Schutz erfordern. Diese Regeln ersetzen nicht die "
-"Zugriffsprüfungen im Plugin."
+msgid "Protection is limited to the URL paths covered by the rules on the servers where they are applied. Custom log directories, alternate URLs, aliases and CDN copies may require separate protection. These rules do not replace access checks in the plugin."
+msgstr "Der Schutz beschränkt sich auf die von den Regeln erfassten URL-Pfade auf den Servern, auf denen sie angewendet werden. Eigene Log-Verzeichnisse, alternative URLs, Aliase und CDN-Kopien brauchen eventuell einen eigenen Schutz. Diese Regeln ersetzen nicht die Zugriffsprüfungen im Plugin."
 
-#: views/wpts-admin-about.php:43 views/wpts-editor.php:81
+#: views/wpts-admin-about.php:43
+#: views/wpts-editor.php:81
 msgid "Info"
-msgstr "Info"
+msgstr "Information"
 
 #: views/wpts-admin-about.php:56
 msgid "Current Version"
@@ -1234,17 +1101,19 @@ msgstr "Lizenz"
 msgid "Author"
 msgstr "Autor"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/wpts-admin-about.php:70
 msgid "Minimum WordPress Version"
-msgstr "Minimum WordPress Version"
+msgstr "Minimale WordPress-Version"
 
 #: views/wpts-admin-about.php:74
 msgid "Your WordPress Version"
-msgstr "Deine WordPress Version"
+msgstr "Deine WordPress-Version"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/wpts-admin-about.php:78
 msgid "Minimum PHP Version"
-msgstr "Minimum PHP Version"
+msgstr "Minimale PHP-Version"
 
 #: views/wpts-admin-about.php:82
 msgid "Your PHP Version"
@@ -1264,16 +1133,18 @@ msgstr "Kauf mir einen Kaffee :)"
 
 #: views/wpts-admin-about.php:98
 msgid "Get Support"
-msgstr "Erhalte Unterstützung"
+msgstr "Support anfordern"
 
 #: views/wpts-admin-about.php:105
 msgid "Changelog"
 msgstr "Änderungsprotokoll"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/wpts-admin-lookup-data-management.php:61
 msgid "Edit Lookup Data Item"
-msgstr "Nachschlageeintrag bearbeiten"
+msgstr "Suchbegriff bearbeiten"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/wpts-admin-lookup-data-management.php:62
 #: views/wpts-listing-inline-scripts.php:50
 #: views/wpts-listing-inline-scripts.php:58
@@ -1293,18 +1164,21 @@ msgstr "Übersetzte Beschriftung"
 msgid "Save item"
 msgstr "Element speichern"
 
-#: views/wpts-admin-lookup-data-management.php:80 views/wpts-log-editor.php:176
+#: views/wpts-admin-lookup-data-management.php:80
+#: views/wpts-log-editor.php:176
 msgid "Cancel"
 msgstr "Abbrechen"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/wpts-admin-lookup-data-management.php:89
 msgid "Manage for"
 msgstr "Verwalten für"
 
 #: views/wpts-admin-lookup-data-management.php:93
 msgid "Lookup type:"
-msgstr "Suchdatentyp:"
+msgstr "Suchtyp:"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/wpts-admin-lookup-data-management.php:101
 msgid "and"
 msgstr "und"
@@ -1313,20 +1187,22 @@ msgstr "und"
 msgid "Language:"
 msgstr "Sprache:"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/wpts-admin-lookup-data-management.php:116
 msgid "Lookup data items"
-msgstr "Nachschlageeinträge"
+msgstr "Suchbegriffe"
 
 #: views/wpts-admin-lookup-data-management.php:121
 msgid "Reload list"
-msgstr "Lade die Liste neu"
+msgstr "Liste neu laden"
 
 #: views/wpts-admin-lookup-data-management.php:130
 msgid "Label"
 msgstr "Beschriftung"
 
 #: views/wpts-admin-lookup-data-management.php:156
-#: views/wpts-admin-system-logs.php:112 views/wpts-log-editor.php:102
+#: views/wpts-admin-system-logs.php:112
+#: views/wpts-log-editor.php:102
 #: views/wpts-log-editor.php:226
 msgid "Delete"
 msgstr "Löschen"
@@ -1351,7 +1227,8 @@ msgstr "Ergebnis der Ausführung"
 msgid "Chose a pre-defined tile layer service"
 msgstr "Benutze einen vordefinierten Dienst für die Kachelebene"
 
-#: views/wpts-admin-settings.php:69 views/wpts-admin-settings.php:324
+#: views/wpts-admin-settings.php:69
+#: views/wpts-admin-settings.php:324
 msgid "This tile layer requires an API key from the service provider"
 msgstr "Diese Kachelebene erfordert einen API-Schlüssel vom Dienstanbieter"
 
@@ -1363,6 +1240,7 @@ msgstr "Details anzeigen"
 msgid "Use this tile layer"
 msgstr "Verwende diese Kachelebene"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/wpts-admin-settings.php:97
 msgid "Menu"
 msgstr "Menü"
@@ -1373,22 +1251,21 @@ msgstr "Allgemeine Einstellungen"
 
 #: views/wpts-admin-settings.php:116
 msgid "Viewer settings"
-msgstr "Zuschauereinstellungen"
+msgstr "Viewer Einstellungen"
 
 #: views/wpts-admin-settings.php:125
 msgid "Map Settings"
 msgstr "Karteneinstellungen"
 
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
 #: views/wpts-admin-settings.php:132
 msgid "Options"
 msgstr "Optionen"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: views/wpts-admin-settings.php:143
-msgid ""
-"These settings control various aspects that do not belong to any one topic"
-msgstr ""
-"Diese Einstellungen steuern verschiedene Aspekte, die nicht zu einem Thema "
-"gehören"
+msgid "These settings control various aspects that do not belong to any one topic"
+msgstr "Diese Einstellungen steuern verschiedene Optionen, die zu keinem anderen Thema gehören"
 
 #: views/wpts-admin-settings.php:147
 msgid "Unit system"
@@ -1396,13 +1273,13 @@ msgstr "Einheitensystem"
 
 #: views/wpts-admin-settings.php:168
 msgid "These settings configure the trip summary viewer"
-msgstr ""
-"Diese Einstellungen konfigurieren den Reisezusammenfassungs-Betrachter."
+msgstr "Diese Einstellungen konfigurieren den Trip Summary Viewer"
 
 #: views/wpts-admin-settings.php:172
 msgid "Show teaser?"
-msgstr "Teaser anzeigen?"
+msgstr "Den Kurztext anzeigen?"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: views/wpts-admin-settings.php:184
 msgid "Top teaser text"
 msgstr "Kurztext oben"
@@ -1417,36 +1294,36 @@ msgstr "Initialer Viewer Tab"
 
 #: views/wpts-admin-settings.php:217
 msgid "Chose how multi-value items are laid out"
-msgstr "Wähe aus, wie mehrwertige Elemente angezeigt werden"
+msgstr "Wähle aus, wie mehrwertige Elemente angezeigt werden"
 
 #: views/wpts-admin-settings.php:232
 msgid "Chose how many values of a multi-valued item are displayed"
-msgstr ""
-"Wähle aus, wie viele Werte bei einem mehrwertigen Element angezeigt werden"
+msgstr "Wähle aus, wie viele Werte bei einem mehrwertigen Element angezeigt werden"
 
 #: views/wpts-admin-settings.php:245
 msgid "Enable JSON-LD frontend data"
 msgstr "Aktiviere JSON-LD Frontend Daten"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: views/wpts-admin-settings.php:263
 msgid "These settings configure the map component"
 msgstr "Diese Einstellungen konfigurieren die Kartenkomponente"
 
 #: views/wpts-admin-settings.php:267
 msgid "Tile layer URL template"
-msgstr "URL-Vorlage für den Kartenkachel-Layer"
+msgstr "URL-Template der Kartendaten"
 
 #: views/wpts-admin-settings.php:280
 msgid "... or chose pre-defined"
-msgstr "... oder verwende einen vordefinierten"
+msgstr "&hellip; oder verwende einen vordefinierten"
 
 #: views/wpts-admin-settings.php:287
 msgid "Tile layer attribution URL"
-msgstr "Zuordnungs-URL des Kartenkachel-Layers"
+msgstr "URL zur Herkunft der Kartendaten"
 
 #: views/wpts-admin-settings.php:299
 msgid "Tile layer attribution text"
-msgstr "Zuordnungstext der Kartenkachelebene"
+msgstr "Text zur Herkunft der Kartendaten"
 
 #: views/wpts-admin-settings.php:311
 msgid "Tile layer API key"
@@ -1454,15 +1331,15 @@ msgstr "API-Schlüssel der Kachelebene"
 
 #: views/wpts-admin-settings.php:330
 msgid "Enable map fullscreen mode?"
-msgstr "Vollbildmodus für die Karte aktivieren?"
+msgstr "Den Vollbildmodus für die Karte aktivieren?"
 
 #: views/wpts-admin-settings.php:342
 msgid "Show magnifying glass?"
-msgstr "Lupe anzeigen?"
+msgstr "Die Lupe anzeigen?"
 
 #: views/wpts-admin-settings.php:354
 msgid "Show map scale?"
-msgstr "Kartenmaßstab anzeigen?"
+msgstr "Den Kartenmaßstab anzeigen?"
 
 #: views/wpts-admin-settings.php:366
 msgid "Show minimum & maximum altitude?"
@@ -1474,7 +1351,7 @@ msgstr "Höhenprofil anzeigen?"
 
 #: views/wpts-admin-settings.php:390
 msgid "Allow track download?"
-msgstr "Download des GPS-Tracks zulassen?"
+msgstr "Das Herunterladen der Route erlauben?"
 
 #: views/wpts-admin-settings.php:402
 msgid "Track line colour"
@@ -1494,41 +1371,37 @@ msgstr "Einstellungen speichern"
 
 #: views/wpts-admin-system-logs.php:53
 msgid "System log files"
-msgstr "Systemprotokolldateien"
+msgstr "System-Log-Dateien"
 
 #: views/wpts-admin-system-logs.php:55
 msgid "Debug logs"
-msgstr "Protokolldateien debuggen"
+msgstr "Debug-Logs"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: views/wpts-admin-system-logs.php:59
-msgid ""
-"Debug logging is currently disabled. Only showing existing debug log files."
-msgstr ""
-"Die Debug-Protokollierung ist derzeit deaktiviert. Es werden nur vorhandene "
-"Debug-Protokolldateien angezeigt."
+msgid "Debug logging is currently disabled. Only showing existing debug log files."
+msgstr "Das Debug-Logging ist aktuell deaktiviert. Es werden nur vorhandene Debug-Log-Dateien angezeigt."
 
 #: views/wpts-admin-system-logs.php:64
 msgid "There are no debug log files available"
-msgstr "Es sind keine Debug-Protokolldateien verfügbar"
+msgstr "Es gibt keine Debug-Log-Dateien"
 
 #: views/wpts-admin-system-logs.php:79
 msgid "Error logs"
-msgstr "Fehlerprotokolle"
+msgstr "Fehler-Logs"
 
 #: views/wpts-admin-system-logs.php:83
-msgid ""
-"Error logging is currently disabled. Only showing existing error log files."
-msgstr ""
-"Die Fehlerprotokollierung ist derzeit deaktiviert. Es werden nur vorhandene "
-"Fehlerprotokolldateien angezeigt."
+msgid "Error logging is currently disabled. Only showing existing error log files."
+msgstr "Das Fehler-Logging ist aktuell deaktiviert. Es werden nur vorhandene Fehler-Log-Dateien angezeigt."
 
 #: views/wpts-admin-system-logs.php:88
 msgid "There are no error log files available"
-msgstr "Es sind keine Fehlerprotokolldateien verfügbar"
+msgstr "Es gibt keine Fehler-Log-Dateien"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: views/wpts-admin-system-logs.php:106
 msgid "Log file contents"
-msgstr "Inhalt der Protokolldatei"
+msgstr "Inhalt der Log-Datei"
 
 #: views/wpts-admin-system-logs.php:110
 msgid "Download"
@@ -1538,37 +1411,40 @@ msgstr "Herunterladen"
 msgid "Reload"
 msgstr "Neu laden"
 
+# Community translation from translate.wordpress.org, corrected (grammar or meaning). Please review.
 #: views/wpts-admin-system-logs.php:119
 msgid "The log file is too large. Only displaying the last 200 lines."
-msgstr ""
-"Die Protokolldatei ist zu groß. Es werden nur die letzten 200 Zeilen "
-"angezeigt."
+msgstr "Die Log-Datei ist zu groß. Es werden nur die letzten 200 Zeilen angezeigt."
 
-#: views/wpts-audit-log.php:65 views/wpts-audit-log.php:111
+#: views/wpts-audit-log.php:65
+#: views/wpts-audit-log.php:111
 msgid "Date created"
-msgstr "Erstellt am"
+msgstr "Erstelldatum"
 
-#: views/wpts-audit-log.php:73 views/wpts-audit-log.php:119
+#: views/wpts-audit-log.php:73
+#: views/wpts-audit-log.php:119
 msgid "Date last updated"
 msgstr "Aktualisiert am"
 
-#: views/wpts-audit-log.php:81 views/wpts-audit-log.php:127
+#: views/wpts-audit-log.php:81
+#: views/wpts-audit-log.php:127
 msgid "Last updated by"
 msgstr "Zuletzt aktualisiert von"
 
-#: views/wpts-button.php:35 views/wpts-editor.php:61 views/wpts-editor.php:68
+#: views/wpts-button.php:35
+#: views/wpts-editor.php:61
+#: views/wpts-editor.php:68
 msgid "Edit trip summary"
-msgstr "Reisezusammenfassung bearbeiten"
+msgstr "Trip Summary bearbeiten"
 
-#: views/wpts-editor-launcher-metabox.php:94 views/wpts-editor.php:102
+#: views/wpts-editor-launcher-metabox.php:94
+#: views/wpts-editor.php:102
 msgid "Quick actions"
-msgstr "Schnellzugriff"
+msgstr "Schnellaktionen"
 
 #: views/wpts-editor-launcher-metabox.php:98
 msgid "Click here to edit trip summary information and/or track"
-msgstr ""
-"Klicke hier, um die Trip Summary Informationen und/oder die Route zu "
-"bearbeiten"
+msgstr "Klicke hier, um die Trip Summary Informationen und/oder die Route zu bearbeiten"
 
 #: views/wpts-editor-quick-actions-tooltip.php:41
 #: views/wpts-editor-quick-actions.php:53
@@ -1583,35 +1459,45 @@ msgstr "Speichern"
 msgid "Chose the type of your tour"
 msgstr "Wähle die Art deiner Tour"
 
-#: views/wpts-editor.php:141 views/wpts-editor.php:207
-#: views/wpts-editor.php:265 views/wpts-frontend.php:123
-#: views/wpts-frontend.php:131 views/wpts-frontend.php:139
+#: views/wpts-editor.php:141
+#: views/wpts-editor.php:207
+#: views/wpts-editor.php:265
+#: views/wpts-frontend.php:143
+#: views/wpts-frontend.php:151
+#: views/wpts-frontend.php:159
 msgid "Total distance"
 msgstr "Gesamtentfernung"
 
-#: views/wpts-editor.php:145 views/wpts-editor.php:211
-#: views/wpts-frontend.php:124 views/wpts-frontend.php:132
+#: views/wpts-editor.php:145
+#: views/wpts-editor.php:211
+#: views/wpts-frontend.php:144
+#: views/wpts-frontend.php:152
 msgid "Total climb"
 msgstr "Gesamtanstieg"
 
-#: views/wpts-editor.php:152 views/wpts-editor.php:218
+#: views/wpts-editor.php:152
+#: views/wpts-editor.php:218
 msgid "-- Choose an option --"
 msgstr "-- Wähle eine Option --"
 
-#: views/wpts-editor.php:157 views/wpts-editor.php:173
-#: views/wpts-editor.php:185 views/wpts-editor.php:197
-#: views/wpts-editor.php:223 views/wpts-editor.php:239
-#: views/wpts-editor.php:251 views/wpts-editor.php:284
-#: views/wpts-editor.php:296 views/wpts-editor.php:308
+#: views/wpts-editor.php:157
+#: views/wpts-editor.php:173
+#: views/wpts-editor.php:185
+#: views/wpts-editor.php:197
+#: views/wpts-editor.php:223
+#: views/wpts-editor.php:239
+#: views/wpts-editor.php:251
+#: views/wpts-editor.php:284
+#: views/wpts-editor.php:296
+#: views/wpts-editor.php:308
 #: views/wpts-editor.php:320
-msgid ""
-"No items to select from. Visit the lookup data management page to add some."
-msgstr ""
-"Keine Elemente zur Auswahl. Besuche die Seite zur Verwaltung der Suchdaten, "
-"um einige hinzuzufügen."
+msgid "No items to select from. Visit the lookup data management page to add some."
+msgstr "Keine Elemente zur Auswahl. Besuche die Seite zur Verwaltung der Suchdaten, um einige hinzuzufügen."
 
-#: views/wpts-editor.php:162 views/wpts-editor.php:228
-#: views/wpts-frontend.php:126 views/wpts-frontend.php:134
+#: views/wpts-editor.php:162
+#: views/wpts-editor.php:228
+#: views/wpts-frontend.php:146
+#: views/wpts-frontend.php:154
 msgid "Access information"
 msgstr "Zugangsinformationen"
 
@@ -1619,99 +1505,94 @@ msgstr "Zugangsinformationen"
 msgid "Route markers"
 msgstr "Routenmarkierungen"
 
-#: views/wpts-editor.php:269 views/wpts-frontend.php:140
+#: views/wpts-editor.php:269
+#: views/wpts-frontend.php:160
 msgid "Exchanged trains"
 msgstr "Züge gewechselt"
 
-#: views/wpts-editor.php:273 views/wpts-frontend.php:141
+#: views/wpts-editor.php:273
+#: views/wpts-frontend.php:161
 msgid "Line gauge"
 msgstr "Strichstärke"
 
 #: views/wpts-editor.php:330
 msgid "Upload a GPX or GeoJSON or KML track file"
-msgstr "Laden Sie eine GPX-, GeoJSON- oder KML-Trackdatei hoch"
+msgstr "Lade eine GPX oder GeoJSON oder KML Routendatei hoch"
 
 #: views/wpts-editor.php:336
 msgid "Chose file"
 msgstr "Wähle eine Datei aus"
 
-#: views/wpts-editor.php:353 views/wpts-frontend.php:155
-msgid ""
-"The map could not be loaded due to either a network error or a possible "
-"server issue."
-msgstr ""
-"Die Karte konnte entweder wegen einem Netzwerkfehler oder einem möglichen "
-"Serverproblem nicht geladen werden."
+#: views/wpts-editor.php:353
+#: views/wpts-frontend.php:175
+msgid "The map could not be loaded due to either a network error or a possible server issue."
+msgstr "Die Karte konnte entweder wegen einem Netzwerkfehler oder einem möglichen Serverproblem nicht geladen werden."
 
-#: views/wpts-editor.php:354 views/wpts-frontend.php:156
+#: views/wpts-editor.php:354
+#: views/wpts-frontend.php:176
 msgid "Retry"
-msgstr "Wiederholen"
+msgstr "Erneut versuchen"
 
 #: views/wpts-frontend-route-log.php:65
 msgid "There are no log entries yet"
-msgstr "Es sind noch keine Protokolleinträge vorhanden"
+msgstr "Es gibt noch keine Log-Einträge"
 
-#: views/wpts-frontend.php:77
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:97
 msgid "Scroll tabs left"
-msgstr "Registerkarten nach links scrollen"
+msgstr "Tabs nach links scrollen"
 
-#: views/wpts-frontend.php:111
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:131
 msgid "Scroll tabs right"
-msgstr "Registerkarten nach rechts scrollen"
+msgstr "Tabs nach rechts scrollen"
 
-#: views/wpts-frontend.php:127 views/wpts-frontend.php:135
+#: views/wpts-frontend.php:147
+#: views/wpts-frontend.php:155
 msgid "Open during seasons"
 msgstr "Während der Saison geöffnet"
 
-#: views/wpts-frontend.php:129
+#: views/wpts-frontend.php:149
 msgid "Recommended bike type"
 msgstr "Empfohlene Art des Fahrrads"
 
-#: views/wpts-frontend.php:137
+#: views/wpts-frontend.php:157
 msgid "Path markers"
 msgstr "Pfadmarkierungen"
 
-#: views/wpts-frontend.php:143
+#: views/wpts-frontend.php:163
 msgid "Line status"
 msgstr "Status der Linie"
 
-#: views/wpts-frontend.php:144
+#: views/wpts-frontend.php:164
 msgid "Electrification status"
 msgstr "Status der Elektrifizierung"
 
-#: views/wpts-frontend.php:145
+#: views/wpts-frontend.php:165
 msgid "Line type"
 msgstr "Art der Linie"
 
-#: views/wpts-frontend.php:194
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:214
 msgid "Trip data by WP-Trip-Summary"
 msgstr "Tourdaten von WP-Trip-Summary"
 
-#: views/wpts-frontend.php:194
+# Machine translation, not yet reviewed. Corrections welcome on translate.wordpress.org.
+#: views/wpts-frontend.php:214
 msgid ", made with ❤️ in Bucharest."
-msgstr ", mit ❤️ in Bukarest entwickelt."
+msgstr ", mit ❤️ in Bukarest gemacht."
 
 #: views/wpts-help.php:40
 msgid "WP Trip Summary Help"
 msgstr "WP Trip Summary Hilfe"
 
 #: views/wpts-help.php:45
-msgid ""
-"Use the selector below to change the language for displaying the help "
-"contents:"
-msgstr ""
-"Benutze die Auswahl unten, um die Sprache für die Anzeige der Hilfeinhalte "
-"zu wechseln:"
+msgid "Use the selector below to change the language for displaying the help contents:"
+msgstr "Benutze die Auswahl unten, um die Sprache für die Anzeige der Hilfeinhalte zu wechseln:"
 
 #: views/wpts-help.php:61
-msgid ""
-"No help contents has been found. This usually indicates some problems with "
-"the help content files that have been distributed with the plug-in. Please "
-"check your website file structure."
-msgstr ""
-"Es wurde kein Hilfeinhalt gefunden. Das weißt typischer Weise auf ein "
-"Problem mit den Dateien des Hilfeinhalts hin, die mit dem Plugin "
-"ausgeliefert wurden. Bitte überprüfe die Dateistruktur deiner Webseite."
+msgid "No help contents has been found. This usually indicates some problems with the help content files that have been distributed with the plug-in. Please check your website file structure."
+msgstr "Es wurde kein Hilfeinhalt gefunden. Das weißt typischer Weise auf ein Problem mit den Dateien des Hilfeinhalts hin, die mit dem Plugin ausgeliefert wurden. Bitte überprüfe die Dateistruktur deiner Webseite."
 
 #: views/wpts-listing-inline-scripts.php:49
 msgid "Audit log"
@@ -1743,15 +1624,15 @@ msgstr "Ist öffentlich"
 
 #: views/wpts-log-editor.php:118
 msgid "No log entries"
-msgstr "Keine Protokolleinträge"
+msgstr "Kein Log-Eintrag"
 
 #: views/wpts-log-editor.php:124
 msgid "Add log entry"
-msgstr "Protokolleintrag hinzufügen"
+msgstr "Füge einen Log-Eintrag hinzu"
 
 #: views/wpts-log-editor.php:129
 msgid "Clear all log entries"
-msgstr "Löschen Sie alle Protokolleinträge"
+msgstr "Lösche alle Log-Einträge"
 
 #: views/wpts-log-editor.php:145
 msgid "Who (rider)"
@@ -1759,15 +1640,15 @@ msgstr "Wer (Fahrer)"
 
 #: views/wpts-log-editor.php:149
 msgid "When (date - yyyy-mm-dd)"
-msgstr "Wann (Datum – yyyy-mm-dd)"
+msgstr "Wann (Datum - yyyy-mm-dd)"
 
 #: views/wpts-log-editor.php:153
 msgid "Time (how many hours spent)"
-msgstr "Zeit (wie viele Stunden verbracht)"
+msgstr "Zeit (wie viele Stunden hat es gedauert)"
 
 #: views/wpts-log-editor.php:157
 msgid "Vehicle used (e.g. bike make and model)"
-msgstr "Verwendetes Fahrzeug (z. B. Fahrradmarke und -modell)"
+msgstr "Fahrzeug benutzt (z. B. Fahrradmarke und -modell)"
 
 #: views/wpts-log-editor.php:161
 msgid "Gear (notes about what equipment was used)"
@@ -1775,7 +1656,7 @@ msgstr "Ausrüstung (Anmerkungen darüber, welche Ausrüstung verwendet wurde)"
 
 #: views/wpts-log-editor.php:165
 msgid "Other notes"
-msgstr "Weitere Hinweise"
+msgstr "Weitere Notizen"
 
 #: views/wpts-log-editor.php:169
 msgid "Display publicly"
@@ -1783,37 +1664,4 @@ msgstr "Öffentlich anzeigen"
 
 #: views/wpts-log-editor.php:175
 msgid "Save entry"
-msgstr "Protokolleintrag speichern"
-
-#~ msgid "Current language"
-#~ msgstr "Aktuelle Sprache"
-
-#~ msgid "Help"
-#~ msgstr "Helfen"
-
-#~ msgid "[View]"
-#~ msgstr "[Anzeigen]"
-
-#~ msgid "[Edit]"
-#~ msgstr "[Bearbeiten]"
-
-#~ msgid "Manage"
-#~ msgstr "Organisiere"
-
-#~ msgid "for"
-#~ msgstr "für"
-
-#~ msgid ""
-#~ "Are you sure you want to delete this item? This action cannot be undone"
-#~ msgstr ""
-#~ "Bist du dir sicher, dass du das Element löschen möchtest? Diese Aktion "
-#~ "kann nicht rückgängig gemacht werden"
-
-#~ msgid "Only delete item translation"
-#~ msgstr "Lösche nur die Übersetzung der Elemente"
-
-#~ msgid "Confirm delete"
-#~ msgstr "Löschen bestätigen"
-
-#~ msgid "Open Street Map, Hike & Bike Map"
-#~ msgstr "Open Street Map, Hike & Bike Map"
+msgstr "Eintrag speichern"

@@ -85,6 +85,7 @@
 			<file>tests/test-RunPreInstallHooksInstallerStep.php</file>
 			<file>tests/test-SetPluginVersionInfoInstallerService.php</file>
 			<file>tests/test-UpdateTo033InstallerStep.php</file>
+			<file>tests/test-UpdateTo034InstallerStep.php</file>
 		</testsuite>
 		<testsuite name="modules">
 			<file>tests/test-CallbackDependencySelector.php</file>

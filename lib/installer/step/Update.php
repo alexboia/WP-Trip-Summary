@@ -86,7 +86,8 @@ class Abp01_Installer_Step_Update implements Abp01_Installer_Step {
 			new Abp01_Installer_Step_Update_UpdateTo029($this->_env),
 			new Abp01_Installer_Step_Update_UpdateTo030($this->_env),
 			new Abp01_Installer_Step_Update_UpdateTo032($this->_env),
-			new Abp01_Installer_Step_Update_UpdateTo033($this->_env)
+			new Abp01_Installer_Step_Update_UpdateTo033($this->_env),
+			new Abp01_Installer_Step_Update_UpdateTo034($this->_env)
 		);
 
 		if (!empty($installedVersion)) {

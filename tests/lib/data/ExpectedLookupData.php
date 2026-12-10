@@ -37,7 +37,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Ușor',
 					'fr_FR' => 'Facile',
-					'de_DE' => 'Leicht'
+					'de_DE' => 'Leicht',
+					'pl_PL' => 'Łatwy'
 				)
 			),
 			array(
@@ -45,7 +46,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Mediu',
 					'fr_FR' => 'Moyen',
-					'de_DE' => 'Mittel'
+					'de_DE' => 'Mittel',
+					'pl_PL' => 'Średni'
 				)
 			),
 			array(
@@ -53,7 +55,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Dificil',
 					'fr_FR' => 'Difficile',
-					'de_DE' => 'Schwer'
+					'de_DE' => 'Schwer',
+					'pl_PL' => 'Trudny'
 				)
 			),
 			array(
@@ -61,7 +64,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Tortură medievală',
 					'fr_FR' => 'Torture médiévale',
-					'de_DE' => 'Mittelalterliche Folter'
+					'de_DE' => 'Mittelalterliche Folter',
+					'pl_PL' => 'Średniowieczne tortury'
 				)
 			)
 		),
@@ -72,7 +76,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Asfalt',
 					'fr_FR' => 'Asphalte',
-					'de_DE' => 'Asphalt'
+					'de_DE' => 'Asphalt',
+					'pl_PL' => 'Asfalt'
 				)
 			),
 			array(
@@ -80,7 +85,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Plăci de beton',
 					'fr_FR' => 'Dalles de béton',
-					'de_DE' => 'Betonplatten'
+					'de_DE' => 'Betonplatten',
+					'pl_PL' => 'Płyty betonowe'
 				)
 			),
 			array(
@@ -88,7 +94,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Pământ',
 					'fr_FR' => 'Terre',
-					'de_DE' => 'Staub oder Erde'
+					'de_DE' => 'Staub oder Erde',
+					'pl_PL' => 'Ziemia'
 				)
 			),
 			array(
@@ -96,7 +103,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Iarbă',
 					'fr_FR' => 'Végétation',
-					'de_DE' => 'Gras'
+					'de_DE' => 'Gras',
+					'pl_PL' => 'Trawa'
 				)
 			),
 			array(
@@ -104,7 +112,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Macadam',
 					'fr_FR' => 'Macadam/gravier',
-					'de_DE' => 'Steinpflaster/Schotter'
+					'de_DE' => 'Steinpflaster/Schotter',
+					'pl_PL' => 'Bruk/żwir'
 				)
 			),
 			array(
@@ -112,7 +121,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Piatră neașezată',
 					'fr_FR' => 'Pierre déstabilisé',
-					'de_DE' => 'Loses Gestein'
+					'de_DE' => 'Loses Gestein',
+					'pl_PL' => 'Luźne kamienie'
 				)
 			)
 		),
@@ -123,7 +133,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'MTB',
 					'fr_FR' => 'VTT',
-					'de_DE' => 'Mountainbike'
+					'de_DE' => 'Mountainbike',
+					'pl_PL' => 'Rower górski'
 				)
 			),
 			array(
@@ -131,7 +142,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Cursieră',
 					'fr_FR' => 'Vélo de route',
-					'de_DE' => 'Rennrad'
+					'de_DE' => 'Rennrad',
+					'pl_PL' => 'Rower szosowy'
 				)
 			),
 			array(
@@ -139,7 +151,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Trekking',
 					'fr_FR' => 'Vélo de trekking',
-					'de_DE' => 'Trekkingrad'
+					'de_DE' => 'Trekkingrad',
+					'pl_PL' => 'Rower trekkingowy'
 				)
 			),
 			array(
@@ -147,7 +160,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Bicicletă de oraș',
 					'fr_FR' => 'Vélo de ville',
-					'de_DE' => 'Stadtrad'
+					'de_DE' => 'Stadtrad',
+					'pl_PL' => 'Rower miejski'
 				)
 			)
 		),
@@ -158,7 +172,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Linie simplă',
 					'fr_FR' => 'Ligne de chemin de fer simple',
-					'de_DE' => 'Eingleisige Strecke'
+					'de_DE' => 'Eingleisige Strecke',
+					'pl_PL' => 'Linia jednotorowa'
 				)
 			),
 			array(
@@ -166,7 +181,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Linie dublă',
 					'fr_FR' => 'Ligne de chemin de fer double',
-					'de_DE' => 'Zweigleisige Strecke'
+					'de_DE' => 'Zweigleisige Strecke',
+					'pl_PL' => 'Linia dwutorowa'
 				)
 			)
 		),
@@ -179,7 +195,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'În exploatare',
 					'fr_FR' => 'En fonctionnement',
-					'de_DE' => 'In Betrieb'
+					'de_DE' => 'In Betrieb',
+					'pl_PL' => 'Czynna'
 				)
 			),
 			array(
@@ -187,7 +204,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Închisă',
 					'fr_FR' => 'Hors service',
-					'de_DE' => 'Stillgelegt'
+					'de_DE' => 'Stillgelegt',
+					'pl_PL' => 'Zamknięta'
 				)
 			),
 			array(
@@ -195,7 +213,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Desființată',
 					'fr_FR' => 'Chemin de fer démantelé',
-					'de_DE' => 'Abgebaut'
+					'de_DE' => 'Abgebaut',
+					'pl_PL' => 'Zlikwidowana'
 				)
 			),
 			array(
@@ -203,7 +222,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'În reabilitare',
 					'fr_FR' => 'En réhabilitation',
-					'de_DE' => 'In Sanierung'
+					'de_DE' => 'In Sanierung',
+					'pl_PL' => 'W remoncie'
 				)
 			)
 		),
@@ -214,7 +234,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Primăvara',
 					'fr_FR' => 'Printemps',
-					'de_DE' => 'Frühling'
+					'de_DE' => 'Frühling',
+					'pl_PL' => 'Wiosna'
 				)
 			),
 			array(
@@ -222,7 +243,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Vara',
 					'fr_FR' => 'Été',
-					'de_DE' => 'Sommer'
+					'de_DE' => 'Sommer',
+					'pl_PL' => 'Lato'
 				)
 			),
 			array(
@@ -230,7 +252,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Toamna',
 					'fr_FR' => 'L\'automne',
-					'de_DE' => 'Herbst'
+					'de_DE' => 'Herbst',
+					'pl_PL' => 'Jesień'
 				)
 			),
 			array(
@@ -238,7 +261,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Iarna',
 					'fr_FR' => 'L\'hiver',
-					'de_DE' => 'Winter'
+					'de_DE' => 'Winter',
+					'pl_PL' => 'Zima'
 				)
 			)
 		),
@@ -249,7 +273,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Electrificată',
 					'fr_FR' => 'Électrifié',
-					'de_DE' => 'Elektrifiziert'
+					'de_DE' => 'Elektrifiziert',
+					'pl_PL' => 'Zelektryfikowana'
 				)
 			),
 			array(
@@ -257,7 +282,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Neelectrificată',
 					'fr_FR' => 'Non électrifié',
-					'de_DE' => 'Nicht elektrifiziert'
+					'de_DE' => 'Nicht elektrifiziert',
+					'pl_PL' => 'Niezelektryfikowana'
 				)
 			),
 			array(
@@ -265,7 +291,8 @@ class ExpectedLookupData {
 				'translations' => array(
 					'ro_RO' => 'Partial electrificată',
 					'fr_FR' => 'Partiellement électrifié',
-					'de_DE' => 'Teilweise elektrifiziert'
+					'de_DE' => 'Teilweise elektrifiziert',
+					'pl_PL' => 'Częściowo zelektryfikowana'
 				)
 			)
 		)

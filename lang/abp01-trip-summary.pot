@@ -2,14 +2,14 @@
 # This file is distributed under the Modified BSD License.
 msgid ""
 msgstr ""
-"Project-Id-Version: WP Trip Summary 0.3.3\n"
+"Project-Id-Version: WP Trip Summary 0.3.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-trip-summary\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-05T16:59:24+00:00\n"
+"POT-Creation-Date: 2026-12-10T12:00:09+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: abp01-trip-summary\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: abp01-plugin-main.php
-msgid "https://github.com/alexboia/WP-Trip-Summary"
+msgid "https://wp-trip-summary.org"
 msgstr ""
 
 #. Description of the plugin
@@ -36,47 +36,47 @@ msgstr ""
 
 #. Author URI of the plugin
 #: abp01-plugin-main.php
-msgid "http://alexboia.net"
-msgstr ""
-
-#: abp01-plugin-functions.php:542
-msgid "Bike type"
+msgid "https://alexboia.net"
 msgstr ""
 
 #: abp01-plugin-functions.php:544
-#: views/wpts-frontend.php:125
-#: views/wpts-frontend.php:133
-msgid "Difficulty level"
+msgid "Bike type"
 msgstr ""
 
 #: abp01-plugin-functions.php:546
-#: views/wpts-frontend.php:128
-#: views/wpts-frontend.php:136
-msgid "Path surface type"
+#: views/wpts-frontend.php:145
+#: views/wpts-frontend.php:153
+msgid "Difficulty level"
 msgstr ""
 
 #: abp01-plugin-functions.php:548
-msgid "Railroad electrification status"
+#: views/wpts-frontend.php:148
+#: views/wpts-frontend.php:156
+msgid "Path surface type"
 msgstr ""
 
 #: abp01-plugin-functions.php:550
-msgid "Railroad line status"
+msgid "Railroad electrification status"
 msgstr ""
 
 #: abp01-plugin-functions.php:552
-msgid "Railroad line type"
+msgid "Railroad line status"
 msgstr ""
 
 #: abp01-plugin-functions.php:554
-#: views/wpts-frontend.php:142
-msgid "Railroad operators"
+msgid "Railroad line type"
 msgstr ""
 
 #: abp01-plugin-functions.php:556
+#: views/wpts-frontend.php:162
+msgid "Railroad operators"
+msgstr ""
+
+#: abp01-plugin-functions.php:558
 msgid "Recommended seasons"
 msgstr ""
 
-#: abp01-plugin-functions.php:708
+#: abp01-plugin-functions.php:711
 msgid "hour"
 msgid_plural "hours"
 msgstr[0] ""
@@ -160,6 +160,12 @@ msgstr ""
 
 #: examples/e03-custom-frontend-viewer-tabs/plugin.php:103
 msgid "Illustration of a tent in a clearing beneath the evening sky."
+msgstr ""
+
+#. translators: %s: The title of the post displayed by the trip viewer.
+#: examples/e04-overriding-viewer-subtitle/plugin.php:70
+#, php-format
+msgid "Exploring: %s"
 msgstr ""
 
 #: lib/display/postListing/RouteTypeFilterDataSource.php:39
@@ -279,7 +285,7 @@ msgid "Trip summary audit log"
 msgstr ""
 
 #: lib/pluginModules/AdminTripSummaryEditorPluginModule.php:261
-#: views/wpts-frontend.php:66
+#: views/wpts-frontend.php:84
 msgid "Trip summary"
 msgstr ""
 
@@ -344,7 +350,7 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-#: lib/pluginModules/RestApiEnhancementsPluginModule.php:88
+#: lib/pluginModules/RestApiEnhancementsPluginModule.php:89
 msgid "WP Trip Summary Info"
 msgstr ""
 
@@ -352,12 +358,12 @@ msgstr ""
 msgid "Log"
 msgstr ""
 
-#: lib/pluginModules/RouteLogPluginModule.php:255
+#: lib/pluginModules/RouteLogPluginModule.php:254
 #: views/wpts-log-editor-launcher-status-item.php:47
 msgid "Trip summary log"
 msgstr ""
 
-#: lib/pluginModules/RouteLogPluginModule.php:474
+#: lib/pluginModules/RouteLogPluginModule.php:473
 msgid "The log entry could not be saved."
 msgstr ""
 
@@ -911,22 +917,22 @@ msgstr ""
 msgid "The audit log could not be loaded!"
 msgstr ""
 
-#: lib/Viewer.php:118
-#: views/wpts-frontend.php:88
+#: lib/Viewer.php:119
+#: views/wpts-frontend.php:108
 msgid "Prosaic details"
 msgstr ""
 
-#: lib/Viewer.php:119
+#: lib/Viewer.php:120
 #: views/wpts-editor.php:86
-#: views/wpts-frontend.php:98
+#: views/wpts-frontend.php:118
 msgid "Map"
 msgstr ""
 
-#: lib/Viewer.php:132
+#: lib/Viewer.php:133
 msgid "Horizontally"
 msgstr ""
 
-#: lib/Viewer.php:133
+#: lib/Viewer.php:134
 msgid "Vertically"
 msgstr ""
 
@@ -1392,16 +1398,16 @@ msgstr ""
 #: views/wpts-editor.php:141
 #: views/wpts-editor.php:207
 #: views/wpts-editor.php:265
-#: views/wpts-frontend.php:123
-#: views/wpts-frontend.php:131
-#: views/wpts-frontend.php:139
+#: views/wpts-frontend.php:143
+#: views/wpts-frontend.php:151
+#: views/wpts-frontend.php:159
 msgid "Total distance"
 msgstr ""
 
 #: views/wpts-editor.php:145
 #: views/wpts-editor.php:211
-#: views/wpts-frontend.php:124
-#: views/wpts-frontend.php:132
+#: views/wpts-frontend.php:144
+#: views/wpts-frontend.php:152
 msgid "Total climb"
 msgstr ""
 
@@ -1426,8 +1432,8 @@ msgstr ""
 
 #: views/wpts-editor.php:162
 #: views/wpts-editor.php:228
-#: views/wpts-frontend.php:126
-#: views/wpts-frontend.php:134
+#: views/wpts-frontend.php:146
+#: views/wpts-frontend.php:154
 msgid "Access information"
 msgstr ""
 
@@ -1436,12 +1442,12 @@ msgid "Route markers"
 msgstr ""
 
 #: views/wpts-editor.php:269
-#: views/wpts-frontend.php:140
+#: views/wpts-frontend.php:160
 msgid "Exchanged trains"
 msgstr ""
 
 #: views/wpts-editor.php:273
-#: views/wpts-frontend.php:141
+#: views/wpts-frontend.php:161
 msgid "Line gauge"
 msgstr ""
 
@@ -1454,12 +1460,12 @@ msgid "Chose file"
 msgstr ""
 
 #: views/wpts-editor.php:353
-#: views/wpts-frontend.php:155
+#: views/wpts-frontend.php:175
 msgid "The map could not be loaded due to either a network error or a possible server issue."
 msgstr ""
 
 #: views/wpts-editor.php:354
-#: views/wpts-frontend.php:156
+#: views/wpts-frontend.php:176
 msgid "Retry"
 msgstr ""
 
@@ -1467,44 +1473,44 @@ msgstr ""
 msgid "There are no log entries yet"
 msgstr ""
 
-#: views/wpts-frontend.php:77
+#: views/wpts-frontend.php:97
 msgid "Scroll tabs left"
 msgstr ""
 
-#: views/wpts-frontend.php:111
+#: views/wpts-frontend.php:131
 msgid "Scroll tabs right"
 msgstr ""
 
-#: views/wpts-frontend.php:127
-#: views/wpts-frontend.php:135
+#: views/wpts-frontend.php:147
+#: views/wpts-frontend.php:155
 msgid "Open during seasons"
 msgstr ""
 
-#: views/wpts-frontend.php:129
+#: views/wpts-frontend.php:149
 msgid "Recommended bike type"
 msgstr ""
 
-#: views/wpts-frontend.php:137
+#: views/wpts-frontend.php:157
 msgid "Path markers"
 msgstr ""
 
-#: views/wpts-frontend.php:143
+#: views/wpts-frontend.php:163
 msgid "Line status"
 msgstr ""
 
-#: views/wpts-frontend.php:144
+#: views/wpts-frontend.php:164
 msgid "Electrification status"
 msgstr ""
 
-#: views/wpts-frontend.php:145
+#: views/wpts-frontend.php:165
 msgid "Line type"
 msgstr ""
 
-#: views/wpts-frontend.php:194
+#: views/wpts-frontend.php:214
 msgid "Trip data by WP-Trip-Summary"
 msgstr ""
 
-#: views/wpts-frontend.php:194
+#: views/wpts-frontend.php:214
 msgid ", made with ❤️ in Bucharest."
 msgstr ""
 
