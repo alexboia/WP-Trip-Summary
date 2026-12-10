@@ -300,7 +300,7 @@ class Abp01_Includes {
 			)
 		),
 		self::JS_LEAFLET_MIN_MAX_ALTITUDE_BOX => array(
-			'path' => 'media/js/abp01-min-max-altitude-box.js',
+			'path' => 'media/js/components/map/abp01-min-max-altitude-box.js',
 			'version' => ABP01_VERSION,
 			'is-leaflet-plugin' => true,
 			'needs-wrap' => false,
@@ -309,7 +309,7 @@ class Abp01_Includes {
 			)
 		),
 		self::JS_LEAFLET_ALTITUDE_PROFILE => array(
-			'path' => 'media/js/abp01-altitude-profile.js',
+			'path' => 'media/js/components/map/abp01-altitude-profile.js',
 			'version' => ABP01_VERSION,
 			'is-leaflet-plugin' => true,
 			'needs-wrap' => false,
@@ -320,7 +320,7 @@ class Abp01_Includes {
 			)
 		),
 		self::JS_LEAFLET_RECENTER_MAP => array(
-			'path' => 'media/js/abp01-recenter-map.js',
+			'path' => 'media/js/components/map/abp01-recenter-map.js',
 			'version' => ABP01_VERSION,
 			'is-leaflet-plugin' => true,
 			'needs-wrap' => false,
@@ -357,7 +357,7 @@ class Abp01_Includes {
 			)
 		),
 		self::JS_ABP01_NUMERIC_STEPPER => array(
-			'path' => 'media/js/abp01-numeric-stepper.js', 
+			'path' => 'media/js/components/abp01-numeric-stepper.js',
 			'version' => ABP01_VERSION,
 			'deps' => array(
 				self::JS_JQUERY
