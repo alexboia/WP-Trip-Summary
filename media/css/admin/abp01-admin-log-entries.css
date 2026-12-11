@@ -39,6 +39,10 @@
 #abp01-trip-summary-log-listingTable {
 	margin-bottom: 0;
 	min-width: 720px;
+	border-collapse: separate;
+	border-spacing: 0;
+	border-radius: 5px;
+	overflow: hidden;
 }
 
 #abp01-trip-summary-log-listingTable thead th {
@@ -69,6 +73,10 @@
 	display: flex;
 	flex-wrap: wrap;
 	gap: .5rem;
+}
+
+#abp01-tripSummaryLog-adminRoot .wpts-trip-summary-log-controls .btn {
+	font-size: 13px;
 }
 
 #abp01-tripSummaryLog-formContainer .form-control {

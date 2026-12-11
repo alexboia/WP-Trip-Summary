@@ -99,7 +99,7 @@
 								? esc_html__('Yes', 'abp01-trip-summary') 
 								: esc_html__('No', 'abp01-trip-summary'); ?></td>
 							<td class="wpts-cell-actions">
-								<button type="button" class="btn btn-sm btn-outline-primary" rel="logentry-item-edit" data-log-entry-id="<?php echo esc_attr($logEntry->id); ?>"><?php echo esc_html__('Edit', 'abp01-trip-summary'); ?></button>
+								<button type="button" class="btn btn-sm btn-outline-secondary" rel="logentry-item-edit" data-log-entry-id="<?php echo esc_attr($logEntry->id); ?>"><?php echo esc_html__('Edit', 'abp01-trip-summary'); ?></button>
 								<button type="button" class="btn btn-sm btn-outline-danger" rel="logentry-item-delete" data-log-entry-id="<?php echo esc_attr($logEntry->id); ?>"><?php echo esc_html__('Delete', 'abp01-trip-summary'); ?></button>
 							</td>
 						</tr>
@@ -120,12 +120,12 @@
 	<div class="wpts-trip-summary-log-controls">
 		<button id="abp01-addTripSummary-logEntry" 
 			class="btn btn-primary"
-			type="button"><?php echo esc_html__('Add log entry', 'abp01-trip-summary'); ?></button>
+			type="button"><span class="dashicons dashicons-plus"></span> <?php echo esc_html__('Add log entry', 'abp01-trip-summary'); ?></button>
 
 		<button id="abp01-clearTripSummary-log" 
 			class="btn btn-outline-danger"
 			type="button"
-			style="display: <?php echo $data->hasLogEntries ? 'inline' : 'none'; ?>;"><?php echo esc_html__('Clear all log entries', 'abp01-trip-summary'); ?></button>
+			style="display: <?php echo $data->hasLogEntries ? 'inline' : 'none'; ?>;"><span class="dashicons dashicons-trash"></span> <?php echo esc_html__('Clear all log entries', 'abp01-trip-summary'); ?></button>
 	</div>
 </div>
 
@@ -229,7 +229,7 @@
 			{{/?}}
 		</td>
 		<td class="wpts-cell-actions">
-			<button type="button" class="btn btn-sm btn-outline-primary" rel="logentry-item-edit" data-log-entry-id="{{id}}"><?php echo esc_html__('Edit', 'abp01-trip-summary'); ?></button>
+			<button type="button" class="btn btn-sm btn-outline-secondary" rel="logentry-item-edit" data-log-entry-id="{{id}}"><?php echo esc_html__('Edit', 'abp01-trip-summary'); ?></button>
 			<button type="button" class="btn btn-sm btn-outline-danger" rel="logentry-item-delete" data-log-entry-id="{{id}}"><?php echo esc_html__('Delete', 'abp01-trip-summary'); ?></button>
 		</td>
 	</tr>

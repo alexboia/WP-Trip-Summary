@@ -72,7 +72,8 @@
 	}
 
 	function renderLogEntryRowAndAppendToTable(logEntry: WpTripSummaryAdminLogEntry, formattedLogEntry?: WpTripSummaryFormattedLogEntry|null): void {
-		// Formatted isPublic is a translated string, so it must not replace the boolean used by Kite.
+		// Formatted isPublic is a translated string, 
+		// so it must not replace the boolean used by Kite.
 		var templateData: WpTripSummaryLogEntryRow = {
 			...logEntry,
 			date: formattedLogEntry?.date ?? logEntry.date,
@@ -599,7 +600,7 @@
 		if (!$('#abp01-tripSummaryLog-adminRoot').length) {
 			return;
 		}
-		
+
 		initControls();
 		initFormState();
 		setupKiteFormatters();

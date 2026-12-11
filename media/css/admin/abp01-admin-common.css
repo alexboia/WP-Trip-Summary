@@ -32,6 +32,7 @@
 
 :root {
 	--wpts-primary: #0d4a80;
+	--wpts-primary-rgb: 13, 74, 128;
 	--wpts-primary-hover: #0A3868;
 	--wpts-danger: #C4453C;
 	--wpts-danger-rgb: 196, 69, 60;
@@ -87,6 +88,11 @@
 	--bs-btn-border-color: var(--wpts-primary);
 	--bs-btn-hover-bg: var(--wpts-primary-hover);
 	--bs-btn-hover-border-color: var(--wpts-primary-hover);
+	--bs-btn-focus-shadow-rgb: var(--wpts-primary-rgb);
+	--bs-btn-active-bg: var(--wpts-primary-hover);
+	--bs-btn-active-border-color: var(--wpts-primary-hover);
+	--bs-btn-disabled-bg: var(--wpts-primary);
+	--bs-btn-disabled-border-color: var(--wpts-primary);
 }
 
 .abp01-bootstrap .btn-danger {
@@ -578,6 +584,7 @@ label {
 }
 
 .abp01-page-workspace-toolbar .btn .dashicons,
+.wpts-trip-summary-log-controls .btn .dashicons,
 .abp01-page-sidebar .btn .dashicons {
 	font-size: 14px;
 	width: 17px;

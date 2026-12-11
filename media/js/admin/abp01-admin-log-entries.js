@@ -65,7 +65,8 @@
         return tplLogEntryRow;
     }
     function renderLogEntryRowAndAppendToTable(logEntry, formattedLogEntry) {
-        // Formatted isPublic is a translated string, so it must not replace the boolean used by Kite.
+        // Formatted isPublic is a translated string, 
+        // so it must not replace the boolean used by Kite.
         var templateData = {
             ...logEntry,
             date: formattedLogEntry?.date ?? logEntry.date,
