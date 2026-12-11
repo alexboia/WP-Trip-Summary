@@ -1,74 +1,13 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/lib/class-list.php';
 
 if ($argc < 2) {
 	fwrite(STDERR, "Usage: php build-class-list.php <plugin-root> [output-file]\n");
 	exit(1);
 }
 
-function getValidPluginRootOrExit(array $argv): string {
-	$pluginRoot = realpath($argv[1]);
-	if ($pluginRoot === false || !is_dir($pluginRoot . DIRECTORY_SEPARATOR . 'lib')) {
-		fwrite(STDERR, "The supplied path is not a WPTS plugin root.\n");
-		exit(1);
-	}
-	return $pluginRoot;
-}
-
-function getOutputFile(array $argv): string {
-	return $argv[2] ?? dirname(__DIR__) 
-		. DIRECTORY_SEPARATOR 
-		. 'class-list.json';
-}
-
-function readExistingJson(string $outputFile): array {
-	$existing = is_file($outputFile)
-		? json_decode((string) file_get_contents($outputFile), true)
-		: array();
-	
-	$existing = is_array($existing) 
-		? $existing 
-		: array();
-
-	return $existing;
-}
-
-function getInjectableFilesSpecString(string $libRoot): string {
-	$injectablesFile = $libRoot . DIRECTORY_SEPARATOR 
-		. 'pluginModules' 
-		. DIRECTORY_SEPARATOR 
-		. 'PluginModuleHost.php';
-
-	$injectables = is_file($injectablesFile) 
-		? (string) file_get_contents($injectablesFile) 
-		: '';	
-
-	return $injectables;
-}
-
-function computeRelativePath(string $absolutePath, string $pluginRoot): string {
-	return str_replace('\\', 
-		'/', 
-		substr($absolutePath, 
-			strlen($pluginRoot) + 1)
-	);
-}
-
-function shouldIgnorePath(string $relativePath): bool {
-	$ignorePaths = array(
-		'lib/3rdParty/'
-	);
-
-	foreach ($ignorePaths as $ignorePath) {
-		if (str_starts_with($relativePath, $ignorePath)) {
-			return true;
-		}
-	}
-
-	return false;
-}
-
-function findReplaceableSymbols(string $pluginRoot): array {
+function wptsFindReplaceableSymbolsinDir(string $pluginRoot): array {
 	$symbols = array();
 
 	$libRoot = $pluginRoot . DIRECTORY_SEPARATOR . 'lib';
@@ -79,7 +18,7 @@ function findReplaceableSymbols(string $pluginRoot): array {
 		)
 	);
 
-	$injectables = getInjectableFilesSpecString($libRoot);
+	$injectables = wptsGetInjectableFilesSpecString($libRoot);
 
 	foreach ($iterator as $file) {
 		if (!$file->isFile() || strtolower($file->getExtension()) !== 'php') {
@@ -87,9 +26,9 @@ function findReplaceableSymbols(string $pluginRoot): array {
 		}
 
 		$absolutePath = $file->getPathname();
-		$relativePath = computeRelativePath($absolutePath, $pluginRoot);
+		$relativePath = wptsComputeRelativePath($absolutePath, $pluginRoot);
 
-		if (shouldIgnorePath($relativePath)) {
+		if (wptsShouldIgnorePath($relativePath)) {
 			continue;
 		}
 
@@ -130,11 +69,11 @@ function findReplaceableSymbols(string $pluginRoot): array {
 	return $symbols;
 }
 
-$pluginRoot = getValidPluginRootOrExit($argv);
-$outputFile = getOutputFile($argv);
+$pluginRoot = wptsGetValidPluginRootOrExit($argv);
+$outputFile = wptsGetClassListInventoryFilePath($argv);
 
-$existing = readExistingJson($outputFile);
-$symbols = findReplaceableSymbols($pluginRoot);
+$existing = wptsReadExistingClassListInventory($outputFile);
+$symbols = wptsFindReplaceableSymbolsinDir($pluginRoot);
 
 foreach ($existing as $legacyName => $previous) {
 	if (!isset($symbols[$legacyName]) && ($previous['status'] ?? null) === 'complete') {
@@ -157,10 +96,11 @@ foreach ($symbols as &$symbol) {
 }
 unset($symbol);
 
-$json = json_encode($symbols, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);
-if ($json === false || file_put_contents($outputFile, $json . PHP_EOL) === false) {
+if (!wptsWriteClassListInvenory($outputFile, $symbols)) {
 	fwrite(STDERR, "Could not write class inventory.\n");
 	exit(1);
 }
 
-printf("Wrote %d candidates to %s\n", count($symbols), $outputFile);
+printf("Wrote %d candidates to %s\n", 
+	count($symbols), 
+	$outputFile);
