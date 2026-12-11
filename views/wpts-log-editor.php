@@ -37,7 +37,7 @@
 
 <script type="text/javascript">
 	if (!window['abp01_postId']) {
-		window['abp01_postId'] = '<?php echo $data->postId; ?>';
+		window['abp01_postId'] = '<?php echo esc_js((string)$data->postId); ?>';
 	}
 
 	if (!window['abp01_imgBase']) {
@@ -61,20 +61,21 @@
 	var abp01_getAdminlogEntryByIdAction = '<?php echo esc_js($data->ajaxGetAdminlogEntryByIdAction); ?>';
 </script>
 
-<div id="abp01-tripSummaryLog-adminRoot" class="hide-if-no-js">
-	<div class="wpts-trip-summary-log-listingContainer">
+<div id="abp01-tripSummaryLog-adminRoot" class="abp01-bootstrap hide-if-no-js">
+	<div id="abp01-log-action-result" class="abp01-alert-container" role="status" aria-live="polite"></div>
+	<div class="wpts-trip-summary-log-listingContainer table-responsive">
 		<table id="abp01-trip-summary-log-listingTable" 
-				class="wp-list-table widefat fixed striped" 
+				class="table align-middle"
 				style="display: <?php echo $data->hasLogEntries ? 'table' : 'none'; ?>;">
 			<thead>
 				<tr>
-					<th><?php echo esc_html__('Who', 'abp01-trip-summary') ?></th>	
-					<th><?php echo esc_html__('When', 'abp01-trip-summary') ?></th>
-					<th><?php echo esc_html__('Time', 'abp01-trip-summary') ?></th>
-					<th><?php echo esc_html__('Vehicle', 'abp01-trip-summary') ?></th>
-					<th><?php echo esc_html__('Gear', 'abp01-trip-summary') ?></th>
-					<th><?php echo esc_html__('Is public', 'abp01-trip-summary') ?></th>
-					<th>&nbsp;</th>
+					<th scope="col"><?php echo esc_html__('Who', 'abp01-trip-summary') ?></th>
+					<th scope="col"><?php echo esc_html__('When', 'abp01-trip-summary') ?></th>
+					<th scope="col"><?php echo esc_html__('Time', 'abp01-trip-summary') ?></th>
+					<th scope="col"><?php echo esc_html__('Vehicle', 'abp01-trip-summary') ?></th>
+					<th scope="col"><?php echo esc_html__('Gear', 'abp01-trip-summary') ?></th>
+					<th scope="col"><?php echo esc_html__('Is public', 'abp01-trip-summary') ?></th>
+					<th scope="col"><span class="visually-hidden"><?php echo esc_html__('Actions', 'abp01-trip-summary'); ?></span></th>
 				</tr>
 			</thead>
 			<tbody>
@@ -97,22 +98,20 @@
 							<td class="wpts-cell-isPublic"><?php echo $logEntry->isPublic 
 								? esc_html__('Yes', 'abp01-trip-summary') 
 								: esc_html__('No', 'abp01-trip-summary'); ?></td>
-							<td>
-								<a href="javascript:void(0)" rel="logentry-item-edit" data-log-entry-id="<?php echo esc_attr($logEntry->id); ?>"><?php echo esc_html__('Edit', 'abp01-trip-summary'); ?></a> |
-								<a href="javascript:void(0)" rel="logentry-item-delete" data-log-entry-id="<?php echo esc_attr($logEntry->id); ?>"><?php echo esc_html__('Delete', 'abp01-trip-summary'); ?></a>
+							<td class="wpts-cell-actions">
+								<button type="button" class="btn btn-sm btn-outline-primary" rel="logentry-item-edit" data-log-entry-id="<?php echo esc_attr($logEntry->id); ?>"><?php echo esc_html__('Edit', 'abp01-trip-summary'); ?></button>
+								<button type="button" class="btn btn-sm btn-outline-danger" rel="logentry-item-delete" data-log-entry-id="<?php echo esc_attr($logEntry->id); ?>"><?php echo esc_html__('Delete', 'abp01-trip-summary'); ?></button>
 							</td>
 						</tr>
 						<tr id="abp01-trip-summary-log-listingRowAux-<?php echo esc_attr($logEntry->id); ?>">
-							<td colspan="7" class="wpts-cell-notes">
-								<?php echo !empty($logEntry->notes) ? esc_html($logEntry->notes) : '-'; ?>
-							</td>
+							<td colspan="7" class="wpts-cell-notes"><?php echo !empty($logEntry->notes) ? esc_html($logEntry->notes) : '-'; ?></td>
 						</tr>
 					<?php endforeach; ?>
 				<?php endif; ?>
 			</tbody>
 		</table>
 
-		<p class="wpts-no-log-entries" 
+		<p class="alert alert-info wpts-no-log-entries"
 			id="abp01-tripSummaryLog-noLogEntries" 
 			style="display: <?php echo $data->hasLogEntries ? 'none' : 'block'; ?>;">
 				<?php echo esc_html__('No log entries', 'abp01-trip-summary'); ?>
@@ -120,60 +119,68 @@
 	</div>
 	<div class="wpts-trip-summary-log-controls">
 		<button id="abp01-addTripSummary-logEntry" 
-			class="button" 
+			class="btn btn-primary"
 			type="button"><?php echo esc_html__('Add log entry', 'abp01-trip-summary'); ?></button>
 
 		<button id="abp01-clearTripSummary-log" 
-			class="button" 
+			class="btn btn-outline-danger"
 			type="button"
 			style="display: <?php echo $data->hasLogEntries ? 'inline' : 'none'; ?>;"><?php echo esc_html__('Clear all log entries', 'abp01-trip-summary'); ?></button>
 	</div>
 </div>
 
-<div id="abp01-tripSummaryLog-formContainer" class="abp01-window-container" style="display: none;">
-	<div id="abp01-tripSummaryLog-formContainer-header" class="abp01-window-container-header">
-		<h3 id="abp01-tripSummaryLog-formTitle"><?php echo __('Add trip summary log entry', 'abp01-trip-summary'); ?></h3>
-		<a href="javascript:void(0)" class="abp01-close-window abp01-close-tripSummaryLog-form">
-			<span class="dashicons dashicons-dismiss"></span>
-		</a>
-		<div class="abp01-clear"></div>
-	</div>
-	<div id="abp01-tripSummaryLog-formContainer-inner" class="wpts-tripSummaryLog-form-fields">
-		<div id="abp01-tripSummaryLog-form">
-			<input type="hidden" id="abp01-route-log-entry-id" name="abp01_route_log_entry_id" value="0" />
-			<div class="abp01-form-line">
-				<label for="abp01-log-rider"><?php echo esc_html__('Who (rider)', 'abp01-trip-summary') ?>*:</label>
-				<input type="text" id="abp01-log-rider" name="abp01_log_rider" class="abp01-input-text" value="<?php echo esc_attr($data->defaultRider); ?>" />
+<!-- abp01Modal adds a local .abp01-bootstrap wrapper; the surrounding WordPress editor stays unscoped. -->
+<div id="abp01-tripSummaryLog-formContainer" class="modal modal-lg fade abp01-modal-window" tabindex="-1" aria-labelledby="abp01-tripSummaryLog-formTitle" aria-hidden="true" style="display: none;">
+	<div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+		<div class="modal-content">
+			<div id="abp01-tripSummaryLog-formContainer-header" class="modal-header">
+				<h5 class="modal-title" id="abp01-tripSummaryLog-formTitle"><?php echo esc_html__('Add trip summary log entry', 'abp01-trip-summary'); ?></h5>
+				<button type="button" class="btn-close abp01-close-tripSummaryLog-form" aria-label="<?php echo esc_attr__('Close', 'abp01-trip-summary'); ?>"></button>
 			</div>
-			<div class="abp01-form-line">
-				<label for="abp01-log-date"><?php echo esc_html__('When (date - yyyy-mm-dd)', 'abp01-trip-summary') ?>*:</label>
-				<input type="text" id="abp01-log-date" name="abp01_log_date" class="abp01-input-text" value="<?php echo esc_attr($data->defaultDate); ?>" />
+			<div id="abp01-tripSummaryLog-formContainer-inner" class="modal-body">
+				<div id="abp01-log-form-action-result" class="abp01-alert-container" role="status" aria-live="polite"></div>
+				<!-- This metabox can already belong to WordPress's post form: do not nest another form. -->
+				<div id="abp01-tripSummaryLog-form" class="row g-3">
+					<input type="hidden" id="abp01-route-log-entry-id" name="abp01_route_log_entry_id" value="0" />
+					<div class="col-12">
+						<label for="abp01-log-rider" class="form-label"><?php echo esc_html__('Who (rider)', 'abp01-trip-summary'); ?>*:</label>
+						<input type="text" id="abp01-log-rider" name="abp01_log_rider" class="form-control" value="<?php echo esc_attr($data->defaultRider); ?>" aria-required="true" />
+					</div>
+					<div class="col-12 col-md-6">
+						<label for="abp01-log-date" class="form-label"><?php echo esc_html__('When (date - yyyy-mm-dd)', 'abp01-trip-summary'); ?>*:</label>
+						<input type="text" id="abp01-log-date" name="abp01_log_date" class="form-control" value="<?php echo esc_attr($data->defaultDate); ?>" aria-required="true" />
+					</div>
+					<div class="col-12 col-md-6">
+						<label for="abp01-log-time" class="form-label"><?php echo esc_html__('Time (how many hours spent)', 'abp01-trip-summary'); ?>:</label>
+						<div class="wpts-log-time-control">
+							<input type="text" id="abp01-log-time" name="abp01_log_time" class="form-control" value="1" />
+						</div>
+					</div>
+					<div class="col-12">
+						<label for="abp01-log-vehicle" class="form-label"><?php echo esc_html__('Vehicle used (e.g. bike make and model)', 'abp01-trip-summary'); ?>:</label>
+						<input type="text" id="abp01-log-vehicle" name="abp01_log_vehicle" class="form-control" value="<?php echo esc_attr($data->defaultVehicle); ?>" />
+					</div>
+					<div class="col-12">
+						<label for="abp01-log-gear" class="form-label"><?php echo esc_html__('Gear (notes about what equipment was used)', 'abp01-trip-summary'); ?>:</label>
+						<input type="text" id="abp01-log-gear" name="abp01_log_gear" class="form-control" value="" />
+					</div>
+					<div class="col-12">
+						<label for="abp01-log-notes" class="form-label"><?php echo esc_html__('Other notes', 'abp01-trip-summary'); ?>:</label>
+						<input type="text" id="abp01-log-notes" name="abp01_log_notes" class="form-control" value="" />
+					</div>
+					<div class="col-12">
+						<div class="form-check">
+							<input type="checkbox" id="abp01-log-is-public" name="abp01_log_ispublic" class="form-check-input" value="yes" />
+							<label for="abp01-log-is-public" class="form-check-label"><?php echo esc_html__('Display publicly', 'abp01-trip-summary'); ?></label>
+						</div>
+					</div>
+				</div>
 			</div>
-			<div class="abp01-form-line">
-				<label for="abp01-log-time"><?php echo esc_html__('Time (how many hours spent)', 'abp01-trip-summary') ?>:</label>
-				<input type="text" id="abp01-log-time" name="abp01_log_time" class="abp01-input-text" value="1" />
-			</div>
-			<div class="abp01-form-line">
-				<label for="abp01-log-vehicle"><?php echo esc_html__('Vehicle used (e.g. bike make and model)', 'abp01-trip-summary') ?>:</label>
-				<input type="text" id="abp01-log-vehicle" name="abp01_log_vehicle" class="abp01-input-text" value="<?php echo esc_attr($data->defaultVehicle); ?>" />
-			</div>
-			<div class="abp01-form-line">
-				<label for="abp01-log-gear"><?php echo esc_html__('Gear (notes about what equipment was used)', 'abp01-trip-summary') ?>:</label>
-				<input type="text" id="abp01-log-gear" name="abp01_log_gear" class="abp01-input-text" />
-			</div>
-			<div class="abp01-form-line">
-				<label for="abp01-log-notes"><?php echo esc_html__('Other notes', 'abp01-trip-summary') ?>:</label>
-				<input type="text" id="abp01-log-notes" name="abp01_log_notes" class="abp01-input-text" />
-			</div>
-			<div class="abp01-form-line">
-				<label for="abp01-log-is-public"><?php echo esc_html__('Display publicly', 'abp01-trip-summary') ?>:</label>
-				<input type="checkbox" id="abp01-log-is-public" name="abp01_log_ispublic" value="yes" />
+			<div class="modal-footer">
+				<button type="button" id="abp01-save-logEntry" class="btn btn-primary"><?php echo esc_html__('Save entry', 'abp01-trip-summary'); ?></button>
+				<button type="button" id="abp01-cancel-logEntry" class="btn btn-secondary"><?php echo esc_html__('Cancel', 'abp01-trip-summary'); ?></button>
 			</div>
 		</div>
-	</div>
-	<div class="abp01-tripSummaryLog-form-controls">
-		<a id="abp01-save-logEntry" href="javascript:void(0)" class="button button-primary button-large"><?php echo esc_html__('Save entry', 'abp01-trip-summary'); ?></a>
-		<a id="abp01-cancel-logEntry" href="javascript:void(0)" class="button button-large"><?php echo esc_html__('Cancel', 'abp01-trip-summary'); ?></a>
 	</div>
 </div>
 
@@ -221,18 +228,12 @@
 				<?php echo esc_html__('No', 'abp01-trip-summary'); ?>
 			{{/?}}
 		</td>
-		<td>
-			<a href="javascript:void(0)" rel="logentry-item-edit" data-log-entry-id="{{id}}"><?php echo esc_html__('Edit', 'abp01-trip-summary'); ?></a> |
-			<a href="javascript:void(0)" rel="logentry-item-delete" data-log-entry-id="{{id}}"><?php echo esc_html__('Delete', 'abp01-trip-summary'); ?></a>
+		<td class="wpts-cell-actions">
+			<button type="button" class="btn btn-sm btn-outline-primary" rel="logentry-item-edit" data-log-entry-id="{{id}}"><?php echo esc_html__('Edit', 'abp01-trip-summary'); ?></button>
+			<button type="button" class="btn btn-sm btn-outline-danger" rel="logentry-item-delete" data-log-entry-id="{{id}}"><?php echo esc_html__('Delete', 'abp01-trip-summary'); ?></button>
 		</td>
 	</tr>
 	<tr id="abp01-trip-summary-log-listingRowAux-{{id}}">
-		<td colspan="6" class="wpts-cell-notes">
-			{{? notes }}
-				{{notes|esc-html}}
-			{{^?}}
-				-
-			{{/?}}
-		</td>
+		<td colspan="7" class="wpts-cell-notes">{{? notes }}{{notes|esc-html}}{{^?}}-{{/?}}</td>
 	</tr>
 </script>

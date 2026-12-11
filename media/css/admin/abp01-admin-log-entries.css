@@ -28,127 +28,96 @@
  * OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
+#abp01-tripSummaryLog-adminRoot {
+	position: relative;
+}
+
+#abp01-tripSummaryLog-adminRoot .table-responsive {
+	margin-bottom: 1rem;
+}
+
 #abp01-trip-summary-log-listingTable {
-	margin-bottom: 16px;
-	border: 1px solid var(--wpts-border-neutral3);
-	border-radius: 8px;
-	border-spacing: 0;
-	overflow: hidden;
-	box-shadow: none;
+	margin-bottom: 0;
+	min-width: 720px;
 }
 
 #abp01-trip-summary-log-listingTable thead th {
-	padding: 12px;
-	border-bottom: 1px solid var(--wpts-border-neutral1);
 	background: var(--wpts-primary-hover);
 	color: #fff;
-	font-weight: 600;
 }
 
 #abp01-trip-summary-log-listingTable td {
-	padding: 10px 12px;
-	color: #12303f;
 	overflow-wrap: anywhere;
-}
-
-#abp01-trip-summary-log-listingTable tbody tr {
-	background: #fff;
 }
 
 #abp01-trip-summary-log-listingTable tbody tr:nth-child(4n + 1),
 #abp01-trip-summary-log-listingTable tbody tr:nth-child(4n + 2) {
-	background: #F8FAFB;
+	--bs-table-bg: #F8FAFB;
 }
 
-#abp01-trip-summary-log-listingTable a {
-	color: var(--wpts-primary);
+#abp01-trip-summary-log-listingTable .wpts-cell-actions {
+	white-space: nowrap;
 }
 
-#abp01-trip-summary-log-listingTable a:hover {
-	color: var(--wpts-primary-hover);
-}
-
-#abp01-trip-summary-log-listingTable a[rel="logentry-item-delete"] {
-	color: var(--wpts-danger-hover);
-}
-
-#abp01-tripSummaryLog-adminRoot .wpts-no-log-entries {
-	padding: 16px;
-	border: 1px solid var(--wpts-border-neutral3);
-	border-radius: 8px;
-	background: #F8FAFB;
+#abp01-trip-summary-log-listingTable .wpts-cell-notes {
 	color: #6B7C88;
+	padding-left: 1rem;
+	white-space: pre-wrap;
 }
 
 #abp01-tripSummaryLog-adminRoot .wpts-trip-summary-log-controls {
 	display: flex;
 	flex-wrap: wrap;
-	gap: 8px;
+	gap: .5rem;
 }
 
-#abp01-tripSummaryLog-adminRoot .button {
-	border-color: var(--wpts-border-neutral3);
-	background: #F8FAFB;
-	color: var(--wpts-primary);
-	white-space: normal;
+#abp01-tripSummaryLog-formContainer .form-control {
+	width: 100%;
+	min-width: 0;
+	max-width: none;
 }
 
-#abp01-tripSummaryLog-adminRoot .button:hover {
-	border-color: var(--wpts-border-happy);
-	background: rgba(31, 164, 180, 0.10);
+#abp01-tripSummaryLog-formContainer .wpts-log-time-control {
+	display: flex;
+	align-items: stretch;
+	gap: .375rem;
 }
 
-#abp01-tripSummaryLog-formContainer {
-	width: auto;
-	height: auto;
-	background: #fff;
-}
-
-#abp01-tripSummaryLog-formContainer-inner {
-	padding: 16px;
-}
-
-#abp01-tripSummaryLog-formContainer .abp01-form-line {
-	margin-left: 0px;
-}
-
-#abp01-tripSummaryLog-formContainer input[type="text"]#abp01-log-time {
-	width: calc(100% - 34px);
+#abp01-tripSummaryLog-formContainer #abp01-log-time {
+	float: none;
+	min-width: 0;
+	flex: 1;
 }
 
 #abp01-tripSummaryLog-formContainer .abp01-numeric-stepper-ctrl-group {
-	height: 34px;
-	left: 0;
-	margin-left: 6px;
+	float: none;
+	position: static;
+	display: flex;
+	flex-direction: column;
+	flex: 0 0 28px;
+	height: auto;
 }
 
 #abp01-tripSummaryLog-formContainer .abp01-numeric-stepper-ctrl {
+	display: flex;
+	align-items: center;
+	justify-content: center;
 	width: 28px;
-	height: 17px;
+	height: auto;
+	flex: 1;
 	border-color: var(--wpts-border-neutral3);
 	background: #F8FAFB;
 	color: var(--wpts-primary);
 }
 
 #abp01-tripSummaryLog-formContainer .abp01-numeric-stepper-ctrl:hover {
-	background: rgba(31, 164, 180, 0.10);
+	background: rgba(31, 164, 180, .10);
 }
 
-#abp01-tripSummaryLog-formContainer .abp01-numeric-stepper-ctrl .dashicons {
-	line-height: 15px;
+#abp01-tripSummaryLog-formContainer .abp01-numeric-stepper-clear {
+	display: none;
 }
 
-#abp01-tripSummaryLog-formContainer .abp01-tripSummaryLog-form-controls {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 10px;
-	padding: 12px 16px;
-	border-top: 1px solid var(--wpts-border-neutral1);
-	background: #F8FAFB;
-}
-
-#abp01-trip-summary-log-listingTable td.wpts-cell-notes {
-	color: #6B7C88;
-	padding-left: 16px;
-	border-bottom: 1px solid var(--wpts-border-neutral2);
+#abp01-tripSummaryLog-formContainer .modal-footer {
+	gap: .5rem;
 }

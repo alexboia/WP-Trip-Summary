@@ -36,19 +36,19 @@
 	var ABP01_NUMERIC_STEPPER_MARKER = 'abp01-numeric-stepper';
 
 	$.fn.abp01NumericStepper = function(spec?: WpTripSummaryNumericStepperOptions|null): WpTripSummaryNumericStepper {
-		var $me: JQuery = this;
-		var $stepper: JQuery = $();
-		var initialValue: number|null = null;
-		var destroyed = false;
+		const $me: JQuery = this;
+		let $stepper: JQuery = $();
+		let initialValue: number|null = null;
+		let destroyed = false;
 
 		// Repeated initialization must return the owner of the existing markup and listeners.
-		var existingStepper: WpTripSummaryNumericStepper|undefined = $me.data(ABP01_NUMERIC_STEPPER_MARKER);
+		const existingStepper: WpTripSummaryNumericStepper|undefined = $me.data(ABP01_NUMERIC_STEPPER_MARKER);
 		if (existingStepper != null) {
 			return existingStepper;
 		}
 
 		//Init and normalize options
-		var opts: Required<WpTripSummaryNumericStepperOptions> = $.extend({
+		const opts: Required<WpTripSummaryNumericStepperOptions> = $.extend({
 			minValue: 1,
 			maxValue: Number.MAX_VALUE,
 			increment: 1,
@@ -92,8 +92,8 @@
 
 		function getCurrentValue(raw: boolean): number {
 			// Preserve parseInt's existing coercion and radix detection for input values.
-			var cValue = parseInt(String($me.val()));
-			var needsFallback = !raw && (!cValue || isNaN(cValue));
+			let cValue = parseInt(String($me.val()));
+			const needsFallback = !raw && (!cValue || isNaN(cValue));
 			if (needsFallback) {
 				cValue = initialValue !== null && cValue !== 0
 					? initialValue
@@ -109,7 +109,7 @@
 		}
 
 		function adjustValue(amount: number, silent: boolean): void {
-			var newValue = getCurrentValue(false);
+			let newValue = getCurrentValue(false);
 
 			newValue = trimValue(newValue + amount);
 			$me.val(newValue);
@@ -167,7 +167,7 @@
 			setInitialized();
 		}
 
-		var stepper: WpTripSummaryNumericStepper = {
+		const stepper: WpTripSummaryNumericStepper = {
 			destroy: destroyStepper
 		};
 		$me.data(ABP01_NUMERIC_STEPPER_MARKER, stepper);

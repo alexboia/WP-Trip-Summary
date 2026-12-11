@@ -34,17 +34,17 @@
     "use strict";
     var ABP01_NUMERIC_STEPPER_MARKER = 'abp01-numeric-stepper';
     $.fn.abp01NumericStepper = function (spec) {
-        var $me = this;
-        var $stepper = $();
-        var initialValue = null;
-        var destroyed = false;
+        const $me = this;
+        let $stepper = $();
+        let initialValue = null;
+        let destroyed = false;
         // Repeated initialization must return the owner of the existing markup and listeners.
-        var existingStepper = $me.data(ABP01_NUMERIC_STEPPER_MARKER);
+        const existingStepper = $me.data(ABP01_NUMERIC_STEPPER_MARKER);
         if (existingStepper != null) {
             return existingStepper;
         }
         //Init and normalize options
-        var opts = $.extend({
+        const opts = $.extend({
             minValue: 1,
             maxValue: Number.MAX_VALUE,
             increment: 1,
@@ -81,8 +81,8 @@
         }
         function getCurrentValue(raw) {
             // Preserve parseInt's existing coercion and radix detection for input values.
-            var cValue = parseInt(String($me.val()));
-            var needsFallback = !raw && (!cValue || isNaN(cValue));
+            let cValue = parseInt(String($me.val()));
+            const needsFallback = !raw && (!cValue || isNaN(cValue));
             if (needsFallback) {
                 cValue = initialValue !== null && cValue !== 0
                     ? initialValue
@@ -96,7 +96,7 @@
             return newValue;
         }
         function adjustValue(amount, silent) {
-            var newValue = getCurrentValue(false);
+            let newValue = getCurrentValue(false);
             newValue = trimValue(newValue + amount);
             $me.val(newValue);
             if (!silent) {
@@ -143,7 +143,7 @@
             initListeners();
             setInitialized();
         }
-        var stepper = {
+        const stepper = {
             destroy: destroyStepper
         };
         $me.data(ABP01_NUMERIC_STEPPER_MARKER, stepper);

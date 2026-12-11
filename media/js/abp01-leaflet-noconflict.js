@@ -29,15 +29,15 @@
  */
 
 (function() {
-    "use strict";
+	"use strict";
 
-    //see https://leafletjs.com/reference-1.6.0.html#noconflict
-    //see https://github.com/Leaflet/Leaflet/issues/6703
+	//see https://leafletjs.com/reference-1.6.0.html#noconflict
+	//see https://github.com/Leaflet/Leaflet/issues/6703
 
-    var abp01Leaflet3rdParty = window.L;
-    window.abp01NoConflictLeaflet = function() {
-        var currentL = window.L;
-        window.L = abp01Leaflet3rdParty;
-        return currentL;
-    }
+	var abp01Leaflet3rdParty = window.L;
+	window.abp01NoConflictLeaflet = function() {
+		var currentL = window.L;
+		window.L = abp01Leaflet3rdParty;
+		return currentL;
+	}
 })();

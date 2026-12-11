@@ -36,31 +36,23 @@
  (function($){
 	"use strict";
 
-	var ACTION_CODE_YES: string = 'yes';
-	var ACTION_CODE_NO: string = 'no';
-
-	function disableWindowScroll(): void {
-		window.abp01.disableWindowScroll();
-	}
-
-	function enableWindowScroll(): void {
-		window.abp01.enableWindowScroll();
-	}
+	const ACTION_CODE_YES: string = 'yes';
+	const ACTION_CODE_NO: string = 'no';
 
 	function confirmDialogModal(spec?:WpTripSummaryConfirmModalOptions): WpTripSummaryConfirmModal {
-		var opts:WpTripSummaryConfirmModalOptions = spec 
+		const opts:WpTripSummaryConfirmModalOptions = spec 
 			|| { id: null };
 
-		var confirmWnd: bootstrap.Modal|null = null;
-		var chosenAction: string|null = null;
-		var resultCallback: WpTripSummaryConfirmModalResultCallback|null = null;
-		var userData: any = null;
-		var isOpen: boolean = false;
+		let confirmWnd: bootstrap.Modal|null = null;
+		let chosenAction: string|null = null;
+		let resultCallback: WpTripSummaryConfirmModalResultCallback|null = null;
+		let userData: any = null;
+		let isOpen: boolean = false;
 
-		var confirmWndId: string = (opts.id || 'abp01-confirm-dialog-modal');
-		var confirmWndSelector: string = '#' + confirmWndId;
-		var confirWndContainerId: string = confirmWndId + '-container';
-		var confirmWndContainerSelector: string = '#' + confirWndContainerId;
+		const confirmWndId: string = (opts.id || 'abp01-confirm-dialog-modal');
+		const confirmWndSelector: string = '#' + confirmWndId;
+		const confirWndContainerId: string = confirmWndId + '-container';
+		const confirmWndContainerSelector: string = '#' + confirWndContainerId;
 
 		function hasHtml(): boolean {
 			return $(confirmWndSelector).length == 1;
@@ -139,13 +131,13 @@
 		}
 
 		function handleConfirmWindowShown(): void {
-			disableWindowScroll();
+			// Bootstrap owns the scroll lock; t
+			// he legacy html height lock clips the page 
+			// behind the dialog.
 			isOpen = true;
 		}
 
 		function handleConfirmWindowHidden(): void {
-			enableWindowScroll();
-
 			if (resultCallback != null) {
 				resultCallback(chosenAction === ACTION_CODE_YES, userData);
 			}

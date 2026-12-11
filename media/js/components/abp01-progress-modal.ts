@@ -46,6 +46,13 @@
 	$.fn.abp01ProgressModal = function(spec: WpTripSummaryProgressModalOptions): WpTripSummaryProgressModal {
 		var $me = $(this);
 		var opts: WpTripSummaryProgressModalOptions = spec || {};
+		var containerId = opts.id || 'abp01-progress-container';
+		var containerSelector = '#' + containerId;
+		var labelId = opts.id ? opts.id + '-label' : 'abp01-progress-label';
+		// A separate ID lets migrated sections coexist with the legacy editor's progress overlay.
+		var barContainerId = opts.id ? opts.id + '-bar-container' : 'abp01-progress-bar-container';
+		var barOuterId = opts.id ? opts.id + '-bar-outer' : 'abp01-progress-bar-outer';
+		var barIndicatorId = opts.id ? opts.id + '-bar-indicator' : 'abp01-progress-bar-indicator';
 
 		var shouldDisableScroll = opts.hasOwnProperty('shouldDisableScroll')
 			? !!opts.shouldDisableScroll
@@ -68,23 +75,23 @@
 		}
 
 		function hasHtml(): boolean {
-			return $('#abp01-progress-container').length == 1;
+			return $(containerSelector).length == 1;
 		}
 
 		function getHtml(): string {
 			return [
-				('<div id="abp01-progress-container" ' + 
+				('<div id="' + containerId + '" ' +
 						'class="abp01-bootstrap abp01-bs-progress-container" ' + 
 						'style="display: none;">'),
-					'<div id="abp01-progress-label" class="abp01-bs-progress-label"></div>',
-					'<div id="abp01-progress-bar-container" class="abp01-bs-progress-bar-container">',
-						('<div id="abp01-progress-bar-outer" class="progress" ' + 
+					'<div id="' + labelId + '" class="abp01-bs-progress-label"></div>',
+					'<div id="' + barContainerId + '" class="abp01-bs-progress-bar-container">',
+						('<div id="' + barOuterId + '" class="progress" ' +
 								'role="progressbar" ' + 
 								'aria-label="WP Trip Summary Progress Bar" ' + 
 								'aria-valuenow="100" ' + 
 								'aria-valuemin="0" ' + 
 								'aria-valuemax="100">'),
-							('<div id="abp01-progress-bar-indicator" ' + 
+							('<div id="' + barIndicatorId + '" ' +
 								'class="progress-bar progress-bar-striped progress-bar-animated" ' + 
 								'style="width: 100%">'),
 							'</div>',
@@ -102,7 +109,7 @@
 			const style = getStyle();
 
 			$me.block({
-				message: $('#abp01-progress-container'),
+				message: $(containerSelector),
 				
 				centerX: false,
 				centerY: false,
@@ -110,7 +117,7 @@
 				css: style,
 				baseZ: 9999999,
 				onBlock: function() {
-					$('#abp01-progress-label').html(text);
+					$('#' + labelId).html(text);
 
 					if (shouldDisableScroll) {
 						disableWindowScroll();
@@ -121,7 +128,7 @@
 					}
 				},
 				onUnblock: function() {
-					$('#abp01-progress-label').html('');
+					$('#' + labelId).html('');
 
 					if (shouldDisableScroll) {
 						enableWindowScroll();

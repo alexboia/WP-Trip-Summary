@@ -39,6 +39,7 @@ interface WpTripSummaryProgressModal {
 }
 
 interface WpTripSummaryProgressModalOptions {
+	id?: string;
 	shouldDisableScroll?: boolean;
 	style?: any;
 	onBlock?: WpTripSummaryProgressModalBlockHandler;

@@ -34,26 +34,20 @@
 /// <reference path="./abp01-confirm-dialog-modal.d.ts" />
 (function ($) {
     "use strict";
-    var ACTION_CODE_YES = 'yes';
-    var ACTION_CODE_NO = 'no';
-    function disableWindowScroll() {
-        window.abp01.disableWindowScroll();
-    }
-    function enableWindowScroll() {
-        window.abp01.enableWindowScroll();
-    }
+    const ACTION_CODE_YES = 'yes';
+    const ACTION_CODE_NO = 'no';
     function confirmDialogModal(spec) {
-        var opts = spec
+        const opts = spec
             || { id: null };
-        var confirmWnd = null;
-        var chosenAction = null;
-        var resultCallback = null;
-        var userData = null;
-        var isOpen = false;
-        var confirmWndId = (opts.id || 'abp01-confirm-dialog-modal');
-        var confirmWndSelector = '#' + confirmWndId;
-        var confirWndContainerId = confirmWndId + '-container';
-        var confirmWndContainerSelector = '#' + confirWndContainerId;
+        let confirmWnd = null;
+        let chosenAction = null;
+        let resultCallback = null;
+        let userData = null;
+        let isOpen = false;
+        const confirmWndId = (opts.id || 'abp01-confirm-dialog-modal');
+        const confirmWndSelector = '#' + confirmWndId;
+        const confirWndContainerId = confirmWndId + '-container';
+        const confirmWndContainerSelector = '#' + confirWndContainerId;
         function hasHtml() {
             return $(confirmWndSelector).length == 1;
         }
@@ -119,11 +113,12 @@
                 .fadeOut('slow');
         }
         function handleConfirmWindowShown() {
-            disableWindowScroll();
+            // Bootstrap owns the scroll lock; t
+            // he legacy html height lock clips the page 
+            // behind the dialog.
             isOpen = true;
         }
         function handleConfirmWindowHidden() {
-            enableWindowScroll();
             if (resultCallback != null) {
                 resultCallback(chosenAction === ACTION_CODE_YES, userData);
             }
