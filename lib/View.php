@@ -203,11 +203,11 @@ class Abp01_View {
 
 	public function renderAdminTripSummaryLogEditor(stdClass $data): string|false {
 		$this->_registerAdminHelpers();
-		return $this->_renderCoreView('wpts-log-editor.php', $data);
+		return $this->_renderCoreView('wpts-admin-log-editor.php', $data);
 	}
 
 	public function renderAdminTripSummaryLogEditorMetaboxStatusItem(stdClass $data): string|false {
 		$this->_registerAdminHelpers();
-		return $this->_renderCoreView('wpts-log-editor-launcher-status-item.php', $data);
+		return $this->_renderCoreView('wpts-admin-log-editor-launcher-status-item.php', $data);
 	}
 }
