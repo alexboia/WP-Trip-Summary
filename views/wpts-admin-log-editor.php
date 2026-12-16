@@ -169,16 +169,14 @@
 						<input type="text" id="abp01-log-notes" name="abp01_log_notes" class="form-control" value="" />
 					</div>
 					<div class="col-12">
-						<div class="form-check">
-							<input type="checkbox" id="abp01-log-is-public" name="abp01_log_ispublic" class="form-check-input" value="yes" />
-							<label for="abp01-log-is-public" class="form-check-label"><?php echo esc_html__('Display publicly', 'abp01-trip-summary'); ?></label>
-						</div>
+						<input type="checkbox" id="abp01-log-is-public" name="abp01_log_ispublic" class="abp01-checkbox" value="yes" />
+						<label for="abp01-log-is-public" class="form-check-label"><?php echo esc_html__('Display publicly', 'abp01-trip-summary'); ?></label>
 					</div>
 				</div>
 			</div>
 			<div class="modal-footer">
-				<button type="button" id="abp01-save-logEntry" class="btn btn-primary"><?php echo esc_html__('Save entry', 'abp01-trip-summary'); ?></button>
-				<button type="button" id="abp01-cancel-logEntry" class="btn btn-secondary"><?php echo esc_html__('Cancel', 'abp01-trip-summary'); ?></button>
+				<button type="button" id="abp01-save-logEntry" class="btn btn-primary"><span class="dashicons dashicons-saved"></span> <?php echo esc_html__('Save entry', 'abp01-trip-summary'); ?></button>
+				<button type="button" id="abp01-cancel-logEntry" class="btn btn-danger"><span class="dashicons dashicons-no"></span> <?php echo esc_html__('Cancel', 'abp01-trip-summary'); ?></button>
 			</div>
 		</div>
 	</div>
