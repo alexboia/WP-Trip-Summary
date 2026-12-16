@@ -29,6 +29,11 @@
  * OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
+use WpTripSummary\ViewModel\AdminPostLogEntriesMetaboxStatusItemVm;
+use WpTripSummary\ViewModel\AdminPostLogEntriesVm;
+use WpTripSummary\ViewModel\RouteLogEntryVm;
+use WpTripSummary\ViewModel\RouteLogVm;
+
 trait AdminTestDataHelpers {
 	use GenericTestHelpers;
 	use SettingsDataHelpers;
@@ -256,5 +261,91 @@ trait AdminTestDataHelpers {
 		$data->trackDownloadUrl = $faker->url;
 
 		return $data;
+	}
+
+	protected function _generateRouteLogEntryViewModel(?int $postId = null, ?int $logEntryId = null): RouteLogEntryVm {
+		$faker = $this->_getFaker();
+		$model = new RouteLogEntryVm();
+		$model->id = $logEntryId ?? $faker->numberBetween(1, 1000000);
+		$model->postId = $postId ?? $faker->numberBetween(1, 1000000);
+		$model->rider = $faker->name();
+		$model->date = $faker->date('Y-m-d');
+		$model->timeInHours = $faker->numberBetween(1, 100);
+		$model->vehicle = $faker->words(3, true);
+		$model->gear = $faker->sentence();
+		$model->notes = $faker->paragraph();
+		$model->isPublic = $faker->boolean();
+		$model->dateCreated = $faker->dateTimeBetween($model->date)->format('Y-m-d H:i:s');
+		$model->dateUpdated = $model->dateCreated;
+		$model->createdBy = $faker->numberBetween(1, 1000000);
+		$model->lastUpdatedBy = $model->createdBy;
+
+		return $model;
+	}
+
+	protected function _generateRouteLogviewModel(int $logEntryCount = 3): RouteLogVm {
+		$model = new RouteLogVm();
+		$model->postId = $this->_getFaker()->numberBetween(1, 1000000);
+		$model->logEntries = array();
+		$model->fastestRun = null;
+		$model->slowestRun = null;
+
+		for ($entryId = 1; $entryId <= $logEntryCount; $entryId ++) {
+			$entry = $this->_generateRouteLogEntryViewModel($model->postId, $entryId);
+			$model->logEntries[] = $entry;
+
+			$isFastest = $model->fastestRun === null 
+				|| $entry->timeInHours < $model->fastestRun->timeInHours;
+			$isSlowest = $model->slowestRun === null 
+				|| $entry->timeInHours > $model->slowestRun->timeInHours;
+			
+			if ($isFastest) {
+				$model->fastestRun = $entry;
+			}
+			
+			if ($isSlowest) {
+				$model->slowestRun = $entry;
+			}
+		}
+
+		return $model;
+	}
+
+	protected function _generateAdminPostLogEntriesViewModel(?RouteLogVm $log = null): AdminPostLogEntriesVm {
+		$faker = $this->_getFaker();
+		$log ??= $this->_generateRouteLogviewModel();
+
+		$model = new AdminPostLogEntriesVm();
+		$model->postId = $log->postId;
+		$model->log = $log;
+		$model->logEntryCount = count($log->logEntries);
+		$model->hasLogEntries = $model->logEntryCount > 0;
+		$model->defaultRider = $faker->name();
+		$model->defaultDate = date('Y-m-d');
+		$model->defaultVehicle = $log->logEntries[$model->logEntryCount - 1]->vehicle ?? '';
+
+		$model->saveRouteLogEntryNonce = $faker->lexify('??????????');
+		$model->ajaxSaveRouteLogEntryAction = ABP01_ACTION_SAVE_ROUTE_LOG_ENTRY_FOR_POST;
+		$model->deleteRouteLogEntryNonce = $faker->lexify('??????????');
+		$model->ajaxDeleteRouteLogEntryAction = ABP01_ACTION_DELETE_ROUTE_LOG_ENTRY_FOR_POST;
+		$model->deleteAllRouteLogEntriesNonce = $faker->lexify('??????????');
+		$model->ajaxDeleteAllRouteLogEntriesAction = ABP01_ACTION_DELETE_ALL_ROUTE_LOG_ENTRIES_FOR_POST;
+		$model->getAdminLogEntryByIdNonce = $faker->lexify('??????????');
+		$model->ajaxGetAdminlogEntryByIdAction = ABP01_ACTION_GET_ADMIN_LOG_ENTRY_FOR_POST;
+
+		$model->ajaxUrl = $faker->url();
+		$model->imgBaseUrl = $faker->url();
+
+		return $model;
+	}
+
+	protected function _generateAdminPostLogEntriesMetaboxStatusItemViewModel(?RouteLogVm $log = null): AdminPostLogEntriesMetaboxStatusItemVm {
+		$log ??= $this->_generateRouteLogviewModel();
+		$model = new AdminPostLogEntriesMetaboxStatusItemVm();
+		$model->postId = $log->postId;
+		$model->logEntryCount = count($log->logEntries);
+		$model->hasLogEntries = $model->logEntryCount > 0;
+
+		return $model;
 	}
 }

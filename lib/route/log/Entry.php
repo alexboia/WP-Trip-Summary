@@ -34,41 +34,41 @@ if (!defined('ABP01_LOADED') || !ABP01_LOADED) {
 }
 
 class Abp01_Route_Log_Entry {
-	public $id;
+	public int $id;
 
-	public $postId;
+	public int $postId;
 	
-	public $date;
+	public ?string $date;
 
-	public $vehicle;
+	public ?string $vehicle;
 
-	public $gear;
+	public ?string $gear;
 
-	public $notes;
+	public ?string $notes;
 
-	public $timeInHours;
+	public int $timeInHours;
 
-	public $rider;
+	public ?string $rider;
 
-	public $dateCreated;
+	public ?string $dateCreated;
 
-	public $dateUpdated;
+	public ?string $dateUpdated;
 
-	public $isPublic;
+	public bool $isPublic;
 
-	public $createdBy;
+	public int $createdBy;
 
-	public $createdByUserDesc;
+	public ?string $createdByUserDesc;
 
-	public $lastUpdatedBy;
+	public int $lastUpdatedBy;
 
-	public $lastUpdatedByUserDesc;
+	public ?string $lastUpdatedByUserDesc;
 
 	/**
 	 * @param array $data 
 	 * @return null|Abp01_Route_Log_Entry 
 	 */
-	public static function fromArray(array $data) {
+	public static function fromArray(array $data): ?Abp01_Route_Log_Entry {
 		if (empty($data)) {
 			return null;
 		}
@@ -97,7 +97,7 @@ class Abp01_Route_Log_Entry {
 	 * @param array $data 
 	 * @return null|Abp01_Route_Log_Entry 
 	 */
-	public static function fromDbArray(array $data) {
+	public static function fromDbArray(array $data): ?Abp01_Route_Log_Entry {
 		if (empty($data)) {
 			return null;
 		}
@@ -122,11 +122,11 @@ class Abp01_Route_Log_Entry {
 		return $logEntry;
 	}
 
-	public function fasterThan(Abp01_Route_Log_Entry $entry) {
+	public function fasterThan(Abp01_Route_Log_Entry $entry): bool {
 		return $this->timeInHours < $entry->timeInHours;
 	}
 
-	public function slowerThan(Abp01_Route_Log_Entry $entry) {
+	public function slowerThan(Abp01_Route_Log_Entry $entry): bool {
 		return $this->timeInHours > $entry->timeInHours;
 	}
 

@@ -28,10 +28,10 @@
  * ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED 
  * OF THE POSSIBILITY OF SUCH DAMAGE.
  */
-    defined('ABP01_LOADED') or die;
+	defined('ABP01_LOADED') or die;
 
 	/**
-	 * @var \stdClass $data
+	 * @var WpTripSummary\ViewModel\AdminPostLogEntriesVm $data
 	 */
 ?>
 

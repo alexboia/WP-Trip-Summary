@@ -30,6 +30,9 @@
  */
 
 use WpTripSummary\Env;
+use WpTripSummary\ViewModel\AdminPostLogEntriesMetaboxStatusItemVm;
+use WpTripSummary\ViewModel\AdminPostLogEntriesVm;
+use WpTripSummary\ViewModel\RouteLogVm;
 
 if (!defined('ABP01_LOADED')) {
 	exit;
@@ -284,7 +287,7 @@ class Abp01_PluginModules_RouteLogPluginModule extends Abp01_PluginModules_Plugi
 
 		$log = $this->_routeLogManager->getAdminLog($postId);
 
-		$data = new stdClass();
+		$data = new AdminPostLogEntriesMetaboxStatusItemVm();
 		$data->postId = $postId;
 		$data->hasLogEntries = $log->hasLogEntries();
 		$data->logEntryCount = $log->getLogEntryCount();
@@ -301,33 +304,33 @@ class Abp01_PluginModules_RouteLogPluginModule extends Abp01_PluginModules_Plugi
 	private function _addAdminLogEditorForm(mixed $post, mixed $args) {
 		$postId = intval($post->ID);
 		
-		$data = new stdClass();
-		$data->postId = $postId;
+		$model = new AdminPostLogEntriesVm();
+		$model->postId = $postId;
 		
 		$log = $this->_routeLogManager->getAdminLog($postId);
-		$data->log = $log->toPlainObject();
-		$data->hasLogEntries = $log->hasLogEntries();
-		$data->logEntryCount = $log->getLogEntryCount();
-		$data->defaultRider = $this->_getDefaultLogEntryRider($postId);
-		$data->defaultDate = $this->_getDefaultDate($postId);
-		$data->defaultVehicle = $this->_getDefaultVehicle($postId);
+		$model->log = RouteLogVm::fromEntity($log);
+		$model->hasLogEntries = $log->hasLogEntries();
+		$model->logEntryCount = $log->getLogEntryCount();
+		$model->defaultRider = $this->_getDefaultLogEntryRider($postId);
+		$model->defaultDate = $this->_getDefaultDate($postId);
+		$model->defaultVehicle = $this->_getDefaultVehicle($postId);
 
-		$data->saveRouteLogEntryNonce = $this->_saveRouteLogEntryAjaxAction->generateNonce();
-		$data->ajaxSaveRouteLogEntryAction = ABP01_ACTION_SAVE_ROUTE_LOG_ENTRY_FOR_POST;
+		$model->saveRouteLogEntryNonce = $this->_saveRouteLogEntryAjaxAction->generateNonce();
+		$model->ajaxSaveRouteLogEntryAction = ABP01_ACTION_SAVE_ROUTE_LOG_ENTRY_FOR_POST;
 
-		$data->deleteRouteLogEntryNonce = $this->_deleteRouteLogEntryAjaxAction->generateNonce();
-		$data->ajaxDeleteRouteLogEntryAction = ABP01_ACTION_DELETE_ROUTE_LOG_ENTRY_FOR_POST;
+		$model->deleteRouteLogEntryNonce = $this->_deleteRouteLogEntryAjaxAction->generateNonce();
+		$model->ajaxDeleteRouteLogEntryAction = ABP01_ACTION_DELETE_ROUTE_LOG_ENTRY_FOR_POST;
 
-		$data->deleteAllRouteLogEntriesNonce = $this->_deleteAllRouteLogEntriesAjaxAction->generateNonce();
-		$data->ajaxDeleteAllRouteLogEntriesAction = ABP01_ACTION_DELETE_ALL_ROUTE_LOG_ENTRIES_FOR_POST;
+		$model->deleteAllRouteLogEntriesNonce = $this->_deleteAllRouteLogEntriesAjaxAction->generateNonce();
+		$model->ajaxDeleteAllRouteLogEntriesAction = ABP01_ACTION_DELETE_ALL_ROUTE_LOG_ENTRIES_FOR_POST;
 
-		$data->getAdminLogEntryByIdNonce = $this->_getAdminRouteLogEntryByIdAjaxAction->generateNonce();
-		$data->ajaxGetAdminlogEntryByIdAction = ABP01_ACTION_GET_ADMIN_LOG_ENTRY_FOR_POST;
+		$model->getAdminLogEntryByIdNonce = $this->_getAdminRouteLogEntryByIdAjaxAction->generateNonce();
+		$model->ajaxGetAdminlogEntryByIdAction = ABP01_ACTION_GET_ADMIN_LOG_ENTRY_FOR_POST;
 
-		$data->ajaxUrl = $this->_getAjaxBaseUrl();
-		$data->imgBaseUrl = $this->_getPluginMediaImgBaseUrl();
+		$model->ajaxUrl = $this->_getAjaxBaseUrl();
+		$model->imgBaseUrl = $this->_getPluginMediaImgBaseUrl();
 
-		echo $this->_view->renderAdminTripSummaryLogEditor($data);
+		echo $this->_view->renderAdminTripSummaryLogEditor($model);
 	}
 
 	private function _getDefaultLogEntryRider(int $postId): ?string {

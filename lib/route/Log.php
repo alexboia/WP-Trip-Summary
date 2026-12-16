@@ -34,23 +34,23 @@ if (!defined('ABP01_LOADED') || !ABP01_LOADED) {
 }
 
 class Abp01_Route_Log {
-	private $_postId;
+	private int $_postId;
 
 	/**
 	 * @var Abp01_Route_Log_Entry[]
 	 */
-	private $_logEntries = array();
+	private array $_logEntries = array();
 
-	private $_fastestEntryIdx = -1;
+	private int $_fastestEntryIdx = -1;
 
-	private $_slowestEntryIdx = -1;
+	private int $_slowestEntryIdx = -1;
 
-	public function __construct($postId, array $entries = array()) {
-		$this->_postId = $postId;
+	public function __construct(int|string $postId, array $entries = array()) {
+		$this->_postId = intval($postId);
 		$this->setLogEntries($entries);
 	}
 
-	public function addLogEntry(Abp01_Route_Log_Entry $entry) {
+	public function addLogEntry(Abp01_Route_Log_Entry $entry): void {
 		$fastestRun = $this->getFastestRun();
 		$slowestRun = $this->getSlowestRun();
 
@@ -74,7 +74,7 @@ class Abp01_Route_Log {
 		}
 	}
 
-	public function clearLogEntries() {
+	public function clearLogEntries(): void {
 		$this->_logEntries = array();
 		$this->_slowestEntryIdx = -1;
 		$this->_fastestEntryIdx = -1;
@@ -84,14 +84,14 @@ class Abp01_Route_Log {
 	 * @param Abp01_Route_Log_Entry[] $entries 
 	 * @return void 
 	 */
-	public function setLogEntries(array $entries) {
+	public function setLogEntries(array $entries): void {
 		$this->clearLogEntries();
 		foreach ($entries as $e) {
 			$this->addLogEntry($e);
 		}
 	}
 
-	public function getFastestTime() {
+	public function getFastestTime(): int {
 		$fastestRun = $this->getFastestRun();
 		return $fastestRun != null 
 			? $fastestRun->timeInHours
@@ -101,7 +101,7 @@ class Abp01_Route_Log {
 	/**
 	 * @return Abp01_Route_Log_Entry|null 
 	 */
-	public function getFastestRun() {
+	public function getFastestRun(): ?Abp01_Route_Log_Entry {
 		if ($this->_fastestEntryIdx >= 0) {
 			return $this->_logEntries[$this->_fastestEntryIdx];
 		} else {
@@ -109,7 +109,7 @@ class Abp01_Route_Log {
 		}
 	}
 
-	public function getSlowestTime() {
+	public function getSlowestTime(): int {
 		$slowestRun = $this->getSlowestRun();
 		return $slowestRun != null
 			? $slowestRun->timeInHours
@@ -119,7 +119,7 @@ class Abp01_Route_Log {
 	/**
 	 * @return Abp01_Route_Log_Entry|null 
 	 */
-	public function getSlowestRun() {
+	public function getSlowestRun(): ?Abp01_Route_Log_Entry {
 		if ($this->_slowestEntryIdx >= 0) {
 			return $this->_logEntries[$this->_slowestEntryIdx];
 		} else {
@@ -127,15 +127,15 @@ class Abp01_Route_Log {
 		}
 	}
 
-	public function getPostId() {
+	public function getPostId(): int {
 		return $this->_postId;
 	}
 
-	public function getLogEntries() {
+	public function getLogEntries(): array {
 		return $this->_logEntries;
 	}
 
-	public function toPlainObject() {
+	public function toPlainObject(): stdClass {
 		$data = new stdClass();
 		$data->postId = $this->_postId;
 		
@@ -157,11 +157,11 @@ class Abp01_Route_Log {
 		return $data;
 	}
 
-	public function getLogEntryCount() {
+	public function getLogEntryCount(): int {
 		return count($this->_logEntries);
 	}
 
-	public function hasLogEntries() {
+	public function hasLogEntries(): bool {
 		return $this->getLogEntryCount() > 0;
 	}
 }

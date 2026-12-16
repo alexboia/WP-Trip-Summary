@@ -36,6 +36,8 @@ if (!defined('ABP01_LOADED')) {
 }
 
 use \WpTripSummary\Env;
+use WpTripSummary\ViewModel\AdminPostLogEntriesMetaboxStatusItemVm;
+use WpTripSummary\ViewModel\AdminPostLogEntriesVm;
 
 class Abp01_View {
 	private Abp01_FrontendTheme $_frontendTheme;
@@ -201,12 +203,12 @@ class Abp01_View {
 		return $this->_renderCoreView('wpts-frontend-route-log.php', $data);
 	}
 
-	public function renderAdminTripSummaryLogEditor(stdClass $data): string|false {
+	public function renderAdminTripSummaryLogEditor(AdminPostLogEntriesVm $data): string|false {
 		$this->_registerAdminHelpers();
 		return $this->_renderCoreView('wpts-admin-log-editor.php', $data);
 	}
 
-	public function renderAdminTripSummaryLogEditorMetaboxStatusItem(stdClass $data): string|false {
+	public function renderAdminTripSummaryLogEditorMetaboxStatusItem(AdminPostLogEntriesMetaboxStatusItemVm $data): string|false {
 		$this->_registerAdminHelpers();
 		return $this->_renderCoreView('wpts-admin-log-editor-launcher-status-item.php', $data);
 	}
