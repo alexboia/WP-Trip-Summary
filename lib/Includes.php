@@ -371,7 +371,7 @@ class Abp01_Includes {
 			)
 		),
 		self::JS_ABP01_MAP => array(
-			'path' => 'media/js/abp01-map.js', 
+			'path' => 'media/js/components/abp01-map.js',
 			'version' => ABP01_VERSION,
 			'deps' => array(
 				self::JS_LEAFLET,

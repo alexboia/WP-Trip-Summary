@@ -271,10 +271,11 @@ class LeafletWrapperTests extends TestCase {
 		$this->assertSame('', $this->_request($path));
 	}
 
-	public function test_rejectsOriginalTraversalPayload(): void {
+	public function test_rejectsTraversalToMapScript(): void {
+		$this->assertFileExists(self::$_pluginRoot . '/media/js/components/abp01-map.js');
 		$this->assertSame(
-			'', 
-			$this->_request('media/js/3rdParty/leaflet-plugins/../../abp01-map.js')
+			'',
+			$this->_request('media/js/3rdParty/leaflet-plugins/../../components/abp01-map.js')
 		);
 	}
 

@@ -37,7 +37,7 @@ Version numbers above describe the research snapshot. Live API manuals may chang
 
 | Area | Current responsibility and coupling | Proposed destination |
 | --- | --- | --- |
-| [abp01-map.js](../../media/js/abp01-map.js) / `$.fn.mapTrack` | AJAX loading, error callbacks, bounds, raster tiles, route segments, markers, every map control, resize and destruction. Uses Leaflet factories throughout. | Compatibility facade plus controller; rendering goes into adapters. |
+| [abp01-map.ts](../../media/js/components/abp01-map.ts) / `$.fn.mapTrack` | AJAX loading, error callbacks, bounds, raster tiles, route segments, markers, every map control, resize and destruction. Uses Leaflet factories throughout. | Compatibility facade plus controller; rendering goes into adapters. |
 | [Frontend bootstrap](../../media/js/abp01-frontend-main.js) | Creates the map when its tab is shown; uses `loadMap`, `forceRedraw` and retry callbacks. Global context/settings and fixed element IDs. | Preserve behavior through the facade, then pass explicit per-viewer context and elements. |
 | [Admin editor](../../media/js/abp01-admin-main.js) | Uses the same `mapTrack` API for uploaded-track preview, retry, replacement and destruction. | A second controller client; initially keep its existing 2D behavior. |
 | [Altitude profile](../../media/js/components/map/abp01-altitude-profile.ts) | An `L.Control.extend` class owns Chart.js, DOM, hover timers, a Leaflet marker and automatic panning. Uses Chart.js 2 tooltip internals. | Engine-independent profile presenter; adapter only highlights a coordinate and ensures it is visible. |
@@ -127,7 +127,7 @@ An unavailable DEM should usually degrade to **MapLibre 2D**, retaining the rout
 | Alternative | Assessment |
 | --- | --- |
 | Replace Leaflet files and fix errors as they appear | Misses global isolation, admin, plugins, asynchronous readiness, module/worker serving and provider settings. Useful only as a disposable compatibility probe. |
-| Duplicate `abp01-map.js` for MapLibre | Fast first demo, but duplicates loading, retry, profile behavior and future waypoint work. Avoid as the production architecture. |
+| Duplicate `abp01-map.ts` for MapLibre | Fast first demo, but duplicates loading, retry, profile behavior and future waypoint work. Avoid as the production architecture. |
 | Render MapLibre as a Leaflet layer | Potentially useful for a specialized basemap experiment; keeping Leaflet as the owner of the camera does not provide the clean native terrain/pitch/rotation contract requested here. |
 | Replace Leaflet entirely with MapLibre | Loses a GPU-independent option and creates unnecessary compatibility pressure. Revisit only after measured usage and browser coverage support it. |
 | Abstract every engine method | Produces a large GIS framework with engine-specific concepts leaking through it. Limit the contract to current product operations plus terrain/camera capabilities. |

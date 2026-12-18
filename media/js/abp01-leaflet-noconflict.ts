@@ -35,11 +35,11 @@
 	// Leaflet 1.6 overwrites window.L before its own noConflict() saves the previous value.
 	// https://leafletjs.com/reference-1.6.0.html#noconflict
 	// https://github.com/Leaflet/Leaflet/issues/6703
-	var previousL = window.L;
+	const previousL = window.L;
 
 	window.abp01NoConflictLeaflet = function(): typeof L {
 		// Includes.php calls this immediately after the bundled Leaflet has set window.L.
-		var pluginLeaflet = window.L!;
+		const pluginLeaflet = window.L!;
 		window.L = previousL;
 		return pluginLeaflet;
 	};
